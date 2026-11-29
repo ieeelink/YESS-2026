@@ -11,6 +11,11 @@
       "permanent": false
     },
     {
+      "source": "/entry",
+      "destination": "https://portal.yess.ieee-link.org/entry",
+      "permanent": false
+    },
+    {
       "source": "/foodven",
       "destination": "https://docs.google.com/forms/d/e/1FAIpQLScwEKg4TdvXNmzY7GdeULxbj6g1pSgskSmGOcCM34QpDbDnUw/viewform",
       "permanent": false
