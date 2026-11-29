@@ -34,8 +34,8 @@ export const CONFIG = {
   ABOUT:
     "IEEE YESS is the Yearly Engineering Students Summit, an annual IEEE gathering for engineering students. It is a space to learn, connect and build alongside fellow students.",
 
-  /** TODO: registration link. While null the primary action reads "Registration opens soon". */
-  REGISTER_URL: null as string | null,
+  /** Registration portal. While null the primary action reads "Registration opens soon". */
+  REGISTER_URL: "https://portal.yess.ieee-link.org/entry" as string | null,
   /** TODO: 2026 social handles (full URLs). Hidden while null. */
   SOCIALS: {
     instagram: null as string | null,

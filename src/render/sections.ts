@@ -11,20 +11,19 @@ import { LIMITS, type FieldName } from "../lib/validate";
 export const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const pad = (n: number) => String(n).padStart(2, "0");
 const arrow = `<svg class="btn__icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>`;
-const out = `<svg class="btn__icon" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>`;
 
 /** The primary button: a chamfered label block and a separate chamfered arrow block. Used for every primary action. */
 export const primary = (label: string, icon: string = arrow) =>
   `<span class="btn__label">${label}</span><span class="btn__arrow" aria-hidden="true">${icon}</span>`;
 
 /**
- * The one primary action. "Register now" once CONFIG.REGISTER_URL is set; until then a short "Get notified"
+ * The one primary action. "Reserve your seat" once CONFIG.REGISTER_URL is set; until then a short "Get notified"
  * that opens the sign-up dialog (src/sections/notify.ts), with "Registration opens soon" as a small note beside it.
  * Without JS it still lands on the footer.
  */
 export const cta = () =>
   CONFIG.REGISTER_URL
-    ? `<div class="cta"><a class="btn btn--primary" href="${esc(CONFIG.REGISTER_URL)}" target="_blank" rel="noopener">${primary("Register now", out)}<span class="sr-only"> (opens in a new tab)</span></a></div>`
+    ? `<div class="cta"><a class="btn btn--primary" href="${esc(CONFIG.REGISTER_URL)}">${primary("Reserve your seat")}</a></div>`
     : `<div class="cta"><p class="cta__note">Registration opens soon</p><a class="btn btn--primary" href="#notify" data-notify-open aria-haspopup="dialog">${primary("Get notified")}</a></div>`;
 
 /**

@@ -52,6 +52,9 @@ function contentTokens(): Plugin {
           WORDMARK: [..."IEEE YESS"].map((c, i) => `<span class="foot__mark-mask"><span class="ch" style="--i:${i}">${c === " " ? "&nbsp;" : c}</span></span>`).join(""),
           DIRECTIONS_URL: directions(),
           CTA: cta(),
+          MENU_CTA: CONFIG.REGISTER_URL
+            ? `<a href="${esc(CONFIG.REGISTER_URL)}">Reserve your seat</a>`
+            : `<a href="#notify" data-notify-open aria-haspopup="dialog">Get notified</a>`,
           HIGHLIGHTS: highlights(),
           HIGHLIGHTS_COUNT: highlightsCount(),
           PROGRAMME: programme(),
