@@ -48,6 +48,7 @@
     <nav class="nav__links" aria-label="Sections">
       <a href="#date">The date</a><a href="#about">About</a><a href="#highlights">Highlights</a><a href="#programme">Programme</a><a href="#venue">The host</a><a href="#partners">Collaborators</a>
     </nav>
+    {{NAV_CTA}}
     <button class="nav__menu" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="menu"><span class="nav__menu-icon" aria-hidden="true"><i></i><i></i></span><span class="sr-only">Open navigation</span></button>
   </div>
 </header>
@@ -63,6 +64,10 @@
     <div class="hero__fg">
       <div class="wrap hero__grid">
         <h1 class="hero__logo" id="heroTitle"><img class="logo" id="heroLogo" src="./assets/YESS_Logo.svg" width="1202" height="463" alt="IEEE YESS, Yearly Engineering Students Summit 2026" fetchpriority="high"></h1>
+        <div class="hero__registration">
+          <p class="hero__facts">{{DATE_DAY_MONTH}} <span aria-hidden="true">·</span> {{VENUE_CITY}}</p>
+          {{CTA}}
+        </div>
       <p class="hero__eyebrow">Scroll to discover</p>
       <a class="hero__scroll" href="#date" aria-label="Scroll to event date"><i></i></a>
       </div>
@@ -232,6 +237,7 @@
     </div>
   </div>
 </footer>
+{{MOBILE_CTA}}
 {{NOTIFY_DIALOG}}
 </body>
 </html>

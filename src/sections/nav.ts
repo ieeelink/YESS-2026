@@ -6,6 +6,16 @@ export function initNav() {
   const hero = document.getElementById("top")!;
   const world = document.querySelector<HTMLElement>(".world")!;
   const links = [...document.querySelectorAll<HTMLAnchorElement>(".nav__links a")];
+  const mobileRegister = document.getElementById("mobileRegister");
+  const finalCta = document.querySelector<HTMLElement>(".final__cta");
+  const mobile = matchMedia("(max-width: 767px)");
+  const updateRegistration = () => {
+    if (!mobileRegister) return;
+    const finalRect = finalCta?.getBoundingClientRect();
+    const finalVisible = finalRect && finalRect.top < innerHeight && finalRect.bottom > 0;
+    mobileRegister.hidden = !mobile.matches || hero.getBoundingClientRect().bottom > 0
+      || !!finalVisible || root.classList.contains("menu-open");
+  };
 
   // one rAF-throttled scroll handler: nav backing, and two numbers the light reads (transform/opacity only)
   let ticking = false;
@@ -16,6 +26,7 @@ export function initNav() {
       ticking = false;
       const y = scrollY, max = root.scrollHeight - innerHeight;
       root.classList.toggle("nav-solid", y > hero.offsetHeight - 80);
+      updateRegistration();
       if (!reducedMotion) {
         world.style.setProperty("--sp", (max > 0 ? y / max : 0).toFixed(4));
         hero.style.setProperty("--hp", Math.min(1, y / hero.offsetHeight).toFixed(4));
@@ -23,6 +34,8 @@ export function initNav() {
     });
   };
   addEventListener("scroll", onScroll, { passive: true });
+  addEventListener("resize", onScroll, { passive: true });
+  mobile.addEventListener("change", updateRegistration);
   onScroll();
 
   // the active link follows whichever section holds the middle of the screen
@@ -45,9 +58,10 @@ export function initNav() {
     btn.setAttribute("aria-expanded", String(open));
     btn.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
     root.classList.toggle("menu-open", open);
+    updateRegistration();
   };
   btn.addEventListener("click", () => setMenu(menu.hidden));
   menu.addEventListener("click", e => { if ((e.target as HTMLElement).closest("a")) setMenu(false); });
   addEventListener("keydown", e => { if (e.key === "Escape" && !menu.hidden) { setMenu(false); btn.focus(); } });
-  matchMedia("(min-width: 900px)").addEventListener("change", e => { if (e.matches) setMenu(false); });
+  matchMedia("(min-width: 1100px)").addEventListener("change", e => { if (e.matches) setMenu(false); });
 }

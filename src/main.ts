@@ -3,6 +3,7 @@ import "./styles/hero.css";
 import "./styles/sections.css";
 import "./styles/forms.css";
 import "./styles/rework.css";
+import "./styles/registration.css";
 import { runIntro } from "./intro";
 import { startCountdown } from "./lib/countdown";
 import { splitLines } from "./lib/split";

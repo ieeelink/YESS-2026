@@ -52,8 +52,14 @@ function contentTokens(): Plugin {
           WORDMARK: [..."IEEE YESS"].map((c, i) => `<span class="foot__mark-mask"><span class="ch" style="--i:${i}">${c === " " ? "&nbsp;" : c}</span></span>`).join(""),
           DIRECTIONS_URL: directions(),
           CTA: cta(),
+          NAV_CTA: CONFIG.REGISTER_URL
+            ? `<a class="nav__register" href="${esc(CONFIG.REGISTER_URL)}">Entry Pass</a>`
+            : "",
+          MOBILE_CTA: CONFIG.REGISTER_URL
+            ? `<div class="mobile-register" id="mobileRegister" hidden>${cta()}</div>`
+            : "",
           MENU_CTA: CONFIG.REGISTER_URL
-            ? `<a href="${esc(CONFIG.REGISTER_URL)}">Reserve your seat</a>`
+            ? `<a href="${esc(CONFIG.REGISTER_URL)}">Get Entry Pass</a>`
             : `<a href="#notify" data-notify-open aria-haspopup="dialog">Get notified</a>`,
           HIGHLIGHTS: highlights(),
           HIGHLIGHTS_COUNT: highlightsCount(),

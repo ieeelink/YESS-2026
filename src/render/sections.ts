@@ -17,13 +17,13 @@ export const primary = (label: string, icon: string = arrow) =>
   `<span class="btn__label">${label}</span><span class="btn__arrow" aria-hidden="true">${icon}</span>`;
 
 /**
- * The one primary action. "Reserve your seat" once CONFIG.REGISTER_URL is set; until then a short "Get notified"
+ * The one primary action. "Get Entry Pass" once CONFIG.REGISTER_URL is set; until then a short "Get notified"
  * that opens the sign-up dialog (src/sections/notify.ts), with "Registration opens soon" as a small note beside it.
  * Without JS it still lands on the footer.
  */
 export const cta = () =>
   CONFIG.REGISTER_URL
-    ? `<div class="cta"><a class="btn btn--primary" href="${esc(CONFIG.REGISTER_URL)}">${primary("Reserve your seat")}</a></div>`
+    ? `<div class="cta"><a class="btn btn--primary" href="${esc(CONFIG.REGISTER_URL)}">${primary("Get Entry Pass")}</a></div>`
     : `<div class="cta"><p class="cta__note">Registration opens soon</p><a class="btn btn--primary" href="#notify" data-notify-open aria-haspopup="dialog">${primary("Get notified")}</a></div>`;
 
 /**
