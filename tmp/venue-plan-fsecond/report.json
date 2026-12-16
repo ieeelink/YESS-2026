@@ -1,0 +1,66 @@
+{
+  "issues": [],
+  "guessedDoors": [
+    [
+      "F-second",
+      "F-211",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-210",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-209",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-208",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-207",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-206",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-205",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-204",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-201",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-202",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-203",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-second-toilet",
+      "wall midpoint"
+    ]
+  ],
+  "geometryChanges": []
+}

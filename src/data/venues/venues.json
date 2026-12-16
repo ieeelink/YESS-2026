@@ -1,0 +1,2462 @@
+[
+  {
+    "venueId": "A-308",
+    "displayName": "A-308",
+    "nodeId": "A-308",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "aliases": [
+      "A-308"
+    ]
+  },
+  {
+    "venueId": "A-306",
+    "displayName": "A-306",
+    "nodeId": "A-306",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "aliases": [
+      "A-306"
+    ]
+  },
+  {
+    "venueId": "A-304(b)",
+    "displayName": "A-304(b)",
+    "nodeId": "A-304(b)",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "aliases": [
+      "A304b",
+      "A-304b",
+      "A304B",
+      "A-304B",
+      "A-304(B)"
+    ]
+  },
+  {
+    "venueId": "A-304(a)",
+    "displayName": "A-304(a)",
+    "nodeId": "A-304(a)",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "aliases": [
+      "A304a",
+      "A-304a",
+      "A304A",
+      "A-304A",
+      "A-304(A)"
+    ]
+  },
+  {
+    "venueId": "A-302",
+    "displayName": "A-302",
+    "nodeId": "A-302",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "aliases": [
+      "A-302"
+    ]
+  },
+  {
+    "venueId": "A-301",
+    "displayName": "A-301",
+    "nodeId": "A-301",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "aliases": [
+      "A-301"
+    ]
+  },
+  {
+    "venueId": "A-303",
+    "displayName": "A-303",
+    "nodeId": "A-303",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "aliases": [
+      "Physics Lab",
+      "Chemistry Lab",
+      "A-303"
+    ]
+  },
+  {
+    "venueId": "A-305",
+    "displayName": "A-305",
+    "nodeId": "A-305",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "aliases": [
+      "A-305"
+    ]
+  },
+  {
+    "venueId": "A-109",
+    "displayName": "A-109",
+    "nodeId": "A-109",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A-109"
+    ]
+  },
+  {
+    "venueId": "B-104(a)",
+    "displayName": "B-104(a)",
+    "nodeId": "B-104(a)",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-104",
+      "B104",
+      "Shannon Hall",
+      "Shannon",
+      "B104A",
+      "B-104A",
+      "B-104(A)",
+      "B104a",
+      "B-104a"
+    ]
+  },
+  {
+    "venueId": "B-303",
+    "displayName": "B-303",
+    "nodeId": "B-303",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "Aryabhata Hall",
+      "B-303"
+    ]
+  },
+  {
+    "venueId": "C-201",
+    "displayName": "C-201",
+    "nodeId": "C-201",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "aliases": [
+      "Software Lab 1",
+      "C-201"
+    ]
+  },
+  {
+    "venueId": "F-100",
+    "displayName": "F-100",
+    "nodeId": "F-100",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "aliases": [
+      "F100",
+      "Olympia",
+      "Olympia Auditorium",
+      "Main Auditorium",
+      "F-100"
+    ]
+  },
+  {
+    "venueId": "F-001",
+    "displayName": "F-001",
+    "nodeId": "F-001",
+    "buildingId": "F",
+    "floorId": "F-ground",
+    "aliases": [
+      "Canteen",
+      "Cafeteria",
+      "F-001"
+    ]
+  },
+  {
+    "venueId": "G-304",
+    "displayName": "G-304",
+    "nodeId": "G-304",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "Visvesvaraya Hall",
+      "G-304"
+    ]
+  },
+  {
+    "venueId": "D-07",
+    "displayName": "D-07",
+    "nodeId": "D-07",
+    "buildingId": "D",
+    "floorId": "D-ground",
+    "aliases": [
+      "D07",
+      "D-07"
+    ]
+  },
+  {
+    "venueId": "E-11",
+    "displayName": "E-11",
+    "nodeId": "E-11",
+    "buildingId": "E",
+    "floorId": "E-ground",
+    "aliases": [
+      "E11",
+      "E-11"
+    ]
+  },
+  {
+    "venueId": "H-101",
+    "displayName": "H-101",
+    "nodeId": "H-101",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "aliases": [
+      "H101",
+      "H-101"
+    ]
+  },
+  {
+    "venueId": "H-102",
+    "displayName": "H-102",
+    "nodeId": "H-102",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "aliases": [
+      "H102",
+      "H-102"
+    ]
+  },
+  {
+    "venueId": "H-103",
+    "displayName": "H-103",
+    "nodeId": "H-103",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "aliases": [
+      "H-103"
+    ]
+  },
+  {
+    "venueId": "H-104",
+    "displayName": "H-104",
+    "nodeId": "H-104",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "aliases": [
+      "H-104"
+    ]
+  },
+  {
+    "venueId": "H-105",
+    "displayName": "H-105",
+    "nodeId": "H-105",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "aliases": [
+      "H-105"
+    ]
+  },
+  {
+    "venueId": "H-002",
+    "displayName": "H-002",
+    "nodeId": "H-002",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "aliases": [
+      "CNC",
+      "H-002"
+    ]
+  },
+  {
+    "venueId": "H-003",
+    "displayName": "H-003",
+    "nodeId": "H-003",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "aliases": [
+      "H-003"
+    ]
+  },
+  {
+    "venueId": "K-02",
+    "displayName": "K-02",
+    "nodeId": "K-02",
+    "buildingId": "K",
+    "floorId": "K-ground",
+    "aliases": [
+      "K02",
+      "K-02"
+    ]
+  },
+  {
+    "venueId": "F-registration",
+    "displayName": "F Block Registration Desk",
+    "nodeId": "F-registration",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "aliases": [
+      "Registration Desk",
+      "Registration",
+      "F-block registration"
+    ]
+  },
+  {
+    "venueId": "F-100-entrance",
+    "displayName": "F-100 Main Auditorium entrance",
+    "nodeId": "F-100-entrance",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "aliases": [
+      "Auditorium entrance"
+    ]
+  },
+  {
+    "venueId": "C-library",
+    "displayName": "C Block Central Library",
+    "nodeId": "C-library",
+    "buildingId": "C",
+    "floorId": "campus",
+    "aliases": [
+      "Library",
+      "Central Library",
+      "C-block Library"
+    ]
+  },
+  {
+    "venueId": "campus-oat",
+    "displayName": "Basketball Court / OAT",
+    "nodeId": "campus-oat",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "Basketball Court",
+      "OAT",
+      "Open Air Theatre"
+    ]
+  },
+  {
+    "venueId": "campus-main-gate",
+    "displayName": "MBCET Main Gate",
+    "nodeId": "campus-main-gate",
+    "buildingId": "campus",
+    "floorId": "campus",
+    "aliases": [
+      "Main Gate",
+      "Gate"
+    ]
+  },
+  {
+    "venueId": "A-103",
+    "displayName": "A-103",
+    "nodeId": "A-103",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A-103"
+    ]
+  },
+  {
+    "venueId": "A-101",
+    "displayName": "A-101",
+    "nodeId": "A-101",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A-101"
+    ]
+  },
+  {
+    "venueId": "A-102",
+    "displayName": "A-102",
+    "nodeId": "A-102",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A-102"
+    ]
+  },
+  {
+    "venueId": "A-104",
+    "displayName": "A-104",
+    "nodeId": "A-104",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A-104"
+    ]
+  },
+  {
+    "venueId": "A-110",
+    "displayName": "A-110",
+    "nodeId": "A-110",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A-110"
+    ]
+  },
+  {
+    "venueId": "A-106A",
+    "displayName": "A-106A",
+    "nodeId": "A-106A",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A106A",
+      "A-106A"
+    ]
+  },
+  {
+    "venueId": "A-101A",
+    "displayName": "A-101A",
+    "nodeId": "A-101A",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A101A",
+      "A-101A"
+    ]
+  },
+  {
+    "venueId": "A-105",
+    "displayName": "A-105",
+    "nodeId": "A-105",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A-105"
+    ]
+  },
+  {
+    "venueId": "A-104@A-ground-copy-2",
+    "displayName": "A-104 · room 2",
+    "nodeId": "A-104@A-ground-copy-2",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A-104"
+    ]
+  },
+  {
+    "venueId": "A-106",
+    "displayName": "A-106",
+    "nodeId": "A-106",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A-106"
+    ]
+  },
+  {
+    "venueId": "A-108",
+    "displayName": "A-108",
+    "nodeId": "A-108",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A-108"
+    ]
+  },
+  {
+    "venueId": "A-107",
+    "displayName": "A-107",
+    "nodeId": "A-107",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A-107"
+    ]
+  },
+  {
+    "venueId": "A-310",
+    "displayName": "A-310",
+    "nodeId": "A-310",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "aliases": [
+      "A-310"
+    ]
+  },
+  {
+    "venueId": "A-309",
+    "displayName": "A-309",
+    "nodeId": "A-309",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "aliases": [
+      "A-309"
+    ]
+  },
+  {
+    "venueId": "A-307",
+    "displayName": "A-307",
+    "nodeId": "A-307",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "aliases": [
+      "A0307",
+      "A-0307",
+      "A-307"
+    ]
+  },
+  {
+    "venueId": "B-201",
+    "displayName": "B-201",
+    "nodeId": "B-201",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-201"
+    ]
+  },
+  {
+    "venueId": "B-200",
+    "displayName": "B-200",
+    "nodeId": "B-200",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-200"
+    ]
+  },
+  {
+    "venueId": "B-200(A)",
+    "displayName": "B-200(a)",
+    "nodeId": "B-200(A)",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B200A",
+      "B-200A",
+      "B-200(A)",
+      "B200a",
+      "B-200a"
+    ]
+  },
+  {
+    "venueId": "B-204",
+    "displayName": "B-204",
+    "nodeId": "B-204",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-204"
+    ]
+  },
+  {
+    "venueId": "B-210",
+    "displayName": "B-210",
+    "nodeId": "B-210",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-210"
+    ]
+  },
+  {
+    "venueId": "B-214",
+    "displayName": "B-214",
+    "nodeId": "B-214",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-214"
+    ]
+  },
+  {
+    "venueId": "B-214(A)",
+    "displayName": "B-214(a)",
+    "nodeId": "B-214(A)",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B214A",
+      "B-214A",
+      "B-214(A)",
+      "B214a",
+      "B-214a"
+    ]
+  },
+  {
+    "venueId": "B-217",
+    "displayName": "B-217",
+    "nodeId": "B-217",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-217"
+    ]
+  },
+  {
+    "venueId": "B-209",
+    "displayName": "B-209",
+    "nodeId": "B-209",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-209"
+    ]
+  },
+  {
+    "venueId": "B-215(A)",
+    "displayName": "B-215(a)",
+    "nodeId": "B-215(A)",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B215A",
+      "B-215A",
+      "B-215(A)",
+      "B215a",
+      "B-215a"
+    ]
+  },
+  {
+    "venueId": "B-215",
+    "displayName": "B-215",
+    "nodeId": "B-215",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-215"
+    ]
+  },
+  {
+    "venueId": "B-211",
+    "displayName": "B-211",
+    "nodeId": "B-211",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-211"
+    ]
+  },
+  {
+    "venueId": "B-205(A)",
+    "displayName": "B-205(a)",
+    "nodeId": "B-205(A)",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B205A",
+      "B-205A",
+      "B-205(A)",
+      "B205a",
+      "B-205a"
+    ]
+  },
+  {
+    "venueId": "B-207",
+    "displayName": "B-207",
+    "nodeId": "B-207",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-207"
+    ]
+  },
+  {
+    "venueId": "B-206",
+    "displayName": "B-206",
+    "nodeId": "B-206",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-206"
+    ]
+  },
+  {
+    "venueId": "B-213",
+    "displayName": "B-213",
+    "nodeId": "B-213",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-213"
+    ]
+  },
+  {
+    "venueId": "B-203",
+    "displayName": "B-203",
+    "nodeId": "B-203",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-203"
+    ]
+  },
+  {
+    "venueId": "B-205",
+    "displayName": "B-205",
+    "nodeId": "B-205",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-205"
+    ]
+  },
+  {
+    "venueId": "B-202",
+    "displayName": "B-202",
+    "nodeId": "B-202",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-202"
+    ]
+  },
+  {
+    "venueId": "B-212",
+    "displayName": "B-212",
+    "nodeId": "B-212",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-212"
+    ]
+  },
+  {
+    "venueId": "B-216",
+    "displayName": "B-216",
+    "nodeId": "B-216",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-216"
+    ]
+  },
+  {
+    "venueId": "B-208",
+    "displayName": "B-208",
+    "nodeId": "B-208",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "aliases": [
+      "B-208"
+    ]
+  },
+  {
+    "venueId": "B-305(A)",
+    "displayName": "B-305(a)",
+    "nodeId": "B-305(A)",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B305A",
+      "B-305A",
+      "B-305(A)",
+      "B305a",
+      "B-305a"
+    ]
+  },
+  {
+    "venueId": "B-315(D)",
+    "displayName": "B-315(d)",
+    "nodeId": "B-315(D)",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B315D",
+      "B-315D",
+      "B-315(D)",
+      "B315d",
+      "B-315d"
+    ]
+  },
+  {
+    "venueId": "B-305",
+    "displayName": "B-305",
+    "nodeId": "B-305",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-305"
+    ]
+  },
+  {
+    "venueId": "B-315(A)",
+    "displayName": "B-315(a)",
+    "nodeId": "B-315(A)",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B315A",
+      "B-315A",
+      "B-315(A)",
+      "B315a",
+      "B-315a"
+    ]
+  },
+  {
+    "venueId": "B-315(B)",
+    "displayName": "B-315(b)",
+    "nodeId": "B-315(B)",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B315B",
+      "B-315B",
+      "B-315(B)",
+      "B315b",
+      "B-315b"
+    ]
+  },
+  {
+    "venueId": "B-301",
+    "displayName": "B-301",
+    "nodeId": "B-301",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-301"
+    ]
+  },
+  {
+    "venueId": "B-300",
+    "displayName": "B-300",
+    "nodeId": "B-300",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-300"
+    ]
+  },
+  {
+    "venueId": "B-300(A)",
+    "displayName": "B-300(a)",
+    "nodeId": "B-300(A)",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B300A",
+      "B-300A",
+      "B-300(A)",
+      "B300a",
+      "B-300a"
+    ]
+  },
+  {
+    "venueId": "B-308",
+    "displayName": "B-308",
+    "nodeId": "B-308",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-308"
+    ]
+  },
+  {
+    "venueId": "B-310",
+    "displayName": "B-310",
+    "nodeId": "B-310",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-310"
+    ]
+  },
+  {
+    "venueId": "B-310(A)",
+    "displayName": "B-310(a)",
+    "nodeId": "B-310(A)",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B310A",
+      "B-310A",
+      "B-310(A)",
+      "B310a",
+      "B-310a"
+    ]
+  },
+  {
+    "venueId": "B-310(A)@B-second-copy-2",
+    "displayName": "B-310(A) · room 2",
+    "nodeId": "B-310(A)@B-second-copy-2",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B310A",
+      "B-310A",
+      "B-310(A)"
+    ]
+  },
+  {
+    "venueId": "B-312",
+    "displayName": "B-312",
+    "nodeId": "B-312",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-312"
+    ]
+  },
+  {
+    "venueId": "B-316",
+    "displayName": "B-316",
+    "nodeId": "B-316",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-316"
+    ]
+  },
+  {
+    "venueId": "B-309",
+    "displayName": "B-309",
+    "nodeId": "B-309",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-309"
+    ]
+  },
+  {
+    "venueId": "B-317",
+    "displayName": "B-317",
+    "nodeId": "B-317",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-317"
+    ]
+  },
+  {
+    "venueId": "B-315",
+    "displayName": "B-315",
+    "nodeId": "B-315",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-315"
+    ]
+  },
+  {
+    "venueId": "B-315@B-second-copy-2",
+    "displayName": "B-315 · room 2",
+    "nodeId": "B-315@B-second-copy-2",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-315"
+    ]
+  },
+  {
+    "venueId": "B-313",
+    "displayName": "B-313",
+    "nodeId": "B-313",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-313"
+    ]
+  },
+  {
+    "venueId": "B-311(B)",
+    "displayName": "B-311(b)",
+    "nodeId": "B-311(B)",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B311B",
+      "B-311B",
+      "B-311(B)",
+      "B311b",
+      "B-311b"
+    ]
+  },
+  {
+    "venueId": "B-311(A)",
+    "displayName": "B-311(a)",
+    "nodeId": "B-311(A)",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B311A",
+      "B-311A",
+      "B-311(A)",
+      "B311a",
+      "B-311a"
+    ]
+  },
+  {
+    "venueId": "B-311",
+    "displayName": "B-311",
+    "nodeId": "B-311",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-311"
+    ]
+  },
+  {
+    "venueId": "B-307",
+    "displayName": "B-307",
+    "nodeId": "B-307",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-307"
+    ]
+  },
+  {
+    "venueId": "B-304(B)",
+    "displayName": "B-304(b)",
+    "nodeId": "B-304(B)",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B304B",
+      "B-304B",
+      "B-304(B)",
+      "B304b",
+      "B-304b"
+    ]
+  },
+  {
+    "venueId": "B-306",
+    "displayName": "B-306",
+    "nodeId": "B-306",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-306"
+    ]
+  },
+  {
+    "venueId": "B-302",
+    "displayName": "B-302",
+    "nodeId": "B-302",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-302"
+    ]
+  },
+  {
+    "venueId": "B-305(A)@B-second-copy-2",
+    "displayName": "B-305(A) · room 2",
+    "nodeId": "B-305(A)@B-second-copy-2",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B305A",
+      "B-305A",
+      "B-305(A)"
+    ]
+  },
+  {
+    "venueId": "B-304(A)",
+    "displayName": "B-304(a)",
+    "nodeId": "B-304(A)",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B304A",
+      "B-304A",
+      "B-304(A)",
+      "B304a",
+      "B-304a"
+    ]
+  },
+  {
+    "venueId": "B-314",
+    "displayName": "B-314",
+    "nodeId": "B-314",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B-314"
+    ]
+  },
+  {
+    "venueId": "A-005",
+    "displayName": "A-005",
+    "nodeId": "A-005",
+    "buildingId": "B",
+    "floorId": "B-basement",
+    "aliases": [
+      "A-005"
+    ]
+  },
+  {
+    "venueId": "A-002",
+    "displayName": "A-002",
+    "nodeId": "A-002",
+    "buildingId": "B",
+    "floorId": "B-basement",
+    "aliases": [
+      "A-002"
+    ]
+  },
+  {
+    "venueId": "A-003",
+    "displayName": "A-003",
+    "nodeId": "A-003",
+    "buildingId": "B",
+    "floorId": "B-basement",
+    "aliases": [
+      "A-003"
+    ]
+  },
+  {
+    "venueId": "A-004",
+    "displayName": "A-004",
+    "nodeId": "A-004",
+    "buildingId": "B",
+    "floorId": "B-basement",
+    "aliases": [
+      "A-004"
+    ]
+  },
+  {
+    "venueId": "B-105(A)",
+    "displayName": "B-105(a)",
+    "nodeId": "B-105(A)",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B105A",
+      "B-105A",
+      "B-105(A)",
+      "B105a",
+      "B-105a"
+    ]
+  },
+  {
+    "venueId": "B-101",
+    "displayName": "B-101",
+    "nodeId": "B-101",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-101"
+    ]
+  },
+  {
+    "venueId": "B-100",
+    "displayName": "B-100",
+    "nodeId": "B-100",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-100"
+    ]
+  },
+  {
+    "venueId": "B-108",
+    "displayName": "B-108",
+    "nodeId": "B-108",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-108"
+    ]
+  },
+  {
+    "venueId": "B-110",
+    "displayName": "B-110",
+    "nodeId": "B-110",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-110"
+    ]
+  },
+  {
+    "venueId": "B-114",
+    "displayName": "B-114",
+    "nodeId": "B-114",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-114"
+    ]
+  },
+  {
+    "venueId": "B-114(A)",
+    "displayName": "B-114(a)",
+    "nodeId": "B-114(A)",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B114A",
+      "B-114A",
+      "B-114(A)",
+      "B114a",
+      "B-114a"
+    ]
+  },
+  {
+    "venueId": "B-115",
+    "displayName": "B-115",
+    "nodeId": "B-115",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-115"
+    ]
+  },
+  {
+    "venueId": "B-111",
+    "displayName": "B-111",
+    "nodeId": "B-111",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-111"
+    ]
+  },
+  {
+    "venueId": "B-107",
+    "displayName": "B-107",
+    "nodeId": "B-107",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-107"
+    ]
+  },
+  {
+    "venueId": "B-110A",
+    "displayName": "B-110A",
+    "nodeId": "B-110A",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B110A",
+      "B-110A"
+    ]
+  },
+  {
+    "venueId": "B-112",
+    "displayName": "B-112",
+    "nodeId": "B-112",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-112"
+    ]
+  },
+  {
+    "venueId": "B-102",
+    "displayName": "B-102",
+    "nodeId": "B-102",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-102"
+    ]
+  },
+  {
+    "venueId": "B-103",
+    "displayName": "B-103",
+    "nodeId": "B-103",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-103"
+    ]
+  },
+  {
+    "venueId": "B-109",
+    "displayName": "B-109",
+    "nodeId": "B-109",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-109"
+    ]
+  },
+  {
+    "venueId": "B-113",
+    "displayName": "B-113",
+    "nodeId": "B-113",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-113"
+    ]
+  },
+  {
+    "venueId": "B-104",
+    "displayName": "B-104",
+    "nodeId": "B-104",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "Shannon Hall",
+      "Shannon",
+      "B-104"
+    ]
+  },
+  {
+    "venueId": "B-117",
+    "displayName": "B-117",
+    "nodeId": "B-117",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-117"
+    ]
+  },
+  {
+    "venueId": "B-116",
+    "displayName": "B-116",
+    "nodeId": "B-116",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B-116"
+    ]
+  },
+  {
+    "venueId": "B-105(B)",
+    "displayName": "B-105(b)",
+    "nodeId": "B-105(B)",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "aliases": [
+      "B105B",
+      "B-105B",
+      "B-105(B)",
+      "B105b",
+      "B-105b"
+    ]
+  },
+  {
+    "venueId": "C-204",
+    "displayName": "C-204",
+    "nodeId": "C-204",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "aliases": [
+      "C-204"
+    ]
+  },
+  {
+    "venueId": "C-202",
+    "displayName": "C-202",
+    "nodeId": "C-202",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "aliases": [
+      "C-202"
+    ]
+  },
+  {
+    "venueId": "C-203",
+    "displayName": "C-203",
+    "nodeId": "C-203",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "aliases": [
+      "C-203"
+    ]
+  },
+  {
+    "venueId": "C-304",
+    "displayName": "C-304",
+    "nodeId": "C-304",
+    "buildingId": "C",
+    "floorId": "C-second",
+    "aliases": [
+      "C-304"
+    ]
+  },
+  {
+    "venueId": "C-303",
+    "displayName": "C-303",
+    "nodeId": "C-303",
+    "buildingId": "C",
+    "floorId": "C-second",
+    "aliases": [
+      "C-303"
+    ]
+  },
+  {
+    "venueId": "C-302",
+    "displayName": "C-302",
+    "nodeId": "C-302",
+    "buildingId": "C",
+    "floorId": "C-second",
+    "aliases": [
+      "C-302"
+    ]
+  },
+  {
+    "venueId": "C-301",
+    "displayName": "C-301",
+    "nodeId": "C-301",
+    "buildingId": "C",
+    "floorId": "C-second",
+    "aliases": [
+      "C-301"
+    ]
+  },
+  {
+    "venueId": "F-101",
+    "displayName": "F-101",
+    "nodeId": "F-101",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "aliases": [
+      "F-101"
+    ]
+  },
+  {
+    "venueId": "F-102",
+    "displayName": "F-102",
+    "nodeId": "F-102",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "aliases": [
+      "F-102"
+    ]
+  },
+  {
+    "venueId": "F-104",
+    "displayName": "F-104",
+    "nodeId": "F-104",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "aliases": [
+      "F-104"
+    ]
+  },
+  {
+    "venueId": "F-105",
+    "displayName": "F-105",
+    "nodeId": "F-105",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "aliases": [
+      "F-105"
+    ]
+  },
+  {
+    "venueId": "F-106",
+    "displayName": "F-106",
+    "nodeId": "F-106",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "aliases": [
+      "F-106"
+    ]
+  },
+  {
+    "venueId": "F-107",
+    "displayName": "F-107",
+    "nodeId": "F-107",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "aliases": [
+      "F-107"
+    ]
+  },
+  {
+    "venueId": "F-108",
+    "displayName": "F-108",
+    "nodeId": "F-108",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "aliases": [
+      "F-108"
+    ]
+  },
+  {
+    "venueId": "F-109",
+    "displayName": "F-109",
+    "nodeId": "F-109",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "aliases": [
+      "F-109"
+    ]
+  },
+  {
+    "venueId": "F-103",
+    "displayName": "F-103",
+    "nodeId": "F-103",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "aliases": [
+      "F-103"
+    ]
+  },
+  {
+    "venueId": "F-108A",
+    "displayName": "F-108A",
+    "nodeId": "F-108A",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "aliases": [
+      "F108A",
+      "F-108A"
+    ]
+  },
+  {
+    "venueId": "F-201",
+    "displayName": "F-201",
+    "nodeId": "F-201",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "aliases": [
+      "F-201"
+    ]
+  },
+  {
+    "venueId": "F-202",
+    "displayName": "F-202",
+    "nodeId": "F-202",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "aliases": [
+      "F-202"
+    ]
+  },
+  {
+    "venueId": "F-203",
+    "displayName": "F-203",
+    "nodeId": "F-203",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "aliases": [
+      "F-203"
+    ]
+  },
+  {
+    "venueId": "F-205",
+    "displayName": "F-205",
+    "nodeId": "F-205",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "aliases": [
+      "F-205"
+    ]
+  },
+  {
+    "venueId": "F-207",
+    "displayName": "F-207",
+    "nodeId": "F-207",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "aliases": [
+      "F-207"
+    ]
+  },
+  {
+    "venueId": "F-206",
+    "displayName": "F-206",
+    "nodeId": "F-206",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "aliases": [
+      "F-206"
+    ]
+  },
+  {
+    "venueId": "F-208",
+    "displayName": "F-208",
+    "nodeId": "F-208",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "aliases": [
+      "F-208"
+    ]
+  },
+  {
+    "venueId": "F-209",
+    "displayName": "F-209",
+    "nodeId": "F-209",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "aliases": [
+      "F-209"
+    ]
+  },
+  {
+    "venueId": "F-210",
+    "displayName": "F-210",
+    "nodeId": "F-210",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "aliases": [
+      "F-210"
+    ]
+  },
+  {
+    "venueId": "F-211",
+    "displayName": "F-211",
+    "nodeId": "F-211",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "aliases": [
+      "F-211"
+    ]
+  },
+  {
+    "venueId": "F-204",
+    "displayName": "F-204",
+    "nodeId": "F-204",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "aliases": [
+      "F-204"
+    ]
+  },
+  {
+    "venueId": "F-003",
+    "displayName": "F-003",
+    "nodeId": "F-003",
+    "buildingId": "F",
+    "floorId": "F-ground",
+    "aliases": [
+      "F-003"
+    ]
+  },
+  {
+    "venueId": "F-002",
+    "displayName": "F-002",
+    "nodeId": "F-002",
+    "buildingId": "F",
+    "floorId": "F-ground",
+    "aliases": [
+      "F-002"
+    ]
+  },
+  {
+    "venueId": "G-202",
+    "displayName": "G-202",
+    "nodeId": "G-202",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G-202"
+    ]
+  },
+  {
+    "venueId": "G-204(B)",
+    "displayName": "G-204(b)",
+    "nodeId": "G-204(B)",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G204B",
+      "G-204B",
+      "G-204(B)",
+      "G204b",
+      "G-204b"
+    ]
+  },
+  {
+    "venueId": "G-204(A)",
+    "displayName": "G-204(a)",
+    "nodeId": "G-204(A)",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G204A",
+      "G-204A",
+      "G-204(A)",
+      "G204a",
+      "G-204a"
+    ]
+  },
+  {
+    "venueId": "G-203",
+    "displayName": "G-203",
+    "nodeId": "G-203",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G-203"
+    ]
+  },
+  {
+    "venueId": "G-201",
+    "displayName": "G-201",
+    "nodeId": "G-201",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G-201"
+    ]
+  },
+  {
+    "venueId": "G-210",
+    "displayName": "G-210",
+    "nodeId": "G-210",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G-210"
+    ]
+  },
+  {
+    "venueId": "G-212",
+    "displayName": "G-212",
+    "nodeId": "G-212",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G-212"
+    ]
+  },
+  {
+    "venueId": "G-104(A)",
+    "displayName": "G-104(a)",
+    "nodeId": "G-104(A)",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "aliases": [
+      "G104A",
+      "G-104A",
+      "G-104(A)",
+      "G104a",
+      "G-104a"
+    ]
+  },
+  {
+    "venueId": "G-105",
+    "displayName": "G-105",
+    "nodeId": "G-105",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "aliases": [
+      "G-105"
+    ]
+  },
+  {
+    "venueId": "G-104",
+    "displayName": "G-104",
+    "nodeId": "G-104",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "aliases": [
+      "G-104"
+    ]
+  },
+  {
+    "venueId": "G-103(A)",
+    "displayName": "G-103(a)",
+    "nodeId": "G-103(A)",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "aliases": [
+      "G103A",
+      "G-103A",
+      "G-103(A)",
+      "G103a",
+      "G-103a"
+    ]
+  },
+  {
+    "venueId": "G-103",
+    "displayName": "G-103",
+    "nodeId": "G-103",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "aliases": [
+      "G-103"
+    ]
+  },
+  {
+    "venueId": "G-101",
+    "displayName": "G-101",
+    "nodeId": "G-101",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "aliases": [
+      "G-101"
+    ]
+  },
+  {
+    "venueId": "G-104(B)",
+    "displayName": "G-104(b)",
+    "nodeId": "G-104(B)",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "aliases": [
+      "G104B",
+      "G-104B",
+      "G-104(B)",
+      "G104b",
+      "G-104b"
+    ]
+  },
+  {
+    "venueId": "G-102",
+    "displayName": "G-102",
+    "nodeId": "G-102",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "aliases": [
+      "G-102"
+    ]
+  },
+  {
+    "venueId": "G-305",
+    "displayName": "G-305",
+    "nodeId": "G-305",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "G-305"
+    ]
+  },
+  {
+    "venueId": "G-301",
+    "displayName": "G-301",
+    "nodeId": "G-301",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "G-301"
+    ]
+  },
+  {
+    "venueId": "G-302",
+    "displayName": "G-302",
+    "nodeId": "G-302",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "G-302"
+    ]
+  },
+  {
+    "venueId": "G-303",
+    "displayName": "G-303",
+    "nodeId": "G-303",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "G-303"
+    ]
+  },
+  {
+    "venueId": "G-309",
+    "displayName": "G-309",
+    "nodeId": "G-309",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "G-309"
+    ]
+  },
+  {
+    "venueId": "G-306",
+    "displayName": "G-306",
+    "nodeId": "G-306",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "G-306"
+    ]
+  },
+  {
+    "venueId": "G-307",
+    "displayName": "G-307",
+    "nodeId": "G-307",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "G-307"
+    ]
+  },
+  {
+    "venueId": "G-308",
+    "displayName": "G-308",
+    "nodeId": "G-308",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "G-308"
+    ]
+  },
+  {
+    "venueId": "G-310",
+    "displayName": "G-310",
+    "nodeId": "G-310",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "G-310"
+    ]
+  },
+  {
+    "venueId": "H-001(C)",
+    "displayName": "H-001(c)",
+    "nodeId": "H-001(C)",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "aliases": [
+      "H001C",
+      "H-001C",
+      "H-001(C)",
+      "H001c",
+      "H-001c"
+    ]
+  },
+  {
+    "venueId": "H-001(B)",
+    "displayName": "H-001(b)",
+    "nodeId": "H-001(B)",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "aliases": [
+      "H001B",
+      "H-001B",
+      "H-001(B)",
+      "H001b",
+      "H-001b"
+    ]
+  },
+  {
+    "venueId": "H-001(A)",
+    "displayName": "H-001(a)",
+    "nodeId": "H-001(A)",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "aliases": [
+      "H001A",
+      "H-001A",
+      "H-001(A)",
+      "H001a",
+      "H-001a"
+    ]
+  },
+  {
+    "venueId": "H-001",
+    "displayName": "H-001",
+    "nodeId": "H-001",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "aliases": [
+      "H-001"
+    ]
+  },
+  {
+    "venueId": "H-001(D)",
+    "displayName": "H-001(d)",
+    "nodeId": "H-001(D)",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "aliases": [
+      "H001D",
+      "H-001D",
+      "H-001(D)",
+      "H001d",
+      "H-001d"
+    ]
+  },
+  {
+    "venueId": "H-305",
+    "displayName": "H-305",
+    "nodeId": "H-305",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H-305"
+    ]
+  },
+  {
+    "venueId": "H-310",
+    "displayName": "H-310",
+    "nodeId": "H-310",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H-310"
+    ]
+  },
+  {
+    "venueId": "H-303",
+    "displayName": "H-303",
+    "nodeId": "H-303",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H-303"
+    ]
+  },
+  {
+    "venueId": "H-304",
+    "displayName": "H-304",
+    "nodeId": "H-304",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H-304"
+    ]
+  },
+  {
+    "venueId": "H-302(A)",
+    "displayName": "H-302(a)",
+    "nodeId": "H-302(A)",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H302A",
+      "H-302A",
+      "H-302(A)",
+      "H302a",
+      "H-302a"
+    ]
+  },
+  {
+    "venueId": "H-302(B)",
+    "displayName": "H-302(b)",
+    "nodeId": "H-302(B)",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H302B",
+      "H-302B",
+      "H-302(B)",
+      "H302b",
+      "H-302b"
+    ]
+  },
+  {
+    "venueId": "H-306",
+    "displayName": "H-306",
+    "nodeId": "H-306",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H-306"
+    ]
+  },
+  {
+    "venueId": "H-307",
+    "displayName": "H-307",
+    "nodeId": "H-307",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H-307"
+    ]
+  },
+  {
+    "venueId": "H-308",
+    "displayName": "H-308",
+    "nodeId": "H-308",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H-308"
+    ]
+  },
+  {
+    "venueId": "H-311",
+    "displayName": "H-311",
+    "nodeId": "H-311",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H-311"
+    ]
+  },
+  {
+    "venueId": "H-309",
+    "displayName": "H-309",
+    "nodeId": "H-309",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H-309"
+    ]
+  },
+  {
+    "venueId": "H-301(B)",
+    "displayName": "H-301(b)",
+    "nodeId": "H-301(B)",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H301B",
+      "H-301B",
+      "H-301(B)",
+      "H301b",
+      "H-301b"
+    ]
+  },
+  {
+    "venueId": "H-309@H-basement-1-copy-2",
+    "displayName": "H-309 · room 2",
+    "nodeId": "H-309@H-basement-1-copy-2",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H-309"
+    ]
+  },
+  {
+    "venueId": "H-301(A)",
+    "displayName": "H-301(a)",
+    "nodeId": "H-301(A)",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "aliases": [
+      "H301A",
+      "H-301A",
+      "H-301(A)",
+      "H301a",
+      "H-301a"
+    ]
+  },
+  {
+    "venueId": "B-310(a)@B-second-copy-2",
+    "displayName": "B-310(a) · room 2",
+    "nodeId": "B-310(a)@B-second-copy-2",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B310a",
+      "B-310a",
+      "B-310(A)"
+    ]
+  },
+  {
+    "venueId": "B-305(a)@B-second-copy-2",
+    "displayName": "B-305(a) · room 2",
+    "nodeId": "B-305(a)@B-second-copy-2",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "aliases": [
+      "B305a",
+      "B-305a",
+      "B-305(A)"
+    ]
+  },
+  {
+    "venueId": "A-105A1",
+    "displayName": "A-105A1",
+    "nodeId": "A-105A1",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A-105A1"
+    ]
+  },
+  {
+    "venueId": "A-105A2",
+    "displayName": "A-105A2",
+    "nodeId": "A-105A2",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A-105A2"
+    ]
+  },
+  {
+    "venueId": "A-Reception",
+    "displayName": "Reception",
+    "nodeId": "A-Reception",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "Reception desk"
+    ]
+  },
+  {
+    "venueId": "A-Lobby",
+    "displayName": "Lobby",
+    "nodeId": "A-Lobby",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A Block lobby"
+    ]
+  },
+  {
+    "venueId": "A-Porch",
+    "displayName": "Porch",
+    "nodeId": "A-Porch",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A Block porch"
+    ]
+  },
+  {
+    "venueId": "A-Store",
+    "displayName": "Store",
+    "nodeId": "A-Store",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "A store"
+    ]
+  },
+  {
+    "venueId": "A-Staff-Toilet",
+    "displayName": "Staff Toilet",
+    "nodeId": "A-Staff-Toilet",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "aliases": [
+      "Staff restroom"
+    ]
+  },
+  {
+    "venueId": "G-211",
+    "displayName": "G-211",
+    "nodeId": "G-211",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G-211"
+    ]
+  },
+  {
+    "venueId": "G-213",
+    "displayName": "G-213",
+    "nodeId": "G-213",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G-213"
+    ]
+  },
+  {
+    "venueId": "G-214",
+    "displayName": "G-214",
+    "nodeId": "G-214",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G-214"
+    ]
+  },
+  {
+    "venueId": "G-208",
+    "displayName": "G-208",
+    "nodeId": "G-208",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G-208"
+    ]
+  },
+  {
+    "venueId": "G-207",
+    "displayName": "G-207",
+    "nodeId": "G-207",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G-207"
+    ]
+  },
+  {
+    "venueId": "G-206",
+    "displayName": "G-206",
+    "nodeId": "G-206",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G-206"
+    ]
+  },
+  {
+    "venueId": "G-205",
+    "displayName": "G-205",
+    "nodeId": "G-205",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "aliases": [
+      "G-205"
+    ]
+  },
+  {
+    "venueId": "G-106",
+    "displayName": "G-106",
+    "nodeId": "G-106",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "aliases": [
+      "G-106"
+    ]
+  },
+  {
+    "venueId": "G-106(a)",
+    "displayName": "G-106(a)",
+    "nodeId": "G-106(a)",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "aliases": [
+      "G106a",
+      "G-106a",
+      "G-106(A)"
+    ]
+  },
+  {
+    "venueId": "G-107",
+    "displayName": "G-107",
+    "nodeId": "G-107",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "aliases": [
+      "G-107"
+    ]
+  },
+  {
+    "venueId": "G-107(a)",
+    "displayName": "G-107(a)",
+    "nodeId": "G-107(a)",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "aliases": [
+      "G107a",
+      "G-107a",
+      "G-107(A)"
+    ]
+  },
+  {
+    "venueId": "G-311",
+    "displayName": "G-311",
+    "nodeId": "G-311",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "G-311"
+    ]
+  },
+  {
+    "venueId": "G-312",
+    "displayName": "G-312",
+    "nodeId": "G-312",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "G-312"
+    ]
+  },
+  {
+    "venueId": "G-313",
+    "displayName": "G-313",
+    "nodeId": "G-313",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "G-313"
+    ]
+  },
+  {
+    "venueId": "G-314",
+    "displayName": "G-314",
+    "nodeId": "G-314",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "aliases": [
+      "G-314"
+    ]
+  },
+  {
+    "venueId": "G-409",
+    "displayName": "G-409",
+    "nodeId": "G-409",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "aliases": [
+      "G-409"
+    ]
+  },
+  {
+    "venueId": "G-406",
+    "displayName": "G-406",
+    "nodeId": "G-406",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "aliases": [
+      "G-406"
+    ]
+  },
+  {
+    "venueId": "G-407",
+    "displayName": "G-407",
+    "nodeId": "G-407",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "aliases": [
+      "G-407"
+    ]
+  },
+  {
+    "venueId": "G-408",
+    "displayName": "G-408",
+    "nodeId": "G-408",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "aliases": [
+      "G-408"
+    ]
+  },
+  {
+    "venueId": "G-410",
+    "displayName": "G-410",
+    "nodeId": "G-410",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "aliases": [
+      "G-410"
+    ]
+  },
+  {
+    "venueId": "G-411",
+    "displayName": "G-411",
+    "nodeId": "G-411",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "aliases": [
+      "G-411"
+    ]
+  },
+  {
+    "venueId": "G-412",
+    "displayName": "G-412",
+    "nodeId": "G-412",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "aliases": [
+      "G-412"
+    ]
+  },
+  {
+    "venueId": "G-413",
+    "displayName": "G-413",
+    "nodeId": "G-413",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "aliases": [
+      "G-413"
+    ]
+  },
+  {
+    "venueId": "G-414",
+    "displayName": "G-414",
+    "nodeId": "G-414",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "aliases": [
+      "G-414"
+    ]
+  },
+  {
+    "venueId": "C-004",
+    "displayName": "C-004",
+    "nodeId": "C-004",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "aliases": [
+      "C-004"
+    ]
+  },
+  {
+    "venueId": "C-003",
+    "displayName": "C-003",
+    "nodeId": "C-003",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "aliases": [
+      "C-003"
+    ]
+  }
+]

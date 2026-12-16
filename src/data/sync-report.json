@@ -1,0 +1,22 @@
+{
+  "eventCount": 34,
+  "unmatched": [
+    "Cloud in Space: Workshop — Senetoos Hall",
+    "Soliton — A304",
+    "Build Tall — B02",
+    "Mentors Meet — B106(Guest Refreshments)",
+    "Arduino IOI — B04 (Hall)",
+    "Circuit Safari — B11",
+    "Cyber Security Navigator — B304"
+  ],
+  "empty": [
+    "Prompt Beyond : SkillFi"
+  ],
+  "unparsed": [
+    "Career Developement: Msigma — blank"
+  ],
+  "overlaps": [
+    "A-308 — Life Beyond Earth: Debate / Myosa and aiot",
+    "B-109 — World Beyond Wifi / Idea to Product : CreAct"
+  ]
+}

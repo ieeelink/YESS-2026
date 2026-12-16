@@ -1,0 +1,173 @@
+{
+  "issues": [
+    "Missing existing link endpoint: {'from': 'H-basement-1:stair:west', 'to': 'H-ground:stair:west', 'type': 'stair', 'confirmed': True}",
+    "Missing existing link endpoint: {'from': 'H-basement-1:stair:east', 'to': 'H-ground:stair:east', 'type': 'stair', 'confirmed': True}"
+  ],
+  "guessedDoors": [
+    [
+      "H-basement",
+      "H-001",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-001(d)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-001(c)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-001(b)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-001(a)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-002",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-003",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-basement-toilet",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-basement-wc",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-304",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-302(a)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-302(b)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-303",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-301(b)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-301(a)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-306",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-307",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-308",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-309",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-310",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-311",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-305",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-toilet-1",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-toilet-2",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-toilet-3",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-wc-1",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-wc-2",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-wc-3",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-wc-4",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-toilet-4",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-toilet-5",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-toilet-6",
+      "wall midpoint"
+    ]
+  ],
+  "geometryChanges": [
+    "H-basement-1: trimmed H-304 at a shared wall",
+    "H-basement-1: trimmed H-303 at a shared wall",
+    "H-basement-1: trimmed H-310 at a shared wall"
+  ]
+}

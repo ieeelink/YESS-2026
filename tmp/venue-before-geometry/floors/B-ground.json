@@ -1,0 +1,636 @@
+{
+  "id": "B-ground",
+  "block": "B",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    650
+  ],
+  "rooms": [
+    {
+      "id": "B-113",
+      "label": "B-113",
+      "type": "room",
+      "box": [
+        125,
+        96,
+        105,
+        112
+      ],
+      "door": [
+        230,
+        180.0
+      ],
+      "corridor": "B-ground:west",
+      "confirmed": true
+    },
+    {
+      "id": "B-111",
+      "label": "B-111",
+      "type": "room",
+      "box": [
+        125,
+        208,
+        105,
+        100
+      ],
+      "door": [
+        230,
+        283.0
+      ],
+      "corridor": "B-ground:west",
+      "confirmed": true
+    },
+    {
+      "id": "B-109",
+      "label": "B-109",
+      "type": "room",
+      "box": [
+        125,
+        308,
+        105,
+        122
+      ],
+      "door": [
+        230,
+        399.5
+      ],
+      "corridor": "B-ground:west",
+      "confirmed": true
+    },
+    {
+      "id": "B-115",
+      "label": "B-115",
+      "type": "room",
+      "box": [
+        272,
+        208,
+        85,
+        100
+      ],
+      "door": [
+        272,
+        283.0
+      ],
+      "corridor": "B-ground:west",
+      "confirmed": true
+    },
+    {
+      "id": "B-117",
+      "label": "B-117",
+      "type": "room",
+      "box": [
+        272,
+        308,
+        85,
+        122
+      ],
+      "door": [
+        272,
+        399.5
+      ],
+      "corridor": "B-ground:west",
+      "confirmed": true
+    },
+    {
+      "id": "B-112",
+      "label": "B-112",
+      "type": "room",
+      "box": [
+        970,
+        96,
+        105,
+        112
+      ],
+      "door": [
+        970,
+        180.0
+      ],
+      "corridor": "B-ground:east",
+      "confirmed": true
+    },
+    {
+      "id": "B-110",
+      "label": "B-110",
+      "type": "room",
+      "box": [
+        970,
+        253,
+        105,
+        55
+      ],
+      "door": [
+        970,
+        294.25
+      ],
+      "corridor": "B-ground:east",
+      "confirmed": true
+    },
+    {
+      "id": "B-108",
+      "label": "B-108",
+      "type": "room",
+      "box": [
+        970,
+        308,
+        105,
+        122
+      ],
+      "door": [
+        970,
+        399.5
+      ],
+      "corridor": "B-ground:east",
+      "confirmed": true
+    },
+    {
+      "id": "B-114(a)",
+      "label": "B-114(a)",
+      "type": "room",
+      "box": [
+        845,
+        208,
+        83,
+        43
+      ],
+      "door": [
+        928,
+        240.25
+      ],
+      "corridor": "B-ground:east",
+      "confirmed": true
+    },
+    {
+      "id": "B-114",
+      "label": "B-114",
+      "type": "room",
+      "box": [
+        845,
+        251,
+        83,
+        57
+      ],
+      "door": [
+        928,
+        293.75
+      ],
+      "corridor": "B-ground:east",
+      "confirmed": true
+    },
+    {
+      "id": "B-116",
+      "label": "B-116",
+      "type": "room",
+      "box": [
+        845,
+        308,
+        83,
+        122
+      ],
+      "door": [
+        928,
+        399.5
+      ],
+      "corridor": "B-ground:east",
+      "confirmed": true
+    },
+    {
+      "id": "B-110(a)",
+      "label": "B-110a",
+      "type": "room",
+      "box": [
+        970,
+        208,
+        38,
+        45
+      ],
+      "door": [
+        970,
+        241.75
+      ],
+      "corridor": "B-ground:east",
+      "confirmed": true
+    },
+    {
+      "id": "B-105(a)",
+      "label": "B-105(a)",
+      "type": "room",
+      "box": [
+        230,
+        468,
+        85,
+        125
+      ],
+      "door": [
+        293.75,
+        468
+      ],
+      "corridor": "B-ground:south",
+      "confirmed": true
+    },
+    {
+      "id": "B-105(b)",
+      "label": "B-105(b)",
+      "type": "room",
+      "box": [
+        315,
+        468,
+        85,
+        125
+      ],
+      "door": [
+        378.75,
+        468
+      ],
+      "corridor": "B-ground:south",
+      "confirmed": true
+    },
+    {
+      "id": "B-102",
+      "label": "B-102",
+      "type": "room",
+      "box": [
+        400,
+        468,
+        85,
+        125
+      ],
+      "door": [
+        463.75,
+        468
+      ],
+      "corridor": "B-ground:south",
+      "confirmed": true
+    },
+    {
+      "id": "B-101",
+      "label": "B-101",
+      "type": "room",
+      "box": [
+        485,
+        468,
+        65,
+        125
+      ],
+      "door": [
+        533.75,
+        468
+      ],
+      "corridor": "B-ground:south",
+      "confirmed": true
+    },
+    {
+      "id": "B-100",
+      "label": "B-100",
+      "type": "room",
+      "box": [
+        590,
+        468,
+        95,
+        125
+      ],
+      "door": [
+        661.25,
+        468
+      ],
+      "corridor": "B-ground:south",
+      "confirmed": true
+    },
+    {
+      "id": "B-103",
+      "label": "B-103",
+      "type": "room",
+      "box": [
+        685,
+        468,
+        85,
+        125
+      ],
+      "door": [
+        748.75,
+        468
+      ],
+      "corridor": "B-ground:south",
+      "confirmed": true
+    },
+    {
+      "id": "B-104",
+      "label": "B-104",
+      "type": "hall",
+      "box": [
+        770,
+        468,
+        200,
+        125
+      ],
+      "door": [
+        920.0,
+        468
+      ],
+      "corridor": "B-ground:south",
+      "confirmed": true,
+      "hallName": "Shannon Hall",
+      "aliases": [
+        "Shanon Hall",
+        "Shannon"
+      ]
+    }
+  ],
+  "toilets": [
+    {
+      "id": "B-107",
+      "label": "B-107",
+      "type": "facility",
+      "box": [
+        125,
+        468,
+        65,
+        65
+      ],
+      "door": [
+        173.75,
+        468
+      ],
+      "corridor": "B-ground:south",
+      "confirmed": true,
+      "aliases": [
+        "Toilet"
+      ],
+      "facility": "toilet"
+    },
+    {
+      "id": "B-ground-gents-toilet",
+      "label": "Gents’ Toilet",
+      "type": "facility",
+      "box": [
+        1010,
+        468,
+        65,
+        65
+      ],
+      "door": [
+        1058.75,
+        468
+      ],
+      "corridor": "B-ground:south",
+      "confirmed": true,
+      "aliases": [
+        "Toilet"
+      ],
+      "facility": "toilet"
+    }
+  ],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "B-ground:west",
+      "box": [
+        230,
+        96,
+        42,
+        372
+      ],
+      "spine": [
+        [
+          251,
+          96
+        ],
+        [
+          251,
+          468
+        ]
+      ],
+      "label": "West verandah"
+    },
+    {
+      "id": "B-ground:east",
+      "box": [
+        928,
+        96,
+        42,
+        372
+      ],
+      "spine": [
+        [
+          949,
+          96
+        ],
+        [
+          949,
+          468
+        ]
+      ],
+      "label": "East verandah"
+    },
+    {
+      "id": "B-ground:south",
+      "box": [
+        125,
+        430,
+        950,
+        38
+      ],
+      "spine": [
+        [
+          125,
+          449
+        ],
+        [
+          1075,
+          449
+        ]
+      ],
+      "label": "South verandah"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "B-ground:stair:north-west",
+      "shaft": "north-west",
+      "box": [
+        180,
+        50,
+        92,
+        46
+      ],
+      "point": [
+        251,
+        96
+      ],
+      "corridor": "B-ground:west"
+    },
+    {
+      "id": "B-ground:stair:north-east",
+      "shaft": "north-east",
+      "box": [
+        928,
+        50,
+        92,
+        46
+      ],
+      "point": [
+        949,
+        96
+      ],
+      "corridor": "B-ground:east"
+    },
+    {
+      "id": "B-ground:stair:south-west",
+      "shaft": "south-west",
+      "box": [
+        190,
+        468,
+        40,
+        82
+      ],
+      "point": [
+        210,
+        468
+      ],
+      "corridor": "B-ground:south"
+    },
+    {
+      "id": "B-ground:stair:centre",
+      "shaft": "centre",
+      "box": [
+        550,
+        468,
+        40,
+        82
+      ],
+      "point": [
+        570,
+        468
+      ],
+      "corridor": "B-ground:south"
+    },
+    {
+      "id": "B-ground:stair:south-east",
+      "shaft": "south-east",
+      "box": [
+        970,
+        468,
+        40,
+        82
+      ],
+      "point": [
+        990,
+        468
+      ],
+      "corridor": "B-ground:south"
+    }
+  ],
+  "lifts": [
+    {
+      "id": "B-ground:lift:north-east-lift",
+      "shaft": "north-east-lift",
+      "box": [
+        885,
+        50,
+        43,
+        46
+      ],
+      "point": [
+        928,
+        96
+      ],
+      "corridor": "B-ground:east"
+    }
+  ],
+  "entries": [
+    {
+      "id": "B-ground:entry:south-west",
+      "point": [
+        210,
+        449
+      ],
+      "corridor": "B-ground:south",
+      "label": "South-west entry",
+      "confirmed": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "B-ground:west",
+      "b": "B-ground:south",
+      "point": [
+        251,
+        449
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "B-ground:east",
+      "b": "B-ground:south",
+      "point": [
+        949,
+        449
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "to": "B-first:stair:north-west",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-ground:stair:north-west"
+    },
+    {
+      "to": "B-first:stair:north-east",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-ground:stair:north-east"
+    },
+    {
+      "to": "B-first:stair:south-west",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-ground:stair:south-west"
+    },
+    {
+      "to": "B-first:stair:centre",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-ground:stair:centre"
+    },
+    {
+      "to": "B-first:stair:south-east",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-ground:stair:south-east"
+    },
+    {
+      "to": "B-first:lift:north-east-lift",
+      "type": "lift",
+      "confirmed": true,
+      "from": "B-ground:lift:north-east-lift"
+    }
+  ],
+  "areas": [
+    {
+      "label": "Basketball court",
+      "box": [
+        430,
+        128,
+        340,
+        175
+      ],
+      "kind": "court"
+    },
+    {
+      "label": "OAT",
+      "box": [
+        552,
+        355,
+        112,
+        75
+      ],
+      "kind": "open"
+    }
+  ],
+  "labels": []
+}

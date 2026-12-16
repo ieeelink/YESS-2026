@@ -1,0 +1,7 @@
+.event-venue-list { padding: 0 clamp(17px, 2vw, 24px) 20px; }
+.event-venue-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 0; color: var(--ink-2); font-size: 14px; }
+.event-venue-item + .event-venue-item { border-top: 1px solid var(--line); }
+.event-venue-item small { display: block; color: var(--ink-3); font-size: 12px; margin-top: 3px; }
+.event-venue-item .event-tile__directions { flex: none; margin: 0; padding: 7px 10px; }
+.event-venue-list--detail, [data-special-event-meta] { padding: 16px 0; }
+@media (max-width: 420px) { .event-venue-item { flex-wrap: wrap; } }

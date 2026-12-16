@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050605">
+  <meta name="description" content="Find IEEE YESS 2026 venues and campus directions.">
+  <link rel="icon" href="../assets/YESS_Logo.svg" type="image/svg+xml">
+  <title>Venue map · IEEE YESS 2026</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="module" src="../src/venues/app.ts"></script>
+</head>
+<body class="events-body">
+  <main class="events-page venues-page" data-venues-page>
+    <header class="events-nav">
+      <a class="events-nav__brand" href="../" aria-label="IEEE YESS 2026 home"><img src="../assets/YESS_Logo.svg" width="1202" height="463" alt="IEEE YESS 2026"></a>
+      <button class="events-nav__menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="venuesMenu"><span aria-hidden="true"><i></i><i></i></span></button>
+    </header>
+    <div class="events-menu" id="venuesMenu" hidden><nav aria-label="Main navigation"><a href="../#top">Home</a><a href="../events/">Events</a><a href="./" aria-current="page">Venue map</a></nav></div>
+    <div class="venue-shell">
+      <header class="venues-heading"><p class="events-kicker">IEEE YESS’26 · MBCET</p><h1>Venue <span>map</span></h1><p>Explore floor maps and get directions across campus.</p></header>
+      <section class="venue-section" aria-labelledby="floorMapsTitle">
+        <h2 id="floorMapsTitle">A. Floor maps</h2>
+        <div class="venue-view-selects">
+          <label>Block<select data-view-block></select></label>
+          <label>Floor<select data-view-floor></select></label>
+        </div>
+        <div class="venue-map-card">
+          <div class="venue-map-heading"><h3 data-view-title>Floor map</h3></div>
+          <div class="venue-map-viewport" data-view-map tabindex="0" aria-label="Floor map. Select a room for details."></div>
+          <div class="venue-map-tools" role="group" aria-label="Floor map controls">
+            <button type="button" data-view-zoom="out" aria-label="Zoom out">−</button><button type="button" data-view-zoom="in" aria-label="Zoom in">+</button><button type="button" data-view-zoom="reset">Reset</button>
+          </div>
+        </div>
+        <div class="venue-room-card" data-view-card aria-live="polite"><p>Select a room to see its details.</p></div>
+      </section>
+      <section class="venue-section" data-directions-section aria-labelledby="directionsTitle">
+      <h2 id="directionsTitle">B. Get directions</h2>
+      <form class="venue-controls" data-directions-form>
+        <div class="venue-picker" data-start-picker>
+          <label for="venueStart">Start point</label>
+          <input id="venueStart" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="startOptions" placeholder="Search a starting point" autocomplete="off">
+          <div id="startOptions" class="venue-options" role="listbox" aria-label="Starting points" hidden></div>
+        </div>
+        <div class="venue-picker" data-destination-picker>
+          <label for="venueDestination">Destination</label>
+          <input id="venueDestination" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="destinationOptions" placeholder="Search room, hall or block" autocomplete="off">
+          <div id="destinationOptions" class="venue-options" role="listbox" aria-label="Destinations" hidden></div>
+          <button class="venue-change" type="button" data-change hidden>Change destination</button>
+        </div>
+        <div class="venue-actions"><label class="venue-stepfree"><input type="checkbox" data-stepfree> Step-free route</label><button type="submit" class="btn">Get directions</button><button class="venue-lost" type="button" data-lost aria-expanded="false" aria-controls="lostPanel">I’m lost</button></div>
+      </form>
+      <section class="venue-lost-panel" id="lostPanel" hidden>
+        <h2>Where are you?</h2>
+        <div class="venue-lost-fields"><label>Block<select data-lost-block><option value="">Choose block</option></select></label><label>Floor<select data-lost-floor disabled><option value="">Choose floor</option></select></label><label>Nearest room<select data-lost-room disabled><option value="">Choose room</option></select></label></div>
+        <button type="button" data-lost-outside>I’m outside, pick a landmark</button> <button type="button" data-lost-use disabled>Use this start</button>
+      </section>
+      <p class="venue-status" data-status role="status" aria-live="polite"></p>
+      <div class="venue-facilities" aria-label="Find facilities"><span>Find nearby</span><button type="button" data-facility="girls-washroom">Girls washroom</button><button type="button" data-facility="boys-washroom">Boys washroom</button><button type="button" data-facility="any-washroom">Any washroom</button><button type="button" data-facility="canteen">Canteen</button><button type="button" data-facility="registration">Registration Desk</button><button type="button" data-facility="water">Drinking water</button></div>
+      <p class="venue-route-summary" data-summary hidden></p>
+      <div class="venue-leg-tabs" data-legs aria-label="Route steps" hidden></div>
+      <section class="venue-route-layout" data-route-panel aria-label="Venue map and directions" hidden>
+        <h3 data-step-title></h3>
+        <div class="venue-map-card">
+          <div class="venue-map-heading"><h3 data-map-title>Campus map</h3>
+            <div class="venue-map-switch" data-map-switch hidden><button type="button" data-map-mode="inside" aria-pressed="false">Inside block</button><button type="button" data-map-mode="campus" aria-pressed="true">Campus</button></div>
+          </div>
+          <div class="venue-map-viewport" data-viewport tabindex="0" aria-label="Interactive map. Use arrow keys to pan and plus or minus to zoom."></div>
+          <p class="venue-floor-change" data-floor-change hidden></p>
+            <div class="venue-map-parts venue-map-switch" data-map-parts role="group" aria-label="Route floor maps" hidden>
+              <button type="button" data-map-part-prev>Previous floor</button>
+              <span data-map-part-label aria-live="polite"></span>
+              <button type="button" data-map-part-next>Next floor</button>
+            </div>
+          <div class="venue-map-tools" role="group" aria-label="Map controls"><button type="button" data-zoom="out" aria-label="Zoom out">−</button><button type="button" data-zoom="in" aria-label="Zoom in">+</button><button type="button" data-zoom="reset">Reset</button><button type="button" data-fullscreen>Fullscreen</button></div>
+        </div>
+        <div class="venue-steps" data-steps></div>
+        <div class="venue-step-nav" data-step-nav hidden><button type="button" data-prev>Back</button><button type="button" data-next>Next</button><span data-arrived hidden>You have arrived</span></div>
+      </section>
+      <div class="venue-fallback" data-fallback hidden>
+        <p>Directions for this room aren't available yet. Here is where it is.</p>
+        <div class="venue-map-card"><div class="venue-map-viewport" data-fallback-map></div></div>
+      </div>
+      </section>
+    </div>
+    <footer class="events-footer"><span>© 2026 IEEE YESS</span><a href="../">Return to the summit</a></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,178 @@
+{
+  "id": "E-ground",
+  "block": "E",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    330
+  ],
+  "rooms": [
+    {
+      "id": "E-power-systems-lab",
+      "label": "Power Systems Lab",
+      "type": "lab",
+      "box": [
+        30,
+        35,
+        190,
+        220
+      ],
+      "door": [
+        172.5,
+        255
+      ],
+      "corridor": "E-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "E-digital-lab",
+      "label": "Digital Lab",
+      "type": "lab",
+      "box": [
+        220,
+        35,
+        210,
+        220
+      ],
+      "door": [
+        377.5,
+        255
+      ],
+      "corridor": "E-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "E-staff",
+      "label": "Staff",
+      "type": "facility",
+      "box": [
+        430,
+        35,
+        120,
+        220
+      ],
+      "door": [
+        520.0,
+        255
+      ],
+      "corridor": "E-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "E-store",
+      "label": "Store",
+      "type": "facility",
+      "box": [
+        550,
+        35,
+        75,
+        220
+      ],
+      "door": [
+        606.25,
+        255
+      ],
+      "corridor": "E-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "E-drives-lab",
+      "label": "Drives Lab",
+      "type": "lab",
+      "box": [
+        625,
+        35,
+        170,
+        220
+      ],
+      "door": [
+        752.5,
+        255
+      ],
+      "corridor": "E-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "E-11",
+      "label": "E-11",
+      "type": "lab",
+      "box": [
+        795,
+        35,
+        370,
+        220
+      ],
+      "door": [
+        1072.5,
+        255
+      ],
+      "corridor": "E-ground:passage",
+      "confirmed": true,
+      "hallName": "Electrical Machines Lab"
+    }
+  ],
+  "toilets": [
+    {
+      "id": "E-toilet",
+      "label": "Toilet",
+      "type": "facility",
+      "box": [
+        0,
+        255,
+        30,
+        55
+      ],
+      "door": [
+        30,
+        296.25
+      ],
+      "corridor": "E-ground:passage",
+      "confirmed": true,
+      "facility": "toilet"
+    }
+  ],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "E-ground:passage",
+      "box": [
+        30,
+        255,
+        1135,
+        55
+      ],
+      "spine": [
+        [
+          30,
+          282.5
+        ],
+        [
+          1165,
+          282.5
+        ]
+      ],
+      "label": "3 m wide passage"
+    }
+  ],
+  "stairs": [],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "E-ground:entry:ramp",
+      "point": [
+        1165,
+        282.5
+      ],
+      "corridor": "E-ground:passage",
+      "label": "Ramp entry",
+      "confirmed": true
+    }
+  ],
+  "joins": [],
+  "connections": [],
+  "areas": [],
+  "labels": []
+}

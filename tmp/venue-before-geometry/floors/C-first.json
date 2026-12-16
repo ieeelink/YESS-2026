@@ -1,0 +1,231 @@
+{
+  "id": "C-first",
+  "block": "C",
+  "label": "First Floor",
+  "level": 1,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    480
+  ],
+  "rooms": [
+    {
+      "id": "C-204",
+      "label": "C-204",
+      "type": "lab",
+      "box": [
+        80,
+        175,
+        215,
+        265
+      ],
+      "door": [
+        241.25,
+        175
+      ],
+      "corridor": "C-first:hallway",
+      "confirmed": true,
+      "hallName": "Networking Lab",
+      "aliases": [
+        "Networking Lab"
+      ]
+    },
+    {
+      "id": "C-203",
+      "label": "C-203",
+      "type": "lab",
+      "box": [
+        380,
+        175,
+        245,
+        265
+      ],
+      "door": [
+        563.75,
+        175
+      ],
+      "corridor": "C-first:hallway",
+      "confirmed": true,
+      "hallName": "Software Lab-3",
+      "aliases": [
+        "Software Lab-3"
+      ]
+    },
+    {
+      "id": "C-202",
+      "label": "C-202",
+      "type": "lab",
+      "box": [
+        625,
+        175,
+        245,
+        265
+      ],
+      "door": [
+        808.75,
+        175
+      ],
+      "corridor": "C-first:hallway",
+      "confirmed": true,
+      "hallName": "Software Lab-2",
+      "aliases": [
+        "Software Lab-2"
+      ]
+    },
+    {
+      "id": "C-201",
+      "label": "C-201",
+      "type": "lab",
+      "box": [
+        870,
+        175,
+        250,
+        265
+      ],
+      "door": [
+        1057.5,
+        175
+      ],
+      "corridor": "C-first:hallway",
+      "confirmed": true,
+      "hallName": "Software Lab-1",
+      "aliases": [
+        "Software Lab-1"
+      ]
+    },
+    {
+      "id": "C-itms",
+      "label": "ITMS",
+      "type": "facility",
+      "box": [
+        295,
+        175,
+        85,
+        130
+      ],
+      "door": [
+        358.75,
+        175
+      ],
+      "corridor": "C-first:hallway",
+      "confirmed": true
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "C-first:hallway",
+      "box": [
+        80,
+        115,
+        1040,
+        60
+      ],
+      "spine": [
+        [
+          80,
+          145.0
+        ],
+        [
+          1120,
+          145.0
+        ]
+      ],
+      "label": "Hallway"
+    },
+    {
+      "id": "C-first:passage",
+      "box": [
+        230,
+        40,
+        65,
+        75
+      ],
+      "spine": [
+        [
+          262.5,
+          40
+        ],
+        [
+          262.5,
+          115
+        ]
+      ],
+      "label": "Passage"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "C-first:stair:west",
+      "shaft": "west",
+      "box": [
+        20,
+        55,
+        60,
+        120
+      ],
+      "point": [
+        80,
+        145
+      ],
+      "corridor": "C-first:hallway"
+    },
+    {
+      "id": "C-first:stair:east",
+      "shaft": "east",
+      "box": [
+        1120,
+        55,
+        60,
+        120
+      ],
+      "point": [
+        1120,
+        145
+      ],
+      "corridor": "C-first:hallway"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "C-first:entry:h-passage",
+      "point": [
+        262,
+        40
+      ],
+      "corridor": "C-first:passage",
+      "label": "Passage to H Block",
+      "confirmed": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "C-first:hallway",
+      "b": "C-first:passage",
+      "point": [
+        262,
+        115
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "C-first:stair:west",
+      "to": "C-second:stair:west",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "C-first:stair:east",
+      "to": "C-second:stair:east",
+      "type": "stair",
+      "confirmed": true
+    }
+  ],
+  "areas": [],
+  "labels": []
+}

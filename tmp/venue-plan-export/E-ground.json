@@ -1,0 +1,384 @@
+{
+  "id": "E-ground",
+  "block": "E",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    7909,
+    1774
+  ],
+  "rooms": [
+    {
+      "id": "E-power-systems-lab",
+      "label": "Power Systems Lab",
+      "type": "lab",
+      "box": [
+        61,
+        26,
+        1694,
+        1293
+      ],
+      "planBox": [
+        61,
+        26,
+        1694,
+        1293
+      ],
+      "source": "plan",
+      "sourceLabel": "POWER SYSTEMS LAB",
+      "printedLabel": "POWER SYSTEMS LAB",
+      "door": [
+        1755.0,
+        1319.0
+      ],
+      "corridor": "E-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        732,
+        695
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "E-digital-lab",
+      "label": "Digital Lab",
+      "type": "lab",
+      "box": [
+        1755,
+        26,
+        1672,
+        1293
+      ],
+      "planBox": [
+        1755,
+        26,
+        1672,
+        1293
+      ],
+      "source": "plan",
+      "sourceLabel": "DIGITAL LAB",
+      "printedLabel": "DIGITAL LAB",
+      "door": [
+        3427.0,
+        1319.0
+      ],
+      "corridor": "E-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        2366,
+        695
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "E-staff",
+      "label": "Staff",
+      "type": "facility",
+      "box": [
+        3427,
+        452,
+        859,
+        867
+      ],
+      "planBox": [
+        3427,
+        452,
+        859,
+        867
+      ],
+      "source": "plan",
+      "sourceLabel": "STAFF",
+      "printedLabel": "STAFF",
+      "door": [
+        4286.0,
+        1102.25
+      ],
+      "corridor": "E-ground:service-access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        3673,
+        713
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "E-superintendent",
+      "label": "Workshop Superintendent",
+      "type": "room",
+      "box": [
+        3427,
+        26,
+        859,
+        426
+      ],
+      "planBox": [
+        3427,
+        26,
+        859,
+        426
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          3427,
+          26
+        ],
+        [
+          4113,
+          26
+        ],
+        [
+          4113,
+          320
+        ],
+        [
+          4286,
+          320
+        ],
+        [
+          4286,
+          452
+        ],
+        [
+          3427,
+          452
+        ]
+      ],
+      "sourceLabel": "Workshop Superintendent",
+      "printedLabel": "Workshop Superintendent",
+      "door": [
+        4286.0,
+        386.0
+      ],
+      "corridor": "E-ground:service-access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        3766,
+        230
+      ],
+      "labelAngle": 0.0,
+      "accessRoom": "E-store"
+    },
+    {
+      "id": "E-store",
+      "label": "Store",
+      "type": "facility",
+      "box": [
+        4286,
+        26,
+        442,
+        866
+      ],
+      "planBox": [
+        4286,
+        26,
+        442,
+        866
+      ],
+      "source": "plan",
+      "sourceLabel": "STORE",
+      "printedLabel": "STORE",
+      "door": [
+        4507.0,
+        892.0
+      ],
+      "corridor": "E-ground:service-access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        4521,
+        441
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "E-drives-lab",
+      "label": "Drives Lab",
+      "type": "lab",
+      "box": [
+        4728,
+        26,
+        1252,
+        1293
+      ],
+      "planBox": [
+        4728,
+        26,
+        1252,
+        1293
+      ],
+      "source": "plan",
+      "sourceLabel": "DRIVES LAB",
+      "printedLabel": "DRIVES LAB",
+      "door": [
+        5980.0,
+        1319.0
+      ],
+      "corridor": "E-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        5404,
+        687
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "E-11",
+      "label": "E-11",
+      "type": "lab",
+      "box": [
+        5980,
+        26,
+        1726,
+        1293
+      ],
+      "planBox": [
+        5980,
+        26,
+        1726,
+        1293
+      ],
+      "source": "plan",
+      "sourceLabel": "E-11",
+      "printedLabel": "E-11",
+      "door": [
+        7706.0,
+        1319.0
+      ],
+      "corridor": "E-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Electrical Machines Lab",
+      "labelPoint": [
+        6816,
+        467
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "E-ground:passage",
+      "label": "Passage",
+      "box": [
+        50,
+        1319,
+        7656,
+        369
+      ],
+      "planBox": [
+        50,
+        1319,
+        7656,
+        369
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          50,
+          1503
+        ],
+        [
+          7706,
+          1503
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "E-ground:service-access",
+      "label": "Service access",
+      "box": [
+        4286,
+        892,
+        430,
+        427
+      ],
+      "planBox": [
+        4286,
+        892,
+        430,
+        427
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          4286,
+          1105
+        ],
+        [
+          4716,
+          1105
+        ]
+      ],
+      "hidden": true
+    }
+  ],
+  "stairs": [],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "E-ground:entry:ramp",
+      "point": [
+        3878,
+        1503
+      ],
+      "corridor": "E-ground:passage",
+      "label": "Ramp entry",
+      "confirmed": true
+    }
+  ],
+  "connections": [],
+  "areas": [],
+  "labels": [
+    {
+      "label": "PASSAGE",
+      "point": [
+        4292,
+        1477
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "ELECTRICAL MACHINES LAB",
+      "point": [
+        6885,
+        749
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "E-ground:passage",
+      "b": "E-ground:service-access",
+      "point": [
+        4501,
+        1319
+      ],
+      "confirmed": true
+    }
+  ],
+  "planSource": {
+    "page": 6,
+    "cropPixels": [
+      788,
+      1651,
+      8697,
+      3425
+    ],
+    "dpi": 200
+  }
+}

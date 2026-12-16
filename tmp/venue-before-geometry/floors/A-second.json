@@ -1,0 +1,360 @@
+{
+  "id": "A-second",
+  "block": "A",
+  "label": "Second Floor",
+  "level": 2,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    260
+  ],
+  "rooms": [
+    {
+      "id": "A-308",
+      "label": "A-308",
+      "type": "room",
+      "box": [
+        95,
+        30,
+        87,
+        88
+      ],
+      "door": [
+        160.25,
+        118
+      ],
+      "corridor": "A-second:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-306",
+      "label": "A-306",
+      "type": "room",
+      "box": [
+        182,
+        30,
+        87,
+        88
+      ],
+      "door": [
+        247.25,
+        118
+      ],
+      "corridor": "A-second:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-304(b)",
+      "label": "A-304(b)",
+      "type": "room",
+      "box": [
+        269,
+        30,
+        85,
+        88
+      ],
+      "door": [
+        332.75,
+        118
+      ],
+      "corridor": "A-second:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-304(a)",
+      "label": "A-304(a)",
+      "type": "room",
+      "box": [
+        354,
+        30,
+        86,
+        88
+      ],
+      "door": [
+        418.5,
+        118
+      ],
+      "corridor": "A-second:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-302",
+      "label": "A-302",
+      "type": "room",
+      "box": [
+        440,
+        30,
+        55,
+        88
+      ],
+      "door": [
+        481.25,
+        118
+      ],
+      "corridor": "A-second:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-301",
+      "label": "A-301",
+      "type": "room",
+      "box": [
+        585,
+        30,
+        57,
+        88
+      ],
+      "door": [
+        627.75,
+        118
+      ],
+      "corridor": "A-second:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-303",
+      "label": "A-303",
+      "type": "lab",
+      "box": [
+        642,
+        30,
+        171,
+        88
+      ],
+      "door": [
+        770.25,
+        118
+      ],
+      "corridor": "A-second:verandah",
+      "confirmed": true,
+      "hallName": "Physics Lab & Chemistry Lab"
+    },
+    {
+      "id": "A-305",
+      "label": "A-305",
+      "type": "room",
+      "box": [
+        813,
+        30,
+        86,
+        88
+      ],
+      "door": [
+        877.5,
+        118
+      ],
+      "corridor": "A-second:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-307",
+      "label": "A-307",
+      "type": "room",
+      "box": [
+        899,
+        30,
+        86,
+        88
+      ],
+      "door": [
+        963.5,
+        118
+      ],
+      "corridor": "A-second:verandah",
+      "confirmed": true,
+      "aliases": [
+        "A0307"
+      ]
+    },
+    {
+      "id": "A-vice-principal",
+      "label": "Vice Principal",
+      "type": "facility",
+      "box": [
+        495,
+        156,
+        90,
+        62
+      ],
+      "door": [
+        562.5,
+        156
+      ],
+      "corridor": "A-second:verandah",
+      "confirmed": true
+    }
+  ],
+  "toilets": [
+    {
+      "id": "A-310",
+      "label": "A-310",
+      "type": "facility",
+      "box": [
+        45,
+        89,
+        50,
+        29
+      ],
+      "door": [
+        82.5,
+        118
+      ],
+      "corridor": "A-second:verandah",
+      "confirmed": true,
+      "aliases": [
+        "Toilet"
+      ],
+      "facility": "toilet"
+    },
+    {
+      "id": "A-309",
+      "label": "A-309",
+      "type": "facility",
+      "box": [
+        985,
+        89,
+        40,
+        29
+      ],
+      "door": [
+        1015.0,
+        118
+      ],
+      "corridor": "A-second:verandah",
+      "confirmed": true,
+      "aliases": [
+        "Toilet"
+      ],
+      "facility": "toilet"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "A-second-cooler",
+      "label": "Cooler",
+      "type": "facility",
+      "box": [
+        0,
+        118,
+        45,
+        38
+      ],
+      "door": [
+        45,
+        146.5
+      ],
+      "corridor": "A-second:verandah",
+      "confirmed": true,
+      "aliases": [
+        "Drinking water"
+      ],
+      "facility": "water"
+    }
+  ],
+  "corridors": [
+    {
+      "id": "A-second:verandah",
+      "box": [
+        45,
+        118,
+        980,
+        38
+      ],
+      "spine": [
+        [
+          45,
+          137
+        ],
+        [
+          1025,
+          137
+        ]
+      ],
+      "label": "Verandah"
+    },
+    {
+      "id": "A-second:lobby",
+      "box": [
+        495,
+        100,
+        90,
+        18
+      ],
+      "spine": [
+        [
+          540,
+          100
+        ],
+        [
+          540,
+          118
+        ]
+      ],
+      "label": "Lobby"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "A-second:stair:west",
+      "shaft": "west",
+      "box": [
+        45,
+        156,
+        50,
+        62
+      ],
+      "point": [
+        70,
+        156
+      ],
+      "corridor": "A-second:verandah"
+    },
+    {
+      "id": "A-second:stair:centre",
+      "shaft": "centre",
+      "box": [
+        515,
+        30,
+        50,
+        70
+      ],
+      "point": [
+        540,
+        100
+      ],
+      "corridor": "A-second:lobby"
+    },
+    {
+      "id": "A-second:stair:east",
+      "shaft": "east",
+      "box": [
+        985,
+        156,
+        40,
+        62
+      ],
+      "point": [
+        1005,
+        156
+      ],
+      "corridor": "A-second:verandah"
+    }
+  ],
+  "lifts": [],
+  "entries": [],
+  "joins": [
+    {
+      "a": "A-second:verandah",
+      "b": "A-second:lobby",
+      "point": [
+        540,
+        118
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [],
+  "areas": [],
+  "labels": []
+}

@@ -1,0 +1,539 @@
+{
+  "id": "H-basement",
+  "block": "H",
+  "label": "Basement",
+  "level": -2,
+  "viewBox": [
+    0,
+    0,
+    3104,
+    4139
+  ],
+  "rooms": [
+    {
+      "id": "H-001",
+      "label": "H-001",
+      "type": "room",
+      "box": [
+        128,
+        112,
+        2020,
+        2553
+      ],
+      "planBox": [
+        128,
+        112,
+        2020,
+        2553
+      ],
+      "source": "plan",
+      "sourceLabel": "H-001",
+      "printedLabel": "H-001",
+      "door": [
+        2148.0,
+        2562.88
+      ],
+      "corridor": "H-basement:hall-walking",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        1154,
+        1813
+      ],
+      "labelAngle": 0.0,
+      "walkable": true
+    },
+    {
+      "id": "H-001(d)",
+      "label": "H-001(d)",
+      "type": "room",
+      "box": [
+        128,
+        2665,
+        363,
+        390
+      ],
+      "planBox": [
+        128,
+        2665,
+        363,
+        390
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          128,
+          2665
+        ],
+        [
+          491,
+          2665
+        ],
+        [
+          491,
+          3055
+        ],
+        [
+          305,
+          3055
+        ],
+        [
+          128,
+          2863
+        ]
+      ],
+      "sourceLabel": "H-001(d)",
+      "printedLabel": "H-001(d)",
+      "door": [
+        309.5,
+        2665.0
+      ],
+      "corridor": "H-basement:hall-walking",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        321,
+        2910
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-001(c)",
+      "label": "H-001(c)",
+      "type": "room",
+      "box": [
+        491,
+        2671,
+        336,
+        384
+      ],
+      "planBox": [
+        491,
+        2671,
+        336,
+        384
+      ],
+      "source": "plan",
+      "sourceLabel": "H-001(c)",
+      "printedLabel": "H-001(c)",
+      "door": [
+        659.0,
+        2671.0
+      ],
+      "corridor": "H-basement:hall-walking",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        654,
+        2906
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-001(b)",
+      "label": "H-001(b)",
+      "type": "room",
+      "box": [
+        1148,
+        2665,
+        327,
+        390
+      ],
+      "planBox": [
+        1148,
+        2665,
+        327,
+        390
+      ],
+      "source": "plan",
+      "sourceLabel": "H-001(b)",
+      "printedLabel": "H-001(b)",
+      "door": [
+        1311.5,
+        2665.0
+      ],
+      "corridor": "H-basement:hall-walking",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        1245,
+        2910
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-001(a)",
+      "label": "H-001(a)",
+      "type": "room",
+      "box": [
+        1475,
+        2665,
+        430,
+        390
+      ],
+      "planBox": [
+        1475,
+        2665,
+        430,
+        390
+      ],
+      "source": "plan",
+      "sourceLabel": "H-001(a)",
+      "printedLabel": "H-001(a)",
+      "door": [
+        1690.0,
+        2665.0
+      ],
+      "corridor": "H-basement:hall-walking",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        1765,
+        2885
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-002",
+      "label": "H-002",
+      "type": "lab",
+      "box": [
+        2485,
+        2651,
+        531,
+        1031
+      ],
+      "planBox": [
+        2485,
+        2651,
+        531,
+        1031
+      ],
+      "source": "plan",
+      "sourceLabel": "H-002",
+      "printedLabel": "H-002",
+      "door": [
+        2654.92,
+        3682.0
+      ],
+      "corridor": "H-basement:wash-access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "C.N.C Lab",
+      "labelPoint": [
+        2741,
+        3135
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-003",
+      "label": "H-003",
+      "type": "room",
+      "box": [
+        2493,
+        3836,
+        512,
+        230
+      ],
+      "planBox": [
+        2493,
+        3836,
+        512,
+        230
+      ],
+      "source": "plan",
+      "sourceLabel": "H-003",
+      "printedLabel": "H-003",
+      "door": [
+        2661.96,
+        3836.0
+      ],
+      "corridor": "H-basement:wash-access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        2797,
+        3952
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "H-basement:entrance-hall",
+      "label": "Entrance hall",
+      "box": [
+        1905,
+        2665,
+        580,
+        1021
+      ],
+      "planBox": [
+        1905,
+        2665,
+        580,
+        1021
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2195,
+          2665
+        ],
+        [
+          2195,
+          3686
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "H-basement:hall-walking",
+      "label": "Hall walking",
+      "box": [
+        128,
+        2464,
+        2020,
+        201
+      ],
+      "planBox": [
+        128,
+        2464,
+        2020,
+        201
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          128,
+          2564
+        ],
+        [
+          2148,
+          2564
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-basement:entry",
+      "label": "Entry",
+      "box": [
+        2161,
+        3686,
+        324,
+        389
+      ],
+      "planBox": [
+        2161,
+        3686,
+        324,
+        389
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2323,
+          3686
+        ],
+        [
+          2323,
+          4075
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-basement:wash-access",
+      "label": "Wash access",
+      "box": [
+        2485,
+        3682,
+        335,
+        154
+      ],
+      "planBox": [
+        2485,
+        3682,
+        335,
+        154
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2485,
+          3759
+        ],
+        [
+          2820,
+          3759
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-basement:stair:entry:access",
+      "label": "Stair landing",
+      "box": [
+        2148,
+        2291,
+        337,
+        380
+      ],
+      "planBox": [
+        2148,
+        2291,
+        337,
+        380
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2316.5,
+          2291
+        ],
+        [
+          2316.5,
+          2671
+        ]
+      ],
+      "hidden": true
+    }
+  ],
+  "stairs": [
+    {
+      "id": "H-basement:stair:entry",
+      "shaft": "entry",
+      "box": [
+        2148,
+        2291,
+        337,
+        380
+      ],
+      "planBox": [
+        2148,
+        2291,
+        337,
+        380
+      ],
+      "source": "plan",
+      "point": [
+        2316,
+        2481
+      ],
+      "corridor": "H-basement:stair:entry:access"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "H-basement:entry:main",
+      "point": [
+        2323,
+        3880
+      ],
+      "corridor": "H-basement:entry",
+      "label": "Basement entry",
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "H-basement:stair:entry",
+      "to": "H-basement-1:stair:east",
+      "type": "stair",
+      "confirmed": false
+    }
+  ],
+  "areas": [],
+  "labels": [
+    {
+      "label": "C.N.C LAB",
+      "point": [
+        2756,
+        3229
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "ENTRANCE HALL",
+      "point": [
+        2153,
+        2888
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    }
+  ],
+  "joins": [
+    {
+      "a": "H-basement:entrance-hall",
+      "b": "H-basement:hall-walking",
+      "point": [
+        2067,
+        2665
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement:entrance-hall",
+      "b": "H-basement:entry",
+      "point": [
+        2377,
+        3686
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement:entrance-hall",
+      "b": "H-basement:wash-access",
+      "point": [
+        2485,
+        3685
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement:entrance-hall",
+      "b": "H-basement:stair:entry:access",
+      "point": [
+        2316,
+        2668
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement:hall-walking",
+      "b": "H-basement:stair:entry:access",
+      "point": [
+        2148,
+        2564
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement:entry",
+      "b": "H-basement:wash-access",
+      "point": [
+        2485,
+        3736
+      ],
+      "confirmed": true
+    }
+  ],
+  "planSource": {
+    "page": 14,
+    "cropPixels": [
+      2809,
+      1577,
+      5913,
+      5716
+    ],
+    "dpi": 200
+  }
+}

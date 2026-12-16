@@ -12,6 +12,13 @@ import { initHeroLight } from "./sections/hero";
 import { initNav } from "./sections/nav";
 import { initNotify } from "./sections/notify";
 import { initFooter } from "./sections/footer";
+import { initSpaNavigation } from "./spa-navigation";
+
+export function mountMainPage() {
+  const heroPage = document.querySelector<HTMLElement>(".hero");
+  if (!heroPage || document.body.dataset.mainMounted === "true") return;
+  document.body.dataset.mainMounted = "true";
+  initSpaNavigation();
 
 startCountdown(document.getElementById("count")!);
 
@@ -113,3 +120,6 @@ if (hostJourney) {
     });
   }
 }
+}
+
+if (document.querySelector(".hero")) mountMainPage();

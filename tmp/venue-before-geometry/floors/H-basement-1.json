@@ -1,0 +1,383 @@
+{
+  "id": "H-basement-1",
+  "block": "H",
+  "label": "Basement-1",
+  "level": -1,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    720
+  ],
+  "rooms": [
+    {
+      "id": "H-304",
+      "label": "H-304",
+      "type": "room",
+      "box": [
+        30,
+        85,
+        100,
+        160
+      ],
+      "door": [
+        105.0,
+        245
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true
+    },
+    {
+      "id": "H-302(b)",
+      "label": "H-302(b)",
+      "type": "room",
+      "box": [
+        130,
+        85,
+        40,
+        160
+      ],
+      "door": [
+        160.0,
+        245
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true
+    },
+    {
+      "id": "H-302(a)",
+      "label": "H-302(a)",
+      "type": "lab",
+      "box": [
+        170,
+        85,
+        115,
+        160
+      ],
+      "door": [
+        256.25,
+        245
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true,
+      "hallName": "Dynamics Lab"
+    },
+    {
+      "id": "H-303",
+      "label": "H-303",
+      "type": "room",
+      "box": [
+        30,
+        295,
+        100,
+        160
+      ],
+      "door": [
+        105.0,
+        295
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true
+    },
+    {
+      "id": "H-301(b)",
+      "label": "H-301(b)",
+      "type": "room",
+      "box": [
+        130,
+        295,
+        115,
+        160
+      ],
+      "door": [
+        216.25,
+        295
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true
+    },
+    {
+      "id": "H-301(a)",
+      "label": "H-301(a)",
+      "type": "lab",
+      "box": [
+        245,
+        295,
+        40,
+        160
+      ],
+      "door": [
+        275.0,
+        295
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true,
+      "hallName": "Vaimanika Aero Innovation Lab"
+    },
+    {
+      "id": "H-306",
+      "label": "H-306",
+      "type": "room",
+      "box": [
+        330,
+        295,
+        130,
+        160
+      ],
+      "door": [
+        427.5,
+        295
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true
+    },
+    {
+      "id": "H-307",
+      "label": "H-307",
+      "type": "room",
+      "box": [
+        460,
+        295,
+        130,
+        160
+      ],
+      "door": [
+        557.5,
+        295
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true
+    },
+    {
+      "id": "H-308",
+      "label": "H-308",
+      "type": "room",
+      "box": [
+        590,
+        295,
+        120,
+        160
+      ],
+      "door": [
+        680.0,
+        295
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true
+    },
+    {
+      "id": "H-309",
+      "label": "H-309",
+      "type": "room",
+      "box": [
+        710,
+        295,
+        45,
+        65
+      ],
+      "door": [
+        743.75,
+        295
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true,
+      "hallName": "Staff Room"
+    },
+    {
+      "id": "H-310",
+      "label": "H-310",
+      "type": "room",
+      "box": [
+        755,
+        295,
+        85,
+        160
+      ],
+      "door": [
+        818.75,
+        295
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true
+    },
+    {
+      "id": "H-311",
+      "label": "H-311",
+      "type": "room",
+      "box": [
+        840,
+        295,
+        130,
+        160
+      ],
+      "door": [
+        937.5,
+        295
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true
+    },
+    {
+      "id": "H-305",
+      "label": "H-305",
+      "type": "room",
+      "box": [
+        330,
+        510,
+        120,
+        150
+      ],
+      "door": [
+        330,
+        622.5
+      ],
+      "corridor": "H-basement-1:stair-access",
+      "confirmed": true
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "H-basement-1:passage",
+      "box": [
+        30,
+        245,
+        940,
+        50
+      ],
+      "spine": [
+        [
+          30,
+          270.0
+        ],
+        [
+          970,
+          270.0
+        ]
+      ],
+      "label": "Passage"
+    },
+    {
+      "id": "H-basement-1:c-passage",
+      "box": [
+        970,
+        245,
+        55,
+        250
+      ],
+      "spine": [
+        [
+          997.5,
+          245
+        ],
+        [
+          997.5,
+          495
+        ]
+      ],
+      "label": "Passage"
+    },
+    {
+      "id": "H-basement-1:stair-access",
+      "box": [
+        285,
+        295,
+        45,
+        365
+      ],
+      "spine": [
+        [
+          307.5,
+          295
+        ],
+        [
+          307.5,
+          660
+        ]
+      ],
+      "label": "Passage"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "H-basement-1:stair:west",
+      "shaft": "west",
+      "box": [
+        285,
+        180,
+        45,
+        65
+      ],
+      "point": [
+        307.5,
+        245
+      ],
+      "corridor": "H-basement-1:passage"
+    },
+    {
+      "id": "H-basement-1:stair:east",
+      "shaft": "east",
+      "box": [
+        900,
+        180,
+        70,
+        65
+      ],
+      "point": [
+        935,
+        245
+      ],
+      "corridor": "H-basement-1:passage"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "H-basement-1:entry:c-passage",
+      "point": [
+        997.5,
+        495
+      ],
+      "corridor": "H-basement-1:c-passage",
+      "label": "Passage to C Block",
+      "confirmed": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "H-basement-1:passage",
+      "b": "H-basement-1:c-passage",
+      "point": [
+        970,
+        270
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement-1:passage",
+      "b": "H-basement-1:stair-access",
+      "point": [
+        307.5,
+        295
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "H-basement-1:stair:west",
+      "to": "H-ground:stair:west",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "H-basement-1:stair:east",
+      "to": "H-ground:stair:east",
+      "type": "stair",
+      "confirmed": true
+    }
+  ],
+  "areas": [],
+  "labels": []
+}

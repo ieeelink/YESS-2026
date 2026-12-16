@@ -1,0 +1,10 @@
+[
+  { "qrId": "main-gate", "nodeId": "campus:gate", "label": "MBCET Main Gate" },
+  { "qrId": "f-block-entrance", "nodeId": "F-first:entry:main", "label": "F Block entrance" },
+  { "qrId": "a-ground-stairs", "nodeId": "A-ground:stair:centre", "label": "A Block - Ground floor stairs" },
+  { "qrId": "a-second-stairs", "nodeId": "A-second:stair:centre", "label": "A Block - Second floor stairs" },
+  { "qrId": "b-ground-stairs", "nodeId": "B-ground:stair:centre", "label": "B Block - Ground floor stairs" },
+  { "qrId": "b-first-stairs", "nodeId": "B-first:stair:centre", "label": "B Block - First floor stairs" },
+  { "qrId": "b-second-stairs", "nodeId": "B-second:stair:centre", "label": "B Block - Second floor stairs" },
+  { "qrId": "registration", "nodeId": "F-registration", "label": "Registration Desk" }
+]

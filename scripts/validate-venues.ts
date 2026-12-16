@@ -1,82 +1,91 @@
+import { readFileSync } from "node:fs";
+import { buildGraph } from "../src/venues/graph.ts";
+import { crossesPolygon, distanceToBoundary, inShape, shapePoints } from "../src/venues/geometry.ts";
+import { validateGeometry } from "./validate-geometry.ts";
+import { validateMapPresentation } from "./validate-map-presentation.ts";
 import { campus, floors } from "./load-venue-data.ts";
-import { buildVenueGraph } from "../src/venues/graph.ts";
-import { crossesPolygon, crossesRect, inRect, onRect } from "../src/venues/geometry.ts";
-import type { Point } from "../src/venues/types.ts";
+import type { Graph, Point } from "../src/venues/types.ts";
 
 const errors: string[] = [];
-const fail = (message: string) => errors.push(message);
-const unique = (values: string[], context: string) => {
+const graph: Graph = buildGraph(floors, campus);
+const nodes = new Map(graph.nodes.map(n => [n.id, n]));
+const degree = new Map(graph.nodes.map(n => [n.id, 0]));
+const floorById = new Map(floors.map(f => [f.id, f]));
+const unique = (values: string[], name: string) => {
   const seen = new Set<string>();
-  for (const value of values) { if (seen.has(value)) fail(`Duplicate ${context} ${value}`); seen.add(value); }
+  for (const id of values) { if (seen.has(id)) errors.push(`Duplicate ${name}: ${id}`); seen.add(id); }
 };
 unique(floors.map(f => f.id), "floor");
+unique(graph.nodes.map(n => n.id), "node");
+unique(graph.venues.map(v => v.id), "venue");
 unique(campus.blocks.map(b => b.id), "block");
-unique(campus.roadNodes.map(n => n.id), "road node");
 for (const floor of floors) {
-  const places = [...floor.rooms, ...floor.facilities];
-  unique([...places, ...floor.corridors, ...floor.stairs, ...floor.lifts, ...floor.entrances].map(p => p.id), `element on ${floor.id}`);
-  for (const place of places) {
-    const corridor = floor.corridors.find(c => c.id === place.corridorId);
-    if (!corridor || !onRect(place.door, place.rect) || !onRect(place.door, corridor.rect)) fail(`Invalid door for ${place.id}`);
-    if (!inRect([place.rect[0], place.rect[1]], floor.viewBox) || !inRect([place.rect[0] + place.rect[2], place.rect[1] + place.rect[3]], floor.viewBox)) fail(`Place outside floor: ${place.id}`);
-  }
-  for (const connector of [...floor.stairs, ...floor.lifts]) {
-    if (!inRect(connector.landing, connector.rect)) fail(`Landing outside ${connector.id}`);
-    if (connector.corridorId && !floor.corridors.some(c => c.id === connector.corridorId && inRect(connector.landing, c.rect))) fail(`Landing outside corridor: ${connector.id}`);
-  }
-  for (const entry of floor.entrances) if (!floor.corridors.some(c => c.id === entry.corridorId && inRect(entry.point, c.rect))) fail(`Entrance outside corridor: ${entry.id}`);
-  if (floor.block !== "B" && floor.lifts.length) fail(`Unexpected lift on ${floor.id}`);
-}
-
-// Printed labels transcribed from the A and B reference sheets. Ambiguous
-// labels without an identifiable room boundary are recorded in TODO.md.
-const printed: Record<string, string[]> = {
-  "A-ground": "A-101 A-102 A-103 A-104 A-104 A-105 A-106 A-107 A-108 A-109 A-110 A-101A A-105A1 A-105A2 A-106A".split(" "),
-  "A-second": "A-301 A-302 A-303 A-304(a) A-304(b) A-305 A-306 A0307 A-308 A-309 A-310".split(" "),
-  "B-basement": "A-002 A-003 A-004 A-005".split(" "),
-  "B-ground": "B-100 B-101 B-102 B-103 B-104 B-105(a) B-105(b) B-106 B-107 B-108 B-109 B-110 B-110-A B-111 B-112 B-113 B-114 B-114(a) B-115 B-116 B-117".split(" "),
-  "B-first": "B-200 B-200(a) B-201 B-202 B-203 B-204 B-205 B-205(a) B-206 B-207 B-208 B-209 B-210 B-211 B-212 B-213 B-214 B-214(a) B-215 B-215(a) B-216 B-217".split(" "),
-  "B-second": "B-300 B-300(a) B-301 B-302 B-303 B-304(a) B-305 B-305(a) B-306 B-307 B-308 B-309 B-310 B-310(a) B-311 B-311(a) B-311(b) B-312 B-313 B-314 B-315 B-315 B-316 B-317".split(" "),
-};
-for (const [id, labels] of Object.entries(printed)) {
-  const floor = floors.find(f => f.id === id);
-  if (!floor) { fail(`Missing floor ${id}`); continue; }
-  const available = [...floor.rooms, ...floor.facilities].map(p => p.label);
-  for (const label of labels) {
-    const index = available.indexOf(label);
-    if (index < 0) fail(`Missing printed label ${id} ${label}`);
-    else available.splice(index, 1);
+  const corridors = new Map(floor.corridors.map(c => [c.id, c]));
+  for (const room of [...floor.rooms, ...floor.toilets, ...floor.facilities]) {
+    const c = corridors.get(room.corridor);
+    if (!c) errors.push(`${room.id}: missing corridor ${room.corridor}`);
+    else if (room.confirmed!==false && !room.accessRoom && !inShape(room.door,c.box,c.planPoints) &&
+      distanceToBoundary(room.door,shapePoints(c.box,c.planPoints))>12) errors.push(`${room.id}: door outside corridor`);
+    if (distanceToBoundary(room.door,shapePoints(room.box,room.planPoints))>2) errors.push(`${room.id}: door is not on room boundary`);
+    if (room.accessRoom && ![...floor.rooms,...floor.facilities,...floor.toilets].some(r=>r.id===room.accessRoom))
+      errors.push(`${room.id}: missing access room`);
+    const node = nodes.get(room.id);
+    if (!node || !inShape(node.point,room.box,room.planPoints)) errors.push(`${room.id}: venue node outside room`);
   }
 }
-
-const roads = new Map(campus.roadNodes.map(n => [n.id, n.point]));
-const outdoor: { name: string; a?: Point; b?: Point }[] = [];
-for (const road of campus.roads) for (let i = 1; i < road.nodes.length; i++) outdoor.push({ name: `${road.nodes[i - 1]} to ${road.nodes[i]}`, a: roads.get(road.nodes[i - 1]), b: roads.get(road.nodes[i]) });
-for (const item of [...campus.entrances, ...campus.landmarks]) outdoor.push({ name: item.id, a: item.point, b: roads.get(item.roadNodeId) });
-for (const segment of outdoor) {
-  if (!segment.a || !segment.b) { fail(`Missing road endpoint: ${segment.name}`); continue; }
-  for (const block of campus.blocks) if (crossesPolygon(segment.a, segment.b, block.polygon)) fail(`Outdoor segment ${segment.name} crosses ${block.id} Block`);
-}
-try {
-  const graph = buildVenueGraph(campus, floors);
-  const byId = new Map(graph.nodes.map(n => [n.id, n]));
-  for (const edge of graph.edges) {
-    const a = byId.get(edge.from), b = byId.get(edge.to);
-    if (!a || !b) { fail(`Missing edge endpoint ${edge.from} to ${edge.to}`); continue; }
-    if (edge.type !== "corridor" || !a.floor || a.floor !== b.floor) continue;
-    const floor = floors.find(f => f.id === a.floor)!;
-    for (const place of [...floor.rooms, ...floor.facilities]) {
-      if (a.id === place.id || b.id === place.id || a.id === `door:${place.id}` || b.id === `door:${place.id}`) continue;
-      if (crossesRect(a.point, b.point, place.rect)) fail(`Corridor ${a.id} to ${b.id} crosses ${place.id}`);
+for (const e of graph.edges) {
+  const a = nodes.get(e.from), b = nodes.get(e.to);
+  if (!a || !b) { errors.push(`Missing endpoint: ${e.from} -> ${e.to}`); continue; }
+  degree.set(a.id, degree.get(a.id)! + 1); degree.set(b.id, degree.get(b.id)! + 1);
+  if (e.type === "road" || e.type === "walkway") {
+    for (const block of campus.blocks) if (crossesPolygon(a.point, b.point, block.polygon))
+      errors.push(`Outdoor edge ${e.from} -> ${e.to} crosses ${block.id}`);
+  }
+  if (e.confirmed && e.type === "corridor" && a.floor && a.floor === b.floor && a.type !== "room" && b.type !== "room") {
+    const floor = floorById.get(a.floor)!;
+      for (const area of floor.areas.filter(a=>a.kind==="room")) {
+        if (crossesPolygon(a.point,b.point,shapePoints(area.box,area.planPoints)))
+          errors.push(`Corridor ${a.id} -> ${b.id} crosses ${area.label}`);
+      }
+    for (const room of [...floor.rooms, ...floor.toilets, ...floor.facilities]) {
+      if (room.labelOnly || room.sharedWith || room.walkable || e.from === `door:${room.id}` || e.to === `door:${room.id}`) continue;
+      if (crossesPolygon(a.point,b.point,shapePoints(room.box,room.planPoints))) errors.push(`Corridor ${a.id} -> ${b.id} crosses ${room.id}`);
     }
   }
-  const adjacent = new Map(graph.nodes.map(n => [n.id, [] as string[]]));
-  for (const e of graph.edges) { adjacent.get(e.from)?.push(e.to); adjacent.get(e.to)?.push(e.from); }
-  for (const [id, links] of adjacent) if (!links.length) fail(`Orphan node ${id}`);
-  const reached = new Set<string>(["campus-main-gate"]), queue = [...reached];
-  while (queue.length) for (const next of adjacent.get(queue.pop()!) ?? []) if (!reached.has(next)) { reached.add(next); queue.push(next); }
-  const unconfirmed = graph.edges.filter(e => !e.confirmed);
-  for (const venue of graph.venues) if (!reached.has(venue.nodeId) && !unconfirmed.some(e => e.from === venue.nodeId || e.to === venue.nodeId)) fail(`Unreachable venue ${venue.id}`);
-  console.log(`Validated ${floors.length} floors, ${graph.venues.length} venues, ${graph.nodes.length} nodes and ${graph.edges.length} edges.`);
-} catch (error) { fail(error instanceof Error ? error.message : String(error)); }
+}
+for (const [id, count] of degree) if (!count) errors.push(`Orphan node: ${id}`);
+
+function reachable(confirmedOnly: boolean): Set<string> {
+  const seen = new Set<string>(["campus:gate"]), queue = ["campus:gate"];
+  const links = new Map<string, string[]>();
+  for (const e of graph.edges) if (!confirmedOnly || e.confirmed) {
+    if (!links.has(e.from)) links.set(e.from, []);
+    if (!links.has(e.to)) links.set(e.to, []);
+    links.get(e.from)!.push(e.to); links.get(e.to)!.push(e.from);
+  }
+  for (let i = 0; i < queue.length; i++) for (const next of links.get(queue[i]) ?? [])
+    if (!seen.has(next)) { seen.add(next); queue.push(next); }
+  return seen;
+}
+const confirmed = reachable(true), possible = reachable(false);
+const unconfirmed = graph.venues.filter(v => !confirmed.has(v.nodeId));
+for (const v of unconfirmed) if (!possible.has(v.nodeId)) {
+  const floor=floorById.get(v.floor);
+  const room=floor && [...floor.rooms,...floor.toilets,...floor.facilities].find(r=>r.id===v.id);
+  if (room?.confirmed!==false) errors.push(`Disconnected venue: ${v.id}`);
+}
+
+const readData = (name: string) => JSON.parse(readFileSync(`src/venues/data/${name}.json`, "utf8"));
+errors.push(...validateGeometry(floors,readData("plan-text")));
+errors.push(...validateMapPresentation(floors,graph));
+const destinations = graph.venues;
+const startList = graph.venues.filter(v => ["room","landmark"].includes(nodes.get(v.nodeId)?.type ?? ""));
+if (destinations.length !== graph.venues.length || startList.length !== graph.venues.length) errors.push("Invalid venue lists");
+const pointEqual = (a: Point, b: Point) => a[0] === b[0] && a[1] === b[1];
+for (const floor of floors) for (const c of floor.corridors)
+  if (pointEqual(c.spine[0], c.spine[1]))
+    errors.push(`Invalid corridor spine: ${c.id}`);
+console.log(`${floors.length} floors, ${graph.venues.length} venues, ${graph.nodes.length} nodes, ${graph.edges.length} edges`);
+console.log(`${confirmed.size} nodes reachable by confirmed links. ${unconfirmed.length} venues require unconfirmed links.`);
 if (errors.length) { console.error(errors.join("\n")); process.exitCode = 1; }
+else console.log("Venue validation passed.");

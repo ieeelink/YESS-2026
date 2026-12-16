@@ -1,0 +1,164 @@
+{
+  "id": "K-ground",
+  "block": "K",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    330
+  ],
+  "rooms": [
+    {
+      "id": "K-02",
+      "label": "K-02",
+      "type": "room",
+      "box": [
+        825,
+        50,
+        265,
+        200
+      ],
+      "door": [
+        1023.75,
+        250
+      ],
+      "corridor": "K-ground:passage",
+      "confirmed": true
+    }
+  ],
+  "toilets": [
+    {
+      "id": "K-toilet",
+      "label": "Toilet",
+      "type": "facility",
+      "box": [
+        700,
+        50,
+        65,
+        100
+      ],
+      "door": [
+        765,
+        125.0
+      ],
+      "corridor": "K-ground:rear",
+      "confirmed": true,
+      "facility": "toilet"
+    }
+  ],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "K-ground:passage",
+      "box": [
+        30,
+        250,
+        1135,
+        55
+      ],
+      "spine": [
+        [
+          30,
+          277.5
+        ],
+        [
+          1165,
+          277.5
+        ]
+      ],
+      "label": "Passage"
+    },
+    {
+      "id": "K-ground:rear",
+      "box": [
+        765,
+        100,
+        60,
+        150
+      ],
+      "spine": [
+        [
+          795.0,
+          100
+        ],
+        [
+          795.0,
+          250
+        ]
+      ],
+      "label": "Passage"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "K-ground:stair:west",
+      "shaft": "west",
+      "box": [
+        30,
+        50,
+        70,
+        200
+      ],
+      "point": [
+        65,
+        250
+      ],
+      "corridor": "K-ground:passage"
+    },
+    {
+      "id": "K-ground:stair:east",
+      "shaft": "east",
+      "box": [
+        1090,
+        50,
+        75,
+        200
+      ],
+      "point": [
+        1125,
+        250
+      ],
+      "corridor": "K-ground:passage"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "K-ground:entry:passage",
+      "point": [
+        30,
+        277.5
+      ],
+      "corridor": "K-ground:passage",
+      "label": "Passage access",
+      "confirmed": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "K-ground:passage",
+      "b": "K-ground:rear",
+      "point": [
+        795,
+        250
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [],
+  "areas": [
+    {
+      "label": "",
+      "box": [
+        100,
+        50,
+        600,
+        200
+      ],
+      "kind": "open"
+    }
+  ],
+  "labels": []
+}

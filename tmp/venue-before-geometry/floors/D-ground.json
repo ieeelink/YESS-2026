@@ -1,0 +1,229 @@
+{
+  "id": "D-ground",
+  "block": "D",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    330
+  ],
+  "rooms": [
+    {
+      "id": "D-welding",
+      "label": "Welding",
+      "type": "facility",
+      "box": [
+        30,
+        35,
+        100,
+        220
+      ],
+      "door": [
+        105.0,
+        255
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "D-smithy",
+      "label": "Smithy",
+      "type": "facility",
+      "box": [
+        130,
+        35,
+        95,
+        220
+      ],
+      "door": [
+        201.25,
+        255
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "D-foundry",
+      "label": "Foundry",
+      "type": "facility",
+      "box": [
+        225,
+        35,
+        135,
+        220
+      ],
+      "door": [
+        326.25,
+        255
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "D-carpentry",
+      "label": "Carpentry",
+      "type": "facility",
+      "box": [
+        360,
+        35,
+        125,
+        220
+      ],
+      "door": [
+        453.75,
+        255
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "D-staff",
+      "label": "Staff",
+      "type": "facility",
+      "box": [
+        485,
+        35,
+        120,
+        220
+      ],
+      "door": [
+        575.0,
+        255
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "D-fittings",
+      "label": "Fittings",
+      "type": "facility",
+      "box": [
+        605,
+        35,
+        100,
+        220
+      ],
+      "door": [
+        680.0,
+        255
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "D-sheet-metal",
+      "label": "Sheet Metal",
+      "type": "facility",
+      "box": [
+        705,
+        35,
+        100,
+        220
+      ],
+      "door": [
+        780.0,
+        255
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "D-store",
+      "label": "Store",
+      "type": "facility",
+      "box": [
+        805,
+        35,
+        100,
+        220
+      ],
+      "door": [
+        880.0,
+        255
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "D-07",
+      "label": "D-07",
+      "type": "lab",
+      "box": [
+        905,
+        35,
+        255,
+        220
+      ],
+      "door": [
+        1096.25,
+        255
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true,
+      "hallName": "Electrical Workshop"
+    }
+  ],
+  "toilets": [
+    {
+      "id": "D-toilet",
+      "label": "Toilet",
+      "type": "facility",
+      "box": [
+        0,
+        255,
+        30,
+        55
+      ],
+      "door": [
+        30,
+        296.25
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true,
+      "facility": "toilet"
+    }
+  ],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "D-ground:passage",
+      "box": [
+        30,
+        255,
+        1135,
+        55
+      ],
+      "spine": [
+        [
+          30,
+          282.5
+        ],
+        [
+          1165,
+          282.5
+        ]
+      ],
+      "label": "3 m wide passage"
+    }
+  ],
+  "stairs": [],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "D-ground:entry:ramp",
+      "point": [
+        1165,
+        282.5
+      ],
+      "corridor": "D-ground:passage",
+      "label": "Ramp entry",
+      "confirmed": true
+    }
+  ],
+  "joins": [],
+  "connections": [],
+  "areas": [],
+  "labels": []
+}

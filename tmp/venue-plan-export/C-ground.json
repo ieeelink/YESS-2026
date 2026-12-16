@@ -1,0 +1,47 @@
+{
+  "id": "C-ground",
+  "block": "C",
+  "label": "Ground Floor",
+  "level": 0,
+  "hasPlan": false,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    260
+  ],
+  "rooms": [],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [],
+  "stairs": [
+    {
+      "id": "C-ground:stair:west",
+      "shaft": "west",
+      "box": [
+        565,
+        60,
+        70,
+        50
+      ],
+      "point": [
+        600,
+        110
+      ],
+      "hidden": true
+    }
+  ],
+  "lifts": [],
+  "entries": [],
+  "joins": [],
+  "connections": [
+    {
+      "from": "C-ground:stair:west",
+      "to": "C-first:stair:west",
+      "type": "stair",
+      "confirmed": true
+    }
+  ],
+  "areas": [],
+  "labels": []
+}

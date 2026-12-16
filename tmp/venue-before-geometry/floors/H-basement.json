@@ -1,0 +1,229 @@
+{
+  "id": "H-basement",
+  "block": "H",
+  "label": "Basement",
+  "level": -2,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    700
+  ],
+  "rooms": [
+    {
+      "id": "H-001",
+      "label": "H-001",
+      "type": "room",
+      "box": [
+        30,
+        30,
+        500,
+        445
+      ],
+      "door": [
+        405.0,
+        475
+      ],
+      "corridor": "H-basement:entrance-hall",
+      "confirmed": true
+    },
+    {
+      "id": "H-001(d)",
+      "label": "H-001(d)",
+      "type": "room",
+      "box": [
+        30,
+        520,
+        100,
+        65
+      ],
+      "door": [
+        105.0,
+        520
+      ],
+      "corridor": "H-basement:entrance-hall",
+      "confirmed": true
+    },
+    {
+      "id": "H-001(c)",
+      "label": "H-001(c)",
+      "type": "room",
+      "box": [
+        130,
+        520,
+        100,
+        65
+      ],
+      "door": [
+        205.0,
+        520
+      ],
+      "corridor": "H-basement:entrance-hall",
+      "confirmed": true
+    },
+    {
+      "id": "H-001(b)",
+      "label": "H-001(b)",
+      "type": "room",
+      "box": [
+        230,
+        520,
+        150,
+        65
+      ],
+      "door": [
+        342.5,
+        520
+      ],
+      "corridor": "H-basement:entrance-hall",
+      "confirmed": true
+    },
+    {
+      "id": "H-001(a)",
+      "label": "H-001(a)",
+      "type": "room",
+      "box": [
+        380,
+        520,
+        150,
+        65
+      ],
+      "door": [
+        492.5,
+        520
+      ],
+      "corridor": "H-basement:entrance-hall",
+      "confirmed": true
+    },
+    {
+      "id": "H-002",
+      "label": "H-002",
+      "type": "lab",
+      "box": [
+        755,
+        520,
+        145,
+        95
+      ],
+      "door": [
+        755,
+        591.25
+      ],
+      "corridor": "H-basement:entry",
+      "confirmed": true,
+      "hallName": "C.N.C Lab"
+    },
+    {
+      "id": "H-003",
+      "label": "H-003",
+      "type": "room",
+      "box": [
+        755,
+        615,
+        145,
+        50
+      ],
+      "door": [
+        755,
+        652.5
+      ],
+      "corridor": "H-basement:entry",
+      "confirmed": true
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "H-basement:entrance-hall",
+      "box": [
+        30,
+        475,
+        770,
+        45
+      ],
+      "spine": [
+        [
+          30,
+          497.5
+        ],
+        [
+          800,
+          497.5
+        ]
+      ],
+      "label": "Entrance hall"
+    },
+    {
+      "id": "H-basement:entry",
+      "box": [
+        700,
+        520,
+        55,
+        145
+      ],
+      "spine": [
+        [
+          727.5,
+          520
+        ],
+        [
+          727.5,
+          665
+        ]
+      ],
+      "label": "Passage"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "H-basement:stair:entry",
+      "shaft": "entry",
+      "box": [
+        700,
+        425,
+        55,
+        50
+      ],
+      "point": [
+        727.5,
+        475
+      ],
+      "corridor": "H-basement:entrance-hall"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "H-basement:entry:main",
+      "point": [
+        727.5,
+        665
+      ],
+      "corridor": "H-basement:entry",
+      "label": "Basement entry",
+      "confirmed": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "H-basement:entrance-hall",
+      "b": "H-basement:entry",
+      "point": [
+        727.5,
+        520
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "H-basement:stair:entry",
+      "to": "H-basement-1:stair:east",
+      "type": "stair",
+      "confirmed": false
+    }
+  ],
+  "areas": [],
+  "labels": []
+}

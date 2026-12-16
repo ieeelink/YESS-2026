@@ -1,0 +1,6372 @@
+[
+  {
+    "id": "campus-oat",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 570,
+    "y": 590,
+    "label": "Basketball Court / OAT",
+    "aliases": [
+      "Basketball Court",
+      "OAT",
+      "Open Air Theatre"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-botanical-garden",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 900,
+    "y": 470,
+    "label": "Botanical Garden",
+    "aliases": [
+      "Garden"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-boys-parking",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 450,
+    "y": 1120,
+    "label": "Boys Parking",
+    "aliases": [
+      "boys parking",
+      "parking"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-cafeteria",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 880,
+    "y": 820,
+    "label": "Cafeteria",
+    "aliases": [
+      "canteen"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-parking",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 420,
+    "y": 1090,
+    "label": "Campus parking area",
+    "aliases": [
+      "Parking",
+      "Parking area"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-girls-parking",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 380,
+    "y": 1085,
+    "label": "Girls Parking",
+    "aliases": [
+      "girls parking",
+      "parking"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-j-block-chapel",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 790,
+    "y": 390,
+    "label": "J-Block Chapel",
+    "aliases": [
+      "Chapel"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-main-gate",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 500,
+    "y": 1215,
+    "label": "MBCET Main Gate",
+    "aliases": [
+      "Main Gate",
+      "Gate"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-security-cabin-main",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 480,
+    "y": 1160,
+    "label": "Main Gate Security Cabin",
+    "aliases": [
+      "Security cabin",
+      "Security cabin Main Gate"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-management-office",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 690,
+    "y": 365,
+    "label": "Management Office",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-mar-ivanios-ground",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 965,
+    "y": 965,
+    "label": "Mar Ivanios Ground",
+    "aliases": [
+      "Ground",
+      "Sports Ground"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-mother-mary-grotto",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 535,
+    "y": 1245,
+    "label": "Mother Mary Grotto",
+    "aliases": [
+      "Grotto"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-security-cabin-north",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 820,
+    "y": 390,
+    "label": "North Security Cabin",
+    "aliases": [
+      "Security cabin north"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-power-house",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 130,
+    "y": 470,
+    "label": "Power House",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-rain-water-harvesting",
+    "type": "landmark",
+    "buildingId": null,
+    "floorId": null,
+    "x": 690,
+    "y": 990,
+    "label": "Rain Water Harvesting",
+    "aliases": [
+      "Rainwater Harvesting"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-A-approach",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 700,
+    "y": 520,
+    "label": "A Block approach road bend",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-B-A-passage-a",
+    "type": "road",
+    "buildingId": "A",
+    "floorId": null,
+    "x": 650,
+    "y": 510,
+    "label": "A Block covered passage entry",
+    "aliases": [],
+    "approximate": true,
+    "campusX": 650,
+    "campusY": 510
+  },
+  {
+    "id": "campus-road-A-entry",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 620,
+    "y": 520,
+    "label": "A Block entrance approach",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-B-A-passage-b",
+    "type": "road",
+    "buildingId": "B",
+    "floorId": null,
+    "x": 740,
+    "y": 620,
+    "label": "B Block to A Block covered passage",
+    "aliases": [],
+    "approximate": true,
+    "campusX": 740,
+    "campusY": 620
+  },
+  {
+    "id": "campus-road-BF-approach",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 760,
+    "y": 850,
+    "label": "B to F Block road bend",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-B-F",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 800,
+    "y": 850,
+    "label": "B to F road junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-C-entry",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 300,
+    "y": 680,
+    "label": "C Block entrance approach",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-C-B",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 510,
+    "y": 700,
+    "label": "C to B road junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-C-H-passage",
+    "type": "road",
+    "buildingId": "C",
+    "floorId": null,
+    "x": 330,
+    "y": 740,
+    "label": "C to H Block passage",
+    "aliases": [],
+    "approximate": true,
+    "campusX": 330,
+    "campusY": 740
+  },
+  {
+    "id": "campus-main-road-gate",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 500,
+    "y": 1120,
+    "label": "Campus main road near gate",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-main-road-north",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 780,
+    "y": 600,
+    "label": "Campus main road north junction",
+    "aliases": [
+      "Main road"
+    ],
+    "approximate": true
+  },
+  {
+    "id": "campus-main-road-east",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 1065,
+    "y": 760,
+    "label": "Campus road east junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-main-road-west",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 450,
+    "y": 1000,
+    "label": "Campus road west junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-center",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 780,
+    "y": 870,
+    "label": "Central campus road",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-botanical",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 900,
+    "y": 450,
+    "label": "East campus road",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-F-entry",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 800,
+    "y": 780,
+    "label": "F Block entrance approach",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-F-ground",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 800,
+    "y": 810,
+    "label": "F to ground road junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-G-D",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 440,
+    "y": 900,
+    "label": "G to D road junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-ground-gate",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 410,
+    "y": 1110,
+    "label": "Ground loop road junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-H-access",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 350,
+    "y": 780,
+    "label": "H Block access road bend",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-H-G",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 350,
+    "y": 900,
+    "label": "H to G passage junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-K-access",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 250,
+    "y": 560,
+    "label": "K Block access road bend",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-K-C",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 300,
+    "y": 590,
+    "label": "K to C road junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-D-C",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 440,
+    "y": 745,
+    "label": "North-west road junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-south-east",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 1065,
+    "y": 1150,
+    "label": "South-east campus road",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-south-west",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 460,
+    "y": 1050,
+    "label": "South-west campus road",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-campus-entry",
+    "type": "entrance",
+    "buildingId": "A",
+    "floorId": null,
+    "x": 600,
+    "y": 500,
+    "label": "A Block campus entrance",
+    "aliases": [
+      "A Block entrance"
+    ],
+    "approximate": true,
+    "campusX": 600,
+    "campusY": 500
+  },
+  {
+    "id": "A-ground-lobby",
+    "type": "entrance",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1090.68,
+    "y": 1711.3,
+    "label": "A Block Ground Floor lobby",
+    "aliases": [
+      "A lobby"
+    ],
+    "approximate": true,
+    "campusX": 600,
+    "campusY": 500
+  },
+  {
+    "id": "A-ground-exit",
+    "type": "exit",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1423.38,
+    "y": 832.52,
+    "label": "A Block porch exit",
+    "aliases": [
+      "A Block entrance",
+      "A entrance"
+    ],
+    "campusX": 600,
+    "campusY": 500,
+    "approximate": true
+  },
+  {
+    "id": "A-101-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1730.09,
+    "y": 1744.24,
+    "label": "A-101 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-101A-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 3030.75,
+    "y": 1744.24,
+    "label": "A-101A verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-102-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1315.25,
+    "y": 1751.89,
+    "label": "A-102 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-103-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1893.05,
+    "y": 1744.24,
+    "label": "A-103 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-104-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1090.68,
+    "y": 1751.89,
+    "label": "A-104 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-104@A-ground-copy-2-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1090.68,
+    "y": 1751.89,
+    "label": "A-104 · room 2 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-105-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 2170.39,
+    "y": 1744.24,
+    "label": "A-105 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-105A1-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 3125.67,
+    "y": 1744.24,
+    "label": "A-105A1 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-105A2-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 3153.69,
+    "y": 1744.24,
+    "label": "A-105A2 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-106-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 626.52,
+    "y": 1751.89,
+    "label": "A-106 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-106A-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 3197.84,
+    "y": 1744.24,
+    "label": "A-106A verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-107-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 2404.27,
+    "y": 1744.24,
+    "label": "A-107 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-108-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 388.08,
+    "y": 1751.89,
+    "label": "A-108 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-109-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 2666.57,
+    "y": 1744.24,
+    "label": "A-109 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-110-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 222.33,
+    "y": 1751.89,
+    "label": "A-110 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-Lobby-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1507.52,
+    "y": 1744.24,
+    "label": "Lobby verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-Porch-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1501.02,
+    "y": 1744.24,
+    "label": "Porch verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-Reception-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1607.36,
+    "y": 1744.24,
+    "label": "Reception verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-Staff-Toilet-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 2801.37,
+    "y": 1744.24,
+    "label": "Staff Toilet verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-Store-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1513.56,
+    "y": 1744.24,
+    "label": "Store verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-ground-verandah-109",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 2666.57,
+    "y": 1744.24,
+    "label": "Verandah outside A-109",
+    "aliases": []
+  },
+  {
+    "id": "A-101",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1730.09,
+    "y": 1622.73,
+    "label": "A-101",
+    "aliases": [
+      "A-101"
+    ]
+  },
+  {
+    "id": "A-101A",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 3030.75,
+    "y": 1868.41,
+    "label": "A-101A",
+    "aliases": [
+      "A101A",
+      "A-101A"
+    ]
+  },
+  {
+    "id": "A-102",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1315.25,
+    "y": 1652.37,
+    "label": "A-102",
+    "aliases": [
+      "A-102"
+    ]
+  },
+  {
+    "id": "A-103",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1893.05,
+    "y": 1646.13,
+    "label": "A-103",
+    "aliases": [
+      "A-103"
+    ]
+  },
+  {
+    "id": "A-104",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1090.68,
+    "y": 1592.06,
+    "label": "A-104",
+    "aliases": [
+      "A-104"
+    ]
+  },
+  {
+    "id": "A-104@A-ground-copy-2",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1090.68,
+    "y": 1592.06,
+    "label": "A-104 · room 2",
+    "aliases": [
+      "A-104"
+    ],
+    "sourceNote": "The source sheet prints A-104 more than once; this is occurrence 2."
+  },
+  {
+    "id": "A-105",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 2170.39,
+    "y": 1593.33,
+    "label": "A-105",
+    "aliases": [
+      "A-105"
+    ]
+  },
+  {
+    "id": "A-105A1",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 3125.67,
+    "y": 1616.84,
+    "label": "A-105A1",
+    "aliases": [
+      "A-105A1"
+    ]
+  },
+  {
+    "id": "A-105A2",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 3153.69,
+    "y": 1754.17,
+    "label": "A-105A2",
+    "aliases": [
+      "A-105A2"
+    ]
+  },
+  {
+    "id": "A-106",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 626.52,
+    "y": 1581.14,
+    "label": "A-106",
+    "aliases": [
+      "A-106"
+    ]
+  },
+  {
+    "id": "A-106A",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 3197.84,
+    "y": 1664.48,
+    "label": "A-106A",
+    "aliases": [
+      "A106A",
+      "A-106A"
+    ]
+  },
+  {
+    "id": "A-107",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 2404.27,
+    "y": 1593.57,
+    "label": "A-107",
+    "aliases": [
+      "A-107"
+    ]
+  },
+  {
+    "id": "A-108",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 388.08,
+    "y": 1579.58,
+    "label": "A-108",
+    "aliases": [
+      "A-108"
+    ]
+  },
+  {
+    "id": "A-109",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 2666.57,
+    "y": 1593.57,
+    "label": "A-109",
+    "aliases": [
+      "A-109"
+    ]
+  },
+  {
+    "id": "A-110",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 222.33,
+    "y": 1665.34,
+    "label": "A-110",
+    "aliases": [
+      "A-110"
+    ]
+  },
+  {
+    "id": "A-Lobby",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1507.52,
+    "y": 1711.3,
+    "label": "Lobby",
+    "aliases": [
+      "A Block lobby"
+    ]
+  },
+  {
+    "id": "A-Porch",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1501.02,
+    "y": 1891.42,
+    "label": "Porch",
+    "aliases": [
+      "A Block porch"
+    ]
+  },
+  {
+    "id": "A-Reception",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1607.36,
+    "y": 1601.36,
+    "label": "Reception",
+    "aliases": [
+      "Reception desk"
+    ]
+  },
+  {
+    "id": "A-Staff-Toilet",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 2801.37,
+    "y": 1650.88,
+    "label": "Staff Toilet",
+    "aliases": [
+      "Staff restroom"
+    ]
+  },
+  {
+    "id": "A-Store",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1513.56,
+    "y": 1525.7,
+    "label": "Store",
+    "aliases": [
+      "A store"
+    ]
+  },
+  {
+    "id": "A-ground-stairs",
+    "type": "stair",
+    "buildingId": "A",
+    "floorId": "A-ground",
+    "x": 1423.38,
+    "y": 832.52,
+    "label": "A Block Ground Floor central stairs",
+    "aliases": [
+      "stairs",
+      "staircase"
+    ]
+  },
+  {
+    "id": "A2-verandah-stair",
+    "type": "junction",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 668.26,
+    "y": 956.17,
+    "label": "Verandah junction at central stairs",
+    "aliases": []
+  },
+  {
+    "id": "A-301-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 1694.13,
+    "y": 949.69,
+    "label": "A-301 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-302-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 1277.25,
+    "y": 956.17,
+    "label": "A-302 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-303-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 2051.64,
+    "y": 949.69,
+    "label": "A-303 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-304(a)-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 1109.5,
+    "y": 956.17,
+    "label": "A-304(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-304(b)-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 878.52,
+    "y": 956.17,
+    "label": "A-304(b) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-305-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 2397.96,
+    "y": 949.69,
+    "label": "A-305 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-306-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 633.72,
+    "y": 956.17,
+    "label": "A-306 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-307-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 2639.98,
+    "y": 949.69,
+    "label": "A-307 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-308-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 394.2,
+    "y": 956.17,
+    "label": "A-308 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-309-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 2836.77,
+    "y": 949.69,
+    "label": "A-309 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-310-walking-path",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 219.21,
+    "y": 956.17,
+    "label": "A-310 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A2-verandah-301",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 1694.13,
+    "y": 949.69,
+    "label": "Verandah outside A-301",
+    "aliases": []
+  },
+  {
+    "id": "A2-verandah-302",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 1277.25,
+    "y": 956.17,
+    "label": "Verandah outside A-302",
+    "aliases": []
+  },
+  {
+    "id": "A2-verandah-303",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 2051.64,
+    "y": 949.69,
+    "label": "Verandah outside A-303",
+    "aliases": []
+  },
+  {
+    "id": "A2-verandah-304a",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 1109.5,
+    "y": 956.17,
+    "label": "Verandah outside A-304(a)",
+    "aliases": []
+  },
+  {
+    "id": "A2-verandah-304b",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 878.52,
+    "y": 956.17,
+    "label": "Verandah outside A-304(b)",
+    "aliases": []
+  },
+  {
+    "id": "A2-verandah-305",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 2397.96,
+    "y": 949.69,
+    "label": "Verandah outside A-305",
+    "aliases": []
+  },
+  {
+    "id": "A2-verandah-306",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 633.72,
+    "y": 956.17,
+    "label": "Verandah outside A-306",
+    "aliases": []
+  },
+  {
+    "id": "A2-verandah-308",
+    "type": "passage",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 394.2,
+    "y": 956.17,
+    "label": "Verandah outside A-308",
+    "aliases": []
+  },
+  {
+    "id": "A-301",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 1694.13,
+    "y": 875.86,
+    "label": "A-301",
+    "aliases": [
+      "A-301"
+    ]
+  },
+  {
+    "id": "A-302",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 1277.25,
+    "y": 868.78,
+    "label": "A-302",
+    "aliases": [
+      "A-302"
+    ]
+  },
+  {
+    "id": "A-303",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 2051.64,
+    "y": 752.18,
+    "label": "A-303",
+    "aliases": [
+      "Physics Lab",
+      "Chemistry Lab",
+      "A-303"
+    ]
+  },
+  {
+    "id": "A-304(a)",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 1109.5,
+    "y": 772.58,
+    "label": "A-304(a)",
+    "aliases": [
+      "A304a",
+      "A-304a",
+      "A304A",
+      "A-304A",
+      "A-304(A)"
+    ]
+  },
+  {
+    "id": "A-304(b)",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 878.52,
+    "y": 778.22,
+    "label": "A-304(b)",
+    "aliases": [
+      "A304b",
+      "A-304b",
+      "A304B",
+      "A-304B",
+      "A-304(B)"
+    ]
+  },
+  {
+    "id": "A-305",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 2397.96,
+    "y": 801.5,
+    "label": "A-305",
+    "aliases": [
+      "A-305"
+    ]
+  },
+  {
+    "id": "A-306",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 633.72,
+    "y": 782.06,
+    "label": "A-306",
+    "aliases": [
+      "A-306"
+    ]
+  },
+  {
+    "id": "A-307",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 2639.98,
+    "y": 792.38,
+    "label": "A-307",
+    "aliases": [
+      "A0307",
+      "A-0307",
+      "A-307"
+    ]
+  },
+  {
+    "id": "A-308",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 394.2,
+    "y": 777.26,
+    "label": "A-308",
+    "aliases": [
+      "A-308"
+    ]
+  },
+  {
+    "id": "A-309",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 2836.77,
+    "y": 811.42,
+    "label": "A-309",
+    "aliases": [
+      "A-309"
+    ]
+  },
+  {
+    "id": "A-310",
+    "type": "room",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 219.21,
+    "y": 877.18,
+    "label": "A-310",
+    "aliases": [
+      "A-310"
+    ]
+  },
+  {
+    "id": "A2-stair-lobby",
+    "type": "stair",
+    "buildingId": "A",
+    "floorId": "A-second",
+    "x": 1423.38,
+    "y": 832.52,
+    "label": "A Block Second Floor central stairs",
+    "aliases": [
+      "stairs",
+      "staircase"
+    ],
+    "campusX": 600,
+    "campusY": 500,
+    "approximate": true
+  },
+  {
+    "id": "B-campus-entry",
+    "type": "entrance",
+    "buildingId": "B",
+    "floorId": null,
+    "x": 725,
+    "y": 710,
+    "label": "B Block campus entrance",
+    "aliases": [
+      "B Block entrance"
+    ],
+    "approximate": true,
+    "campusX": 725,
+    "campusY": 710
+  },
+  {
+    "id": "A-002-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-basement",
+    "x": 1826.25,
+    "y": 1420.12,
+    "label": "A-002 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-003-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-basement",
+    "x": 1783.53,
+    "y": 1420.12,
+    "label": "A-003 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-004-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-basement",
+    "x": 1469.61,
+    "y": 1420.12,
+    "label": "A-004 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-005-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-basement",
+    "x": 1622.61,
+    "y": 1420.12,
+    "label": "A-005 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "A-002",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-basement",
+    "x": 1826.25,
+    "y": 2004.22,
+    "label": "A-002",
+    "aliases": [
+      "A-002"
+    ]
+  },
+  {
+    "id": "A-003",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-basement",
+    "x": 1783.53,
+    "y": 1885.66,
+    "label": "A-003",
+    "aliases": [
+      "A-003"
+    ]
+  },
+  {
+    "id": "A-004",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-basement",
+    "x": 1469.61,
+    "y": 1994.26,
+    "label": "A-004",
+    "aliases": [
+      "A-004"
+    ]
+  },
+  {
+    "id": "A-005",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-basement",
+    "x": 1622.61,
+    "y": 2026.78,
+    "label": "A-005",
+    "aliases": [
+      "A-005"
+    ]
+  },
+  {
+    "id": "B-basement-source-stairs",
+    "type": "stair",
+    "buildingId": "B",
+    "floorId": "B-basement",
+    "x": 1826.25,
+    "y": 1929.75,
+    "label": "B Block Basement stairs (source plan)",
+    "aliases": [],
+    "approximate": false
+  },
+  {
+    "id": "B-200-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 1645.31,
+    "y": 1631.86,
+    "label": "B-200 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-200(A)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 1835.15,
+    "y": 1631.86,
+    "label": "B-200(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-201-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 1463.75,
+    "y": 1632.4,
+    "label": "B-201 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-202-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2009.88,
+    "y": 1631.86,
+    "label": "B-202 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-203-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 1206.6,
+    "y": 1632.4,
+    "label": "B-203 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-204-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2397.85,
+    "y": 1631.86,
+    "label": "B-204 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-205-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 967.44,
+    "y": 1632.4,
+    "label": "B-205 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-205(A)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 756.35,
+    "y": 1632.4,
+    "label": "B-205(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-206-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2826.95,
+    "y": 1631.86,
+    "label": "B-206 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-207-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 526.55,
+    "y": 1632.4,
+    "label": "B-207 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-208-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2724.84,
+    "y": 885.41,
+    "label": "B-208 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-209-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 497.89,
+    "y": 1632.4,
+    "label": "B-209 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-210-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2770.69,
+    "y": 885.41,
+    "label": "B-210 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-211-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 415.31,
+    "y": 885.41,
+    "label": "B-211 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-212-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2739.48,
+    "y": 885.41,
+    "label": "B-212 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-213-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 495.72,
+    "y": 885.41,
+    "label": "B-213 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-214-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2504.65,
+    "y": 885.41,
+    "label": "B-214 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-214(A)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2515.67,
+    "y": 885.41,
+    "label": "B-214(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-215-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 767.89,
+    "y": 885.41,
+    "label": "B-215 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-215(A)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 751.79,
+    "y": 885.41,
+    "label": "B-215(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-216-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2383.2,
+    "y": 1631.86,
+    "label": "B-216 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-217-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 845.41,
+    "y": 1632.4,
+    "label": "B-217 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-200",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 1645.31,
+    "y": 1727.38,
+    "label": "B-200",
+    "aliases": [
+      "B-200"
+    ]
+  },
+  {
+    "id": "B-200(A)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 1835.15,
+    "y": 1735.41,
+    "label": "B-200(a)",
+    "aliases": [
+      "B200A",
+      "B-200A",
+      "B-200(A)",
+      "B200a",
+      "B-200a"
+    ]
+  },
+  {
+    "id": "B-201",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 1463.75,
+    "y": 1656.82,
+    "label": "B-201",
+    "aliases": [
+      "B-201"
+    ]
+  },
+  {
+    "id": "B-202",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2009.88,
+    "y": 1785.14,
+    "label": "B-202",
+    "aliases": [
+      "B-202"
+    ]
+  },
+  {
+    "id": "B-203",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 1206.6,
+    "y": 1808.9,
+    "label": "B-203",
+    "aliases": [
+      "B-203"
+    ]
+  },
+  {
+    "id": "B-204",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2397.85,
+    "y": 1787.85,
+    "label": "B-204",
+    "aliases": [
+      "B-204"
+    ]
+  },
+  {
+    "id": "B-205",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 967.44,
+    "y": 1808.9,
+    "label": "B-205",
+    "aliases": [
+      "B-205"
+    ]
+  },
+  {
+    "id": "B-205(A)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 756.35,
+    "y": 1793.61,
+    "label": "B-205(a)",
+    "aliases": [
+      "B205A",
+      "B-205A",
+      "B-205(A)",
+      "B205a",
+      "B-205a"
+    ]
+  },
+  {
+    "id": "B-206",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2826.95,
+    "y": 1644.22,
+    "label": "B-206",
+    "aliases": [
+      "B-206"
+    ]
+  },
+  {
+    "id": "B-207",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 526.55,
+    "y": 1653.82,
+    "label": "B-207",
+    "aliases": [
+      "B-207"
+    ]
+  },
+  {
+    "id": "B-208",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2724.84,
+    "y": 1470.74,
+    "label": "B-208",
+    "aliases": [
+      "B-208"
+    ]
+  },
+  {
+    "id": "B-209",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 497.89,
+    "y": 1482.21,
+    "label": "B-209",
+    "aliases": [
+      "B-209"
+    ]
+  },
+  {
+    "id": "B-210",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2770.69,
+    "y": 1254.57,
+    "label": "B-210",
+    "aliases": [
+      "B-210"
+    ]
+  },
+  {
+    "id": "B-211",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 415.31,
+    "y": 1252.54,
+    "label": "B-211",
+    "aliases": [
+      "B-211"
+    ]
+  },
+  {
+    "id": "B-212",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2739.48,
+    "y": 995.9,
+    "label": "B-212",
+    "aliases": [
+      "B-212"
+    ]
+  },
+  {
+    "id": "B-213",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 495.72,
+    "y": 998.9,
+    "label": "B-213",
+    "aliases": [
+      "B-213"
+    ]
+  },
+  {
+    "id": "B-214",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2504.65,
+    "y": 1263.93,
+    "label": "B-214",
+    "aliases": [
+      "B-214"
+    ]
+  },
+  {
+    "id": "B-214(A)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2515.67,
+    "y": 1155.33,
+    "label": "B-214(a)",
+    "aliases": [
+      "B214A",
+      "B-214A",
+      "B-214(A)",
+      "B214a",
+      "B-214a"
+    ]
+  },
+  {
+    "id": "B-215",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 767.89,
+    "y": 1252.77,
+    "label": "B-215",
+    "aliases": [
+      "B-215"
+    ]
+  },
+  {
+    "id": "B-215(A)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 751.79,
+    "y": 1153.54,
+    "label": "B-215(a)",
+    "aliases": [
+      "B215A",
+      "B-215A",
+      "B-215(A)",
+      "B215a",
+      "B-215a"
+    ]
+  },
+  {
+    "id": "B-216",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 2383.2,
+    "y": 1456.46,
+    "label": "B-216",
+    "aliases": [
+      "B-216"
+    ]
+  },
+  {
+    "id": "B-217",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 845.41,
+    "y": 1481.37,
+    "label": "B-217",
+    "aliases": [
+      "B-217"
+    ]
+  },
+  {
+    "id": "B-first-stairs",
+    "type": "stair",
+    "buildingId": "B",
+    "floorId": "B-first",
+    "x": 1645.31,
+    "y": 1706.44,
+    "label": "B Block First Floor east stairs",
+    "aliases": [
+      "stairs",
+      "staircase"
+    ]
+  },
+  {
+    "id": "B-ground-exit",
+    "type": "exit",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 838.67,
+    "y": 1493.08,
+    "label": "B Block Ground Floor exit",
+    "aliases": [
+      "B Block entrance"
+    ],
+    "campusX": 725,
+    "campusY": 710,
+    "approximate": true
+  },
+  {
+    "id": "B-ground-corridor",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2687.75,
+    "y": 1420.12,
+    "label": "B Block Ground Floor verandah",
+    "aliases": []
+  },
+  {
+    "id": "B-100-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 1797.71,
+    "y": 1420.12,
+    "label": "B-100 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-101-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 1508.15,
+    "y": 1420.12,
+    "label": "B-101 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-102-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 1318.92,
+    "y": 1420.12,
+    "label": "B-102 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-103-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2120.64,
+    "y": 1420.12,
+    "label": "B-103 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-104-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2488.8,
+    "y": 1420.12,
+    "label": "B-104 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-104(a)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2687.75,
+    "y": 1420.12,
+    "label": "B-104(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-105(A)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 838.67,
+    "y": 1420.12,
+    "label": "B-105(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-105(B)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 1076.04,
+    "y": 1420.12,
+    "label": "B-105(b) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-107-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 546.71,
+    "y": 1420.12,
+    "label": "B-107 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-108-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2871.01,
+    "y": 673.13,
+    "label": "B-108 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-109-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 577.56,
+    "y": 1420.12,
+    "label": "B-109 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-110-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2899.69,
+    "y": 673.13,
+    "label": "B-110 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-110A-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2762.62,
+    "y": 673.13,
+    "label": "B-110A verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-111-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 518.75,
+    "y": 673.13,
+    "label": "B-111 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-112-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2855.52,
+    "y": 673.13,
+    "label": "B-112 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-113-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 595.08,
+    "y": 673.13,
+    "label": "B-113 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-114-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2588.29,
+    "y": 673.13,
+    "label": "B-114 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-114(A)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2600.75,
+    "y": 673.13,
+    "label": "B-114(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-115-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 850.21,
+    "y": 673.13,
+    "label": "B-115 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-116-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2503.08,
+    "y": 1420.12,
+    "label": "B-116 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-117-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 941.88,
+    "y": 1420.12,
+    "label": "B-117 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-100",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 1797.71,
+    "y": 1593.1,
+    "label": "B-100",
+    "aliases": [
+      "B-100"
+    ]
+  },
+  {
+    "id": "B-101",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 1508.15,
+    "y": 1555.78,
+    "label": "B-101",
+    "aliases": [
+      "B-101"
+    ]
+  },
+  {
+    "id": "B-102",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 1318.92,
+    "y": 1596.86,
+    "label": "B-102",
+    "aliases": [
+      "B-102"
+    ]
+  },
+  {
+    "id": "B-103",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2120.64,
+    "y": 1591.34,
+    "label": "B-103",
+    "aliases": [
+      "B-103"
+    ]
+  },
+  {
+    "id": "B-104",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2488.8,
+    "y": 1545.38,
+    "label": "B-104",
+    "aliases": [
+      "Shannon Hall",
+      "Shannon",
+      "B-104"
+    ]
+  },
+  {
+    "id": "B-104(a)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2687.75,
+    "y": 1434.94,
+    "label": "B-104(a)",
+    "aliases": [
+      "B-104",
+      "B104",
+      "Shannon Hall",
+      "Shannon",
+      "B104A",
+      "B-104A",
+      "B-104(A)",
+      "B104a",
+      "B-104a"
+    ]
+  },
+  {
+    "id": "B-105(A)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 838.67,
+    "y": 1578.69,
+    "label": "B-105(a)",
+    "aliases": [
+      "B105A",
+      "B-105A",
+      "B-105(A)",
+      "B105a",
+      "B-105a"
+    ]
+  },
+  {
+    "id": "B-105(B)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 1076.04,
+    "y": 1593.98,
+    "label": "B-105(b)",
+    "aliases": [
+      "B105B",
+      "B-105B",
+      "B-105(B)",
+      "B105b",
+      "B-105b"
+    ]
+  },
+  {
+    "id": "B-107",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 546.71,
+    "y": 1437.82,
+    "label": "B-107",
+    "aliases": [
+      "B-107"
+    ]
+  },
+  {
+    "id": "B-108",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2871.01,
+    "y": 1270.89,
+    "label": "B-108",
+    "aliases": [
+      "B-108"
+    ]
+  },
+  {
+    "id": "B-109",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 577.56,
+    "y": 1250.78,
+    "label": "B-109",
+    "aliases": [
+      "B-109"
+    ]
+  },
+  {
+    "id": "B-110",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2899.69,
+    "y": 1110.81,
+    "label": "B-110",
+    "aliases": [
+      "B-110"
+    ]
+  },
+  {
+    "id": "B-110A",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2762.62,
+    "y": 1001.98,
+    "label": "B-110A",
+    "aliases": [
+      "B110A",
+      "B-110A"
+    ]
+  },
+  {
+    "id": "B-111",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 518.75,
+    "y": 1037.38,
+    "label": "B-111",
+    "aliases": [
+      "B-111"
+    ]
+  },
+  {
+    "id": "B-112",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2855.52,
+    "y": 746.78,
+    "label": "B-112",
+    "aliases": [
+      "B-112"
+    ]
+  },
+  {
+    "id": "B-113",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 595.08,
+    "y": 748.34,
+    "label": "B-113",
+    "aliases": [
+      "B-113"
+    ]
+  },
+  {
+    "id": "B-114",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2588.29,
+    "y": 1059.69,
+    "label": "B-114",
+    "aliases": [
+      "B-114"
+    ]
+  },
+  {
+    "id": "B-114(A)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2600.75,
+    "y": 949.89,
+    "label": "B-114(a)",
+    "aliases": [
+      "B114A",
+      "B-114A",
+      "B-114(A)",
+      "B114a",
+      "B-114a"
+    ]
+  },
+  {
+    "id": "B-115",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 850.21,
+    "y": 1049.25,
+    "label": "B-115",
+    "aliases": [
+      "B-115"
+    ]
+  },
+  {
+    "id": "B-116",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2503.08,
+    "y": 1263.26,
+    "label": "B-116",
+    "aliases": [
+      "B-116"
+    ]
+  },
+  {
+    "id": "B-117",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 941.88,
+    "y": 1263.98,
+    "label": "B-117",
+    "aliases": [
+      "B-117"
+    ]
+  },
+  {
+    "id": "B-ground-stairs",
+    "type": "stair",
+    "buildingId": "B",
+    "floorId": "B-ground",
+    "x": 2762.62,
+    "y": 634.84,
+    "label": "B Block Ground Floor east stairs",
+    "aliases": [
+      "stairs",
+      "staircase"
+    ]
+  },
+  {
+    "id": "B2-corridor-303",
+    "type": "junction",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 1276.81,
+    "y": 1775.68,
+    "label": "Verandah outside B-303",
+    "aliases": []
+  },
+  {
+    "id": "B-second-corridor",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 493.19,
+    "y": 1109.81,
+    "label": "B Block Second Floor verandah",
+    "aliases": []
+  },
+  {
+    "id": "B-300-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 1743.85,
+    "y": 1775.68,
+    "label": "B-300 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-300(A)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 1900.07,
+    "y": 1775.61,
+    "label": "B-300(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-301-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 1502.77,
+    "y": 1775.68,
+    "label": "B-301 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-302-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2092.8,
+    "y": 1775.61,
+    "label": "B-302 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-303-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 1276.81,
+    "y": 1775.68,
+    "label": "B-303 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-304(A)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2404.3,
+    "y": 1775.61,
+    "label": "B-304(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-304(B)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2674.9,
+    "y": 1775.61,
+    "label": "B-304(b) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-305-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 1102.21,
+    "y": 1775.68,
+    "label": "B-305 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-305(A)@B-second-copy-2-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 803.62,
+    "y": 1775.68,
+    "label": "B-305(A) · room 2 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-305(A)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 803.62,
+    "y": 1775.68,
+    "label": "B-305(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-305(a)@B-second-copy-2-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 803.62,
+    "y": 1775.68,
+    "label": "B-305(a) · room 2 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-306-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2880.35,
+    "y": 1775.61,
+    "label": "B-306 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-307-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 493.19,
+    "y": 1775.68,
+    "label": "B-307 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-308-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2835.49,
+    "y": 1028.69,
+    "label": "B-308 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-309-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 577.69,
+    "y": 1775.68,
+    "label": "B-309 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-310-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2874.25,
+    "y": 1028.69,
+    "label": "B-310 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-310(A)@B-second-copy-2-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2720.63,
+    "y": 1028.69,
+    "label": "B-310(A) · room 2 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-310(A)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2720.63,
+    "y": 1028.69,
+    "label": "B-310(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-310(a)@B-second-copy-2-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2720.63,
+    "y": 1028.69,
+    "label": "B-310(a) · room 2 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-311-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 524.05,
+    "y": 1109.81,
+    "label": "B-311 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-311(A)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 542.27,
+    "y": 1109.81,
+    "label": "B-311(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-311(B)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 647.14,
+    "y": 1109.81,
+    "label": "B-311(b) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-312-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2835.37,
+    "y": 1028.69,
+    "label": "B-312 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-313-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 561.73,
+    "y": 1109.81,
+    "label": "B-313 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-314-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2556.12,
+    "y": 1028.69,
+    "label": "B-314 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-315-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 828.61,
+    "y": 1109.81,
+    "label": "B-315 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-315@B-second-copy-2-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 828.61,
+    "y": 1109.81,
+    "label": "B-315 · room 2 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-315(A)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 995.87,
+    "y": 1775.68,
+    "label": "B-315(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-315(B)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 1039.66,
+    "y": 1775.68,
+    "label": "B-315(b) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-315(D)-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 813.19,
+    "y": 1775.68,
+    "label": "B-315(d) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-316-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2479.93,
+    "y": 1775.61,
+    "label": "B-316 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-317-walking-path",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 907.21,
+    "y": 1775.68,
+    "label": "B-317 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "B-second-passage",
+    "type": "passage",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 828.61,
+    "y": 1109.81,
+    "label": "Second Floor passage to A Block",
+    "aliases": [
+      "B to A passage"
+    ],
+    "campusX": 725,
+    "campusY": 710,
+    "approximate": true
+  },
+  {
+    "id": "B-300",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 1743.85,
+    "y": 1917.21,
+    "label": "B-300",
+    "aliases": [
+      "B-300"
+    ]
+  },
+  {
+    "id": "B-300(A)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 1900.07,
+    "y": 1874.97,
+    "label": "B-300(a)",
+    "aliases": [
+      "B300A",
+      "B-300A",
+      "B-300(A)",
+      "B300a",
+      "B-300a"
+    ]
+  },
+  {
+    "id": "B-301",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 1502.77,
+    "y": 1863.57,
+    "label": "B-301",
+    "aliases": [
+      "B-301"
+    ]
+  },
+  {
+    "id": "B-302",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2092.8,
+    "y": 1967.42,
+    "label": "B-302",
+    "aliases": [
+      "B-302"
+    ]
+  },
+  {
+    "id": "B-303",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 1276.81,
+    "y": 1970.13,
+    "label": "B-303",
+    "aliases": [
+      "Aryabhata Hall",
+      "B-303"
+    ]
+  },
+  {
+    "id": "B-304(A)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2404.3,
+    "y": 1920.26,
+    "label": "B-304(a)",
+    "aliases": [
+      "B304A",
+      "B-304A",
+      "B-304(A)",
+      "B304a",
+      "B-304a"
+    ]
+  },
+  {
+    "id": "B-304(B)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2674.9,
+    "y": 1796.5,
+    "label": "B-304(b)",
+    "aliases": [
+      "B304B",
+      "B-304B",
+      "B-304(B)",
+      "B304b",
+      "B-304b"
+    ]
+  },
+  {
+    "id": "B-305",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 1102.21,
+    "y": 1921.89,
+    "label": "B-305",
+    "aliases": [
+      "B-305"
+    ]
+  },
+  {
+    "id": "B-305(A)@B-second-copy-2",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 803.62,
+    "y": 1948.34,
+    "label": "B-305(A) · room 2",
+    "aliases": [
+      "B305A",
+      "B-305A",
+      "B-305(A)"
+    ],
+    "sourceNote": "The source sheet prints B-305(A) more than once; this is occurrence 2."
+  },
+  {
+    "id": "B-305(A)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 803.62,
+    "y": 1948.34,
+    "label": "B-305(a)",
+    "aliases": [
+      "B305A",
+      "B-305A",
+      "B-305(A)",
+      "B305a",
+      "B-305a"
+    ]
+  },
+  {
+    "id": "B-305(a)@B-second-copy-2",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 803.62,
+    "y": 1948.34,
+    "label": "B-305(a) · room 2",
+    "aliases": [
+      "B305a",
+      "B-305a",
+      "B-305(A)"
+    ],
+    "sourceNote": "The source sheet prints B-305(a) more than once; this is occurrence 2."
+  },
+  {
+    "id": "B-306",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2880.35,
+    "y": 1793.14,
+    "label": "B-306",
+    "aliases": [
+      "B-306"
+    ]
+  },
+  {
+    "id": "B-307",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 493.19,
+    "y": 1791.82,
+    "label": "B-307",
+    "aliases": [
+      "B-307"
+    ]
+  },
+  {
+    "id": "B-308",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2835.49,
+    "y": 1601.49,
+    "label": "B-308",
+    "aliases": [
+      "B-308"
+    ]
+  },
+  {
+    "id": "B-309",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 577.69,
+    "y": 1642.77,
+    "label": "B-309",
+    "aliases": [
+      "B-309"
+    ]
+  },
+  {
+    "id": "B-310",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2874.25,
+    "y": 1424.49,
+    "label": "B-310",
+    "aliases": [
+      "B-310"
+    ]
+  },
+  {
+    "id": "B-310(A)@B-second-copy-2",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2720.63,
+    "y": 1360.78,
+    "label": "B-310(A) · room 2",
+    "aliases": [
+      "B310A",
+      "B-310A",
+      "B-310(A)"
+    ],
+    "sourceNote": "The source sheet prints B-310(A) more than once; this is occurrence 2."
+  },
+  {
+    "id": "B-310(A)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2720.63,
+    "y": 1360.78,
+    "label": "B-310(a)",
+    "aliases": [
+      "B310A",
+      "B-310A",
+      "B-310(A)",
+      "B310a",
+      "B-310a"
+    ]
+  },
+  {
+    "id": "B-310(a)@B-second-copy-2",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2720.63,
+    "y": 1360.78,
+    "label": "B-310(a) · room 2",
+    "aliases": [
+      "B310a",
+      "B-310a",
+      "B-310(A)"
+    ],
+    "sourceNote": "The source sheet prints B-310(a) more than once; this is occurrence 2."
+  },
+  {
+    "id": "B-311",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 524.05,
+    "y": 1428.33,
+    "label": "B-311",
+    "aliases": [
+      "B-311"
+    ]
+  },
+  {
+    "id": "B-311(A)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 542.27,
+    "y": 1245.45,
+    "label": "B-311(a)",
+    "aliases": [
+      "B311A",
+      "B-311A",
+      "B-311(A)",
+      "B311a",
+      "B-311a"
+    ]
+  },
+  {
+    "id": "B-311(B)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 647.14,
+    "y": 1220.86,
+    "label": "B-311(b)",
+    "aliases": [
+      "B311B",
+      "B-311B",
+      "B-311(B)",
+      "B311b",
+      "B-311b"
+    ]
+  },
+  {
+    "id": "B-312",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2835.37,
+    "y": 1085.85,
+    "label": "B-312",
+    "aliases": [
+      "B-312"
+    ]
+  },
+  {
+    "id": "B-313",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 561.73,
+    "y": 1087.53,
+    "label": "B-313",
+    "aliases": [
+      "B-313"
+    ]
+  },
+  {
+    "id": "B-314",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2556.12,
+    "y": 1375.1,
+    "label": "B-314",
+    "aliases": [
+      "B-314"
+    ]
+  },
+  {
+    "id": "B-315",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 828.61,
+    "y": 1413.81,
+    "label": "B-315",
+    "aliases": [
+      "B-315"
+    ]
+  },
+  {
+    "id": "B-315@B-second-copy-2",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 828.61,
+    "y": 1413.81,
+    "label": "B-315 · room 2",
+    "aliases": [
+      "B-315"
+    ],
+    "sourceNote": "The source sheet prints B-315 more than once; this is occurrence 2."
+  },
+  {
+    "id": "B-315(A)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 995.87,
+    "y": 1916.74,
+    "label": "B-315(a)",
+    "aliases": [
+      "B315A",
+      "B-315A",
+      "B-315(A)",
+      "B315a",
+      "B-315a"
+    ]
+  },
+  {
+    "id": "B-315(B)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 1039.66,
+    "y": 1990.78,
+    "label": "B-315(b)",
+    "aliases": [
+      "B315B",
+      "B-315B",
+      "B-315(B)",
+      "B315b",
+      "B-315b"
+    ]
+  },
+  {
+    "id": "B-315(D)",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 813.19,
+    "y": 2039.02,
+    "label": "B-315(d)",
+    "aliases": [
+      "B315D",
+      "B-315D",
+      "B-315(D)",
+      "B315d",
+      "B-315d"
+    ]
+  },
+  {
+    "id": "B-316",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2479.93,
+    "y": 1611.21,
+    "label": "B-316",
+    "aliases": [
+      "B-316"
+    ]
+  },
+  {
+    "id": "B-317",
+    "type": "room",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 907.21,
+    "y": 1615.17,
+    "label": "B-317",
+    "aliases": [
+      "B-317"
+    ]
+  },
+  {
+    "id": "B-second-stairs",
+    "type": "stair",
+    "buildingId": "B",
+    "floorId": "B-second",
+    "x": 2720.63,
+    "y": 1847.92,
+    "label": "B Block Second Floor east stairs",
+    "aliases": [
+      "stairs",
+      "staircase"
+    ]
+  },
+  {
+    "id": "C-campus-entry",
+    "type": "entrance",
+    "buildingId": "C",
+    "floorId": null,
+    "x": 330,
+    "y": 680,
+    "label": "C Block campus entrance",
+    "aliases": [
+      "C Block entrance"
+    ],
+    "approximate": true,
+    "campusX": 330,
+    "campusY": 680
+  },
+  {
+    "id": "C-library",
+    "type": "landmark",
+    "buildingId": "C",
+    "floorId": null,
+    "x": 330,
+    "y": 680,
+    "label": "C Block Central Library",
+    "aliases": [
+      "Library",
+      "Central Library",
+      "C-block Library"
+    ],
+    "approximate": true,
+    "campusX": 330,
+    "campusY": 680
+  },
+  {
+    "id": "C-ground-exit",
+    "type": "entrance",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "x": 300,
+    "y": 650,
+    "label": "C Block campus entrance",
+    "aliases": [
+      "C Block entry"
+    ],
+    "approximate": true,
+    "campusX": 490,
+    "campusY": 680
+  },
+  {
+    "id": "C-first-hallway",
+    "type": "junction",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "x": 1550,
+    "y": 500,
+    "label": "C Block first-floor hallway",
+    "aliases": []
+  },
+  {
+    "id": "C-201-walking-path",
+    "type": "passage",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "x": 2287.47,
+    "y": 1473.7,
+    "label": "C-201 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "C-202-walking-path",
+    "type": "passage",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "x": 1882.84,
+    "y": 1473.7,
+    "label": "C-202 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "C-203-walking-path",
+    "type": "passage",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "x": 1493.8,
+    "y": 1473.7,
+    "label": "C-203 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "C-204-walking-path",
+    "type": "passage",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "x": 910.24,
+    "y": 1473.7,
+    "label": "C-204 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "C-201",
+    "type": "room",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "x": 2287.47,
+    "y": 1938.75,
+    "label": "C-201",
+    "aliases": [
+      "Software Lab 1",
+      "C-201"
+    ]
+  },
+  {
+    "id": "C-202",
+    "type": "room",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "x": 1882.84,
+    "y": 1907.77,
+    "label": "C-202",
+    "aliases": [
+      "C-202"
+    ]
+  },
+  {
+    "id": "C-203",
+    "type": "room",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "x": 1493.8,
+    "y": 1936.09,
+    "label": "C-203",
+    "aliases": [
+      "C-203"
+    ]
+  },
+  {
+    "id": "C-204",
+    "type": "room",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "x": 910.24,
+    "y": 1997.84,
+    "label": "C-204",
+    "aliases": [
+      "C-204"
+    ]
+  },
+  {
+    "id": "C-first-stairs",
+    "type": "stair",
+    "buildingId": "C",
+    "floorId": "C-first",
+    "x": 2290.32,
+    "y": 498.28,
+    "label": "C Block First Floor stairs",
+    "aliases": [
+      "stairs",
+      "staircase"
+    ]
+  },
+  {
+    "id": "C-301-walking-path",
+    "type": "passage",
+    "buildingId": "C",
+    "floorId": "C-second",
+    "x": 1339.03,
+    "y": 560.74,
+    "label": "C-301 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "C-302-walking-path",
+    "type": "passage",
+    "buildingId": "C",
+    "floorId": "C-second",
+    "x": 1671.55,
+    "y": 560.74,
+    "label": "C-302 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "C-303-walking-path",
+    "type": "passage",
+    "buildingId": "C",
+    "floorId": "C-second",
+    "x": 2043.79,
+    "y": 560.74,
+    "label": "C-303 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "C-304-walking-path",
+    "type": "passage",
+    "buildingId": "C",
+    "floorId": "C-second",
+    "x": 2350.85,
+    "y": 560.74,
+    "label": "C-304 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "C-301",
+    "type": "room",
+    "buildingId": "C",
+    "floorId": "C-second",
+    "x": 1339.03,
+    "y": 966.43,
+    "label": "C-301",
+    "aliases": [
+      "C-301"
+    ]
+  },
+  {
+    "id": "C-302",
+    "type": "room",
+    "buildingId": "C",
+    "floorId": "C-second",
+    "x": 1671.55,
+    "y": 966.43,
+    "label": "C-302",
+    "aliases": [
+      "C-302"
+    ]
+  },
+  {
+    "id": "C-303",
+    "type": "room",
+    "buildingId": "C",
+    "floorId": "C-second",
+    "x": 2043.79,
+    "y": 966.43,
+    "label": "C-303",
+    "aliases": [
+      "C-303"
+    ]
+  },
+  {
+    "id": "C-304",
+    "type": "room",
+    "buildingId": "C",
+    "floorId": "C-second",
+    "x": 2350.85,
+    "y": 980.48,
+    "label": "C-304",
+    "aliases": [
+      "C-304"
+    ]
+  },
+  {
+    "id": "C-second-source-stairs",
+    "type": "stair",
+    "buildingId": "C",
+    "floorId": "C-second",
+    "x": 1339.03,
+    "y": 1409.56,
+    "label": "C Block Second Floor stairs (source plan)",
+    "aliases": [],
+    "approximate": false
+  },
+  {
+    "id": "D-campus-entry",
+    "type": "entrance",
+    "buildingId": "D",
+    "floorId": "D-ground",
+    "x": 425,
+    "y": 785,
+    "label": "D Block campus entry",
+    "aliases": [],
+    "approximate": true,
+    "campusX": 425,
+    "campusY": 785
+  },
+  {
+    "id": "D-ground-exit",
+    "type": "exit",
+    "buildingId": "D",
+    "floorId": "D-ground",
+    "x": 1678.62,
+    "y": 1245.76,
+    "label": "D Block ground exit",
+    "aliases": [],
+    "approximate": true,
+    "campusX": 425,
+    "campusY": 785
+  },
+  {
+    "id": "D-07-walking-path",
+    "type": "passage",
+    "buildingId": "D",
+    "floorId": "D-ground",
+    "x": 2734.29,
+    "y": 1888.61,
+    "label": "D-07 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "D-07",
+    "type": "room",
+    "buildingId": "D",
+    "floorId": "D-ground",
+    "x": 2734.29,
+    "y": 1522.63,
+    "label": "D-07",
+    "aliases": [
+      "D07",
+      "D-07"
+    ]
+  },
+  {
+    "id": "D-ground-stairs",
+    "type": "stair",
+    "buildingId": "D",
+    "floorId": "D-ground",
+    "x": 2734.29,
+    "y": 1592.32,
+    "label": "D Block ground stairs",
+    "aliases": [
+      "stairs"
+    ]
+  },
+  {
+    "id": "E-campus-entry",
+    "type": "entrance",
+    "buildingId": "E",
+    "floorId": null,
+    "x": 430,
+    "y": 880,
+    "label": "E Block campus entry",
+    "aliases": [],
+    "approximate": true,
+    "campusX": 430,
+    "campusY": 880
+  },
+  {
+    "id": "E-ground-exit",
+    "type": "exit",
+    "buildingId": "E",
+    "floorId": "E-ground",
+    "x": 1678.62,
+    "y": 1245.76,
+    "label": "E Block ground exit",
+    "aliases": [],
+    "approximate": true,
+    "campusX": 430,
+    "campusY": 880
+  },
+  {
+    "id": "E-11-walking-path",
+    "type": "passage",
+    "buildingId": "E",
+    "floorId": "E-ground",
+    "x": 2737.22,
+    "y": 1125.77,
+    "label": "E-11 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "E-11",
+    "type": "room",
+    "buildingId": "E",
+    "floorId": "E-ground",
+    "x": 2737.22,
+    "y": 762.31,
+    "label": "E-11",
+    "aliases": [
+      "E11",
+      "E-11"
+    ]
+  },
+  {
+    "id": "E-ground-stairs",
+    "type": "stair",
+    "buildingId": "E",
+    "floorId": "E-ground",
+    "x": 2737.22,
+    "y": 829.48,
+    "label": "E Block ground stairs",
+    "aliases": [
+      "stairs"
+    ]
+  },
+  {
+    "id": "F-campus-entry",
+    "type": "entrance",
+    "buildingId": "F",
+    "floorId": null,
+    "x": 800,
+    "y": 750,
+    "label": "F Block campus entrance",
+    "aliases": [
+      "F Block entrance"
+    ],
+    "approximate": true,
+    "campusX": 800,
+    "campusY": 750
+  },
+  {
+    "id": "F-100-entrance",
+    "type": "entrance",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 425,
+    "y": 620,
+    "label": "F-100 Main Auditorium entrance",
+    "aliases": [
+      "Auditorium entrance"
+    ],
+    "approximate": true,
+    "campusX": 800,
+    "campusY": 750
+  },
+  {
+    "id": "F-first-corridor",
+    "type": "junction",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 915,
+    "y": 580,
+    "label": "F Block first-floor corridor",
+    "aliases": []
+  },
+  {
+    "id": "F-registration",
+    "type": "landmark",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 915,
+    "y": 650,
+    "label": "F Block Registration Desk",
+    "aliases": [
+      "Registration Desk",
+      "Registration",
+      "F-block registration"
+    ],
+    "campusX": 800,
+    "campusY": 750
+  },
+  {
+    "id": "F-100",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 1103.47,
+    "y": 1271.33,
+    "label": "F-100",
+    "aliases": [
+      "F100",
+      "Olympia",
+      "Olympia Auditorium",
+      "Main Auditorium",
+      "F-100"
+    ]
+  },
+  {
+    "id": "F-101",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 2017.27,
+    "y": 1925.72,
+    "label": "F-101",
+    "aliases": [
+      "F-101"
+    ]
+  },
+  {
+    "id": "F-102",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 2209.27,
+    "y": 1939.64,
+    "label": "F-102",
+    "aliases": [
+      "F-102"
+    ]
+  },
+  {
+    "id": "F-103",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 2385.55,
+    "y": 1763.6,
+    "label": "F-103",
+    "aliases": [
+      "F-103"
+    ]
+  },
+  {
+    "id": "F-104",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 2329.99,
+    "y": 1580,
+    "label": "F-104",
+    "aliases": [
+      "F-104"
+    ]
+  },
+  {
+    "id": "F-105",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 2345.35,
+    "y": 1093.52,
+    "label": "F-105",
+    "aliases": [
+      "F-105"
+    ]
+  },
+  {
+    "id": "F-106",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 2372.23,
+    "y": 773.61,
+    "label": "F-106",
+    "aliases": [
+      "F-106"
+    ]
+  },
+  {
+    "id": "F-107",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 2223.19,
+    "y": 734.24,
+    "label": "F-107",
+    "aliases": [
+      "F-107"
+    ]
+  },
+  {
+    "id": "F-108",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 2083.99,
+    "y": 750.68,
+    "label": "F-108",
+    "aliases": [
+      "F-108"
+    ]
+  },
+  {
+    "id": "F-108A",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 1969.03,
+    "y": 767.41,
+    "label": "F-108A",
+    "aliases": [
+      "F108A",
+      "F-108A"
+    ]
+  },
+  {
+    "id": "F-109",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 1680.07,
+    "y": 743.73,
+    "label": "F-109",
+    "aliases": [
+      "F-109"
+    ]
+  },
+  {
+    "id": "F-first-stairs",
+    "type": "stair",
+    "buildingId": "F",
+    "floorId": "F-first",
+    "x": 2017.27,
+    "y": 1348.6,
+    "label": "F Block First Floor stairs",
+    "aliases": [
+      "stairs",
+      "staircase"
+    ]
+  },
+  {
+    "id": "F-ground-exit",
+    "type": "entrance",
+    "buildingId": "F",
+    "floorId": "F-ground",
+    "x": 900,
+    "y": 720,
+    "label": "F Block ground entrance",
+    "aliases": [
+      "F Block entry"
+    ],
+    "approximate": true,
+    "campusX": 800,
+    "campusY": 750
+  },
+  {
+    "id": "F-ground-corridor",
+    "type": "junction",
+    "buildingId": "F",
+    "floorId": "F-ground",
+    "x": 900,
+    "y": 560,
+    "label": "F Block ground-floor entry corridor",
+    "aliases": []
+  },
+  {
+    "id": "F-001",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-ground",
+    "x": 1604.32,
+    "y": 1172.7,
+    "label": "F-001",
+    "aliases": [
+      "Canteen",
+      "Cafeteria",
+      "F-001"
+    ]
+  },
+  {
+    "id": "F-002",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-ground",
+    "x": 1175.56,
+    "y": 1759.02,
+    "label": "F-002",
+    "aliases": [
+      "F-002"
+    ]
+  },
+  {
+    "id": "F-003",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-ground",
+    "x": 748.12,
+    "y": 1209.18,
+    "label": "F-003",
+    "aliases": [
+      "F-003"
+    ]
+  },
+  {
+    "id": "F-ground-stairs",
+    "type": "stair",
+    "buildingId": "F",
+    "floorId": "F-ground",
+    "x": 1175.56,
+    "y": 1684.77,
+    "label": "F Block Ground Floor stairs",
+    "aliases": [
+      "stairs",
+      "staircase"
+    ]
+  },
+  {
+    "id": "F-201",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "x": 1752.31,
+    "y": 1918.16,
+    "label": "F-201",
+    "aliases": [
+      "F-201"
+    ]
+  },
+  {
+    "id": "F-202",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "x": 2038.75,
+    "y": 1921.76,
+    "label": "F-202",
+    "aliases": [
+      "F-202"
+    ]
+  },
+  {
+    "id": "F-203",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "x": 2222.47,
+    "y": 1927.88,
+    "label": "F-203",
+    "aliases": [
+      "F-203"
+    ]
+  },
+  {
+    "id": "F-204",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "x": 2390.01,
+    "y": 1728.21,
+    "label": "F-204",
+    "aliases": [
+      "F-204"
+    ]
+  },
+  {
+    "id": "F-205",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "x": 2360.95,
+    "y": 1610.96,
+    "label": "F-205",
+    "aliases": [
+      "F-205"
+    ]
+  },
+  {
+    "id": "F-206",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "x": 2363.95,
+    "y": 1138.76,
+    "label": "F-206",
+    "aliases": [
+      "F-206"
+    ]
+  },
+  {
+    "id": "F-207",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "x": 2344.51,
+    "y": 924.92,
+    "label": "F-207",
+    "aliases": [
+      "F-207"
+    ]
+  },
+  {
+    "id": "F-208",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "x": 2322.31,
+    "y": 723.44,
+    "label": "F-208",
+    "aliases": [
+      "F-208"
+    ]
+  },
+  {
+    "id": "F-209",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "x": 2095.39,
+    "y": 718.28,
+    "label": "F-209",
+    "aliases": [
+      "F-209"
+    ]
+  },
+  {
+    "id": "F-210",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "x": 1989.07,
+    "y": 657.56,
+    "label": "F-210",
+    "aliases": [
+      "F-210"
+    ]
+  },
+  {
+    "id": "F-211",
+    "type": "room",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "x": 1702.15,
+    "y": 743.84,
+    "label": "F-211",
+    "aliases": [
+      "F-211"
+    ]
+  },
+  {
+    "id": "F-second-source-stairs",
+    "type": "stair",
+    "buildingId": "F",
+    "floorId": "F-second",
+    "x": 1752.31,
+    "y": 1324.84,
+    "label": "F Block Second Floor stairs (source plan)",
+    "aliases": [],
+    "approximate": false
+  },
+  {
+    "id": "G-campus-entry",
+    "type": "entrance",
+    "buildingId": "G",
+    "floorId": null,
+    "x": 425,
+    "y": 980,
+    "label": "G Block campus entrance",
+    "aliases": [
+      "G Block entrance"
+    ],
+    "approximate": true,
+    "campusX": 425,
+    "campusY": 980
+  },
+  {
+    "id": "G-201-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 2003.91,
+    "y": 1588.9,
+    "label": "G-201 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-202-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 2183.23,
+    "y": 1588.9,
+    "label": "G-202 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-203-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1821.27,
+    "y": 1586.98,
+    "label": "G-203 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-204(A)-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1631.8,
+    "y": 1586.98,
+    "label": "G-204(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-204(B)-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1374.59,
+    "y": 1586.98,
+    "label": "G-204(b) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-205-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1169.84,
+    "y": 1586.98,
+    "label": "G-205 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-206-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1160,
+    "y": 865.46,
+    "label": "G-206 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-207-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1502.72,
+    "y": 1586.98,
+    "label": "G-207 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-208-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1496.96,
+    "y": 1586.98,
+    "label": "G-208 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-210-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1421.24,
+    "y": 865.46,
+    "label": "G-210 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-211-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1200.32,
+    "y": 865.46,
+    "label": "G-211 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-212-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 991.65,
+    "y": 865.46,
+    "label": "G-212 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-213-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 836,
+    "y": 1031.54,
+    "label": "G-213 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-214-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 669.42,
+    "y": 1031.54,
+    "label": "G-214 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-201",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 2003.91,
+    "y": 1457.29,
+    "label": "G-201",
+    "aliases": [
+      "G-201"
+    ]
+  },
+  {
+    "id": "G-202",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 2183.23,
+    "y": 1732.09,
+    "label": "G-202",
+    "aliases": [
+      "G-202"
+    ]
+  },
+  {
+    "id": "G-203",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1821.27,
+    "y": 1678.09,
+    "label": "G-203",
+    "aliases": [
+      "G-203"
+    ]
+  },
+  {
+    "id": "G-204(A)",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1631.8,
+    "y": 1803.97,
+    "label": "G-204(a)",
+    "aliases": [
+      "G204A",
+      "G-204A",
+      "G-204(A)",
+      "G204a",
+      "G-204a"
+    ]
+  },
+  {
+    "id": "G-204(B)",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1374.59,
+    "y": 1803.53,
+    "label": "G-204(b)",
+    "aliases": [
+      "G204B",
+      "G-204B",
+      "G-204(B)",
+      "G204b",
+      "G-204b"
+    ]
+  },
+  {
+    "id": "G-205",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1169.84,
+    "y": 1419.46,
+    "label": "G-205",
+    "aliases": [
+      "G-205"
+    ]
+  },
+  {
+    "id": "G-206",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1160,
+    "y": 1181.38,
+    "label": "G-206",
+    "aliases": [
+      "G-206"
+    ]
+  },
+  {
+    "id": "G-207",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1502.72,
+    "y": 1160.62,
+    "label": "G-207",
+    "aliases": [
+      "G-207"
+    ]
+  },
+  {
+    "id": "G-208",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1496.96,
+    "y": 1350.46,
+    "label": "G-208",
+    "aliases": [
+      "G-208"
+    ]
+  },
+  {
+    "id": "G-210",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1421.24,
+    "y": 842.85,
+    "label": "G-210",
+    "aliases": [
+      "G-210"
+    ]
+  },
+  {
+    "id": "G-211",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 1200.32,
+    "y": 653.55,
+    "label": "G-211",
+    "aliases": [
+      "G-211"
+    ]
+  },
+  {
+    "id": "G-212",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 991.65,
+    "y": 753.97,
+    "label": "G-212",
+    "aliases": [
+      "G-212"
+    ]
+  },
+  {
+    "id": "G-213",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 836,
+    "y": 823.11,
+    "label": "G-213",
+    "aliases": [
+      "G-213"
+    ]
+  },
+  {
+    "id": "G-214",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 669.42,
+    "y": 908.29,
+    "label": "G-214",
+    "aliases": [
+      "G-214"
+    ]
+  },
+  {
+    "id": "G-first-stairs",
+    "type": "stair",
+    "buildingId": "G",
+    "floorId": "G-first",
+    "x": 2003.91,
+    "y": 1524.64,
+    "label": "G Block First Floor stairs",
+    "aliases": [
+      "stairs",
+      "staircase"
+    ]
+  },
+  {
+    "id": "G-ground-exit",
+    "type": "exit",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1095.53,
+    "y": 1104,
+    "label": "G Block ground exit",
+    "aliases": [
+      "G Block entrance"
+    ],
+    "approximate": true,
+    "campusX": 425,
+    "campusY": 980
+  },
+  {
+    "id": "G-101-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 2178.15,
+    "y": 974.93,
+    "label": "G-101 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-102-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 2294.41,
+    "y": 974.93,
+    "label": "G-102 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-103-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1756.35,
+    "y": 974.93,
+    "label": "G-103 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-103(A)-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1520.07,
+    "y": 974.93,
+    "label": "G-103(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-104-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1485.29,
+    "y": 974.93,
+    "label": "G-104 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-104(A)-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1327.41,
+    "y": 974.93,
+    "label": "G-104(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-104(B)-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1624.75,
+    "y": 974.93,
+    "label": "G-104(b) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-105-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1095.53,
+    "y": 974.93,
+    "label": "G-105 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-106-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 888.33,
+    "y": 974.93,
+    "label": "G-106 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-106(a)-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 717.52,
+    "y": 974.93,
+    "label": "G-106(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-107-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1224.21,
+    "y": 974.93,
+    "label": "G-107 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-107(a)-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1553.21,
+    "y": 974.93,
+    "label": "G-107(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-101",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 2178.15,
+    "y": 1515.67,
+    "label": "G-101",
+    "aliases": [
+      "G-101"
+    ]
+  },
+  {
+    "id": "G-102",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 2294.41,
+    "y": 1729.65,
+    "label": "G-102",
+    "aliases": [
+      "G-102"
+    ]
+  },
+  {
+    "id": "G-103",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1756.35,
+    "y": 1815.79,
+    "label": "G-103",
+    "aliases": [
+      "G-103"
+    ]
+  },
+  {
+    "id": "G-103(A)",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1520.07,
+    "y": 1815.79,
+    "label": "G-103(a)",
+    "aliases": [
+      "G103A",
+      "G-103A",
+      "G-103(A)",
+      "G103a",
+      "G-103a"
+    ]
+  },
+  {
+    "id": "G-104",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1485.29,
+    "y": 1554.28,
+    "label": "G-104",
+    "aliases": [
+      "G-104"
+    ]
+  },
+  {
+    "id": "G-104(A)",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1327.41,
+    "y": 1285.77,
+    "label": "G-104(a)",
+    "aliases": [
+      "G104A",
+      "G-104A",
+      "G-104(A)",
+      "G104a",
+      "G-104a"
+    ]
+  },
+  {
+    "id": "G-104(B)",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1624.75,
+    "y": 1283.24,
+    "label": "G-104(b)",
+    "aliases": [
+      "G104B",
+      "G-104B",
+      "G-104(B)",
+      "G104b",
+      "G-104b"
+    ]
+  },
+  {
+    "id": "G-105",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1095.53,
+    "y": 1342.96,
+    "label": "G-105",
+    "aliases": [
+      "G-105"
+    ]
+  },
+  {
+    "id": "G-106",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 888.33,
+    "y": 927.88,
+    "label": "G-106",
+    "aliases": [
+      "G-106"
+    ]
+  },
+  {
+    "id": "G-106(a)",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 717.52,
+    "y": 931.84,
+    "label": "G-106(a)",
+    "aliases": [
+      "G106a",
+      "G-106a",
+      "G-106(A)"
+    ]
+  },
+  {
+    "id": "G-107",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1224.21,
+    "y": 720.4,
+    "label": "G-107",
+    "aliases": [
+      "G-107"
+    ]
+  },
+  {
+    "id": "G-107(a)",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 1553.21,
+    "y": 804.67,
+    "label": "G-107(a)",
+    "aliases": [
+      "G107a",
+      "G-107a",
+      "G-107(A)"
+    ]
+  },
+  {
+    "id": "G-ground-stairs",
+    "type": "stair",
+    "buildingId": "G",
+    "floorId": "G-ground",
+    "x": 2178.15,
+    "y": 1546.11,
+    "label": "G Block Ground Floor stairs",
+    "aliases": [
+      "stairs",
+      "staircase"
+    ]
+  },
+  {
+    "id": "G-second-passage",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1135,
+    "y": 540,
+    "label": "G Block passage to main block",
+    "aliases": []
+  },
+  {
+    "id": "G-301-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 2004.14,
+    "y": 1671.82,
+    "label": "G-301 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-302-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 2166.02,
+    "y": 1545.25,
+    "label": "G-302 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-303-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 2223.86,
+    "y": 1545.25,
+    "label": "G-303 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-304-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 2091.63,
+    "y": 1671.82,
+    "label": "G-304 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-305-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1464.63,
+    "y": 1681.54,
+    "label": "G-305 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-306-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1085.31,
+    "y": 1414.69,
+    "label": "G-306 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-307-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1068.99,
+    "y": 1414.69,
+    "label": "G-307 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-308-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1411.11,
+    "y": 1414.69,
+    "label": "G-308 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-309-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1406.79,
+    "y": 1681.54,
+    "label": "G-309 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-310-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1324.75,
+    "y": 949.79,
+    "label": "G-310 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-311-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1077.54,
+    "y": 949.79,
+    "label": "G-311 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-312-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 883.26,
+    "y": 949.79,
+    "label": "G-312 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-313-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 725.46,
+    "y": 1110.47,
+    "label": "G-313 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-314-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 559.28,
+    "y": 1110.47,
+    "label": "G-314 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-301",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 2004.14,
+    "y": 1546.97,
+    "label": "G-301",
+    "aliases": [
+      "G-301"
+    ]
+  },
+  {
+    "id": "G-302",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 2166.02,
+    "y": 1544.57,
+    "label": "G-302",
+    "aliases": [
+      "G-302"
+    ]
+  },
+  {
+    "id": "G-303",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 2223.86,
+    "y": 1543.49,
+    "label": "G-303",
+    "aliases": [
+      "G-303"
+    ]
+  },
+  {
+    "id": "G-304",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 2091.63,
+    "y": 1884.25,
+    "label": "G-304",
+    "aliases": [
+      "Visvesvaraya Hall",
+      "G-304"
+    ]
+  },
+  {
+    "id": "G-305",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1464.63,
+    "y": 1875.73,
+    "label": "G-305",
+    "aliases": [
+      "G-305"
+    ]
+  },
+  {
+    "id": "G-306",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1085.31,
+    "y": 1511.53,
+    "label": "G-306",
+    "aliases": [
+      "G-306"
+    ]
+  },
+  {
+    "id": "G-307",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1068.99,
+    "y": 1277.41,
+    "label": "G-307",
+    "aliases": [
+      "G-307"
+    ]
+  },
+  {
+    "id": "G-308",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1411.11,
+    "y": 1251.25,
+    "label": "G-308",
+    "aliases": [
+      "G-308"
+    ]
+  },
+  {
+    "id": "G-309",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1406.79,
+    "y": 1502.77,
+    "label": "G-309",
+    "aliases": [
+      "G-309"
+    ]
+  },
+  {
+    "id": "G-310",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1324.75,
+    "y": 959.04,
+    "label": "G-310",
+    "aliases": [
+      "G-310"
+    ]
+  },
+  {
+    "id": "G-311",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1077.54,
+    "y": 703.69,
+    "label": "G-311",
+    "aliases": [
+      "G-311"
+    ]
+  },
+  {
+    "id": "G-312",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 883.26,
+    "y": 800.05,
+    "label": "G-312",
+    "aliases": [
+      "G-312"
+    ]
+  },
+  {
+    "id": "G-313",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 725.46,
+    "y": 872.77,
+    "label": "G-313",
+    "aliases": [
+      "G-313"
+    ]
+  },
+  {
+    "id": "G-314",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 559.28,
+    "y": 950.19,
+    "label": "G-314",
+    "aliases": [
+      "G-314"
+    ]
+  },
+  {
+    "id": "G-second-stairs",
+    "type": "stair",
+    "buildingId": "G",
+    "floorId": "G-second",
+    "x": 1464.63,
+    "y": 1654,
+    "label": "G Block Second Floor stairs",
+    "aliases": [
+      "stairs",
+      "staircase"
+    ]
+  },
+  {
+    "id": "G-406-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1280.12,
+    "y": 1436.65,
+    "label": "G-406 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-407-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1277.72,
+    "y": 1436.65,
+    "label": "G-407 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-408-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1598.84,
+    "y": 1436.65,
+    "label": "G-408 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-409-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1606.64,
+    "y": 1436.65,
+    "label": "G-409 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-410-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1519.02,
+    "y": 971.8,
+    "label": "G-410 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-411-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1281.56,
+    "y": 971.8,
+    "label": "G-411 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-412-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1093.35,
+    "y": 971.8,
+    "label": "G-412 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-413-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 931.26,
+    "y": 1132.48,
+    "label": "G-413 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-414-walking-path",
+    "type": "passage",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 763.88,
+    "y": 1132.48,
+    "label": "G-414 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "G-406",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1280.12,
+    "y": 1521.46,
+    "label": "G-406",
+    "aliases": [
+      "G-406"
+    ]
+  },
+  {
+    "id": "G-407",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1277.72,
+    "y": 1277.14,
+    "label": "G-407",
+    "aliases": [
+      "G-407"
+    ]
+  },
+  {
+    "id": "G-408",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1598.84,
+    "y": 1272.1,
+    "label": "G-408",
+    "aliases": [
+      "G-408"
+    ]
+  },
+  {
+    "id": "G-409",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1606.64,
+    "y": 1515.46,
+    "label": "G-409",
+    "aliases": [
+      "G-409"
+    ]
+  },
+  {
+    "id": "G-410",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1519.02,
+    "y": 986.19,
+    "label": "G-410",
+    "aliases": [
+      "G-410"
+    ]
+  },
+  {
+    "id": "G-411",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1281.56,
+    "y": 730.95,
+    "label": "G-411",
+    "aliases": [
+      "G-411"
+    ]
+  },
+  {
+    "id": "G-412",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1093.35,
+    "y": 824.84,
+    "label": "G-412",
+    "aliases": [
+      "G-412"
+    ]
+  },
+  {
+    "id": "G-413",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 931.26,
+    "y": 898.69,
+    "label": "G-413",
+    "aliases": [
+      "G-413"
+    ]
+  },
+  {
+    "id": "G-414",
+    "type": "room",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 763.88,
+    "y": 976.95,
+    "label": "G-414",
+    "aliases": [
+      "G-414"
+    ]
+  },
+  {
+    "id": "G-third-source-stairs",
+    "type": "stair",
+    "buildingId": "G",
+    "floorId": "G-third",
+    "x": 1394.23,
+    "y": 917.73,
+    "label": "G Block Third Floor stairs (source plan)",
+    "aliases": [],
+    "approximate": false
+  },
+  {
+    "id": "H-campus-entry",
+    "type": "entrance",
+    "buildingId": "H",
+    "floorId": null,
+    "x": 330,
+    "y": 780,
+    "label": "H Block campus entry",
+    "aliases": [],
+    "approximate": true,
+    "campusX": 330,
+    "campusY": 780
+  },
+  {
+    "id": "H-001",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "x": 1426.49,
+    "y": 1220.25,
+    "label": "H-001",
+    "aliases": [
+      "H-001"
+    ]
+  },
+  {
+    "id": "H-001(A)",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "x": 1646.59,
+    "y": 1606.17,
+    "label": "H-001(a)",
+    "aliases": [
+      "H001A",
+      "H-001A",
+      "H-001(A)",
+      "H001a",
+      "H-001a"
+    ]
+  },
+  {
+    "id": "H-001(B)",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "x": 1459.15,
+    "y": 1615.17,
+    "label": "H-001(b)",
+    "aliases": [
+      "H001B",
+      "H-001B",
+      "H-001(B)",
+      "H001b",
+      "H-001b"
+    ]
+  },
+  {
+    "id": "H-001(C)",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "x": 1246.64,
+    "y": 1613.61,
+    "label": "H-001(c)",
+    "aliases": [
+      "H001C",
+      "H-001C",
+      "H-001(C)",
+      "H001c",
+      "H-001c"
+    ]
+  },
+  {
+    "id": "H-001(D)",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "x": 1126.87,
+    "y": 1615.05,
+    "label": "H-001(d)",
+    "aliases": [
+      "H001D",
+      "H-001D",
+      "H-001(D)",
+      "H001d",
+      "H-001d"
+    ]
+  },
+  {
+    "id": "H-002",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "x": 1997.81,
+    "y": 1695.93,
+    "label": "H-002",
+    "aliases": [
+      "CNC",
+      "H-002"
+    ]
+  },
+  {
+    "id": "H-003",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "x": 2018.09,
+    "y": 1989.93,
+    "label": "H-003",
+    "aliases": [
+      "H-003"
+    ]
+  },
+  {
+    "id": "H-basement-stairs",
+    "type": "stair",
+    "buildingId": "H",
+    "floorId": "H-basement",
+    "x": 1997.81,
+    "y": 1564.88,
+    "label": "H Block basement stairs",
+    "aliases": [
+      "stairs"
+    ]
+  },
+  {
+    "id": "H-301(A)-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 729.22,
+    "y": 1288.73,
+    "label": "H-301(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-301(B)-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 576.42,
+    "y": 1288.73,
+    "label": "H-301(b) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-302(A)-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 601.67,
+    "y": 1288.73,
+    "label": "H-302(a) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-302(B)-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 479.98,
+    "y": 1288.73,
+    "label": "H-302(b) verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-303-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 372.93,
+    "y": 1288.73,
+    "label": "H-303 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-304-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 368.97,
+    "y": 1288.73,
+    "label": "H-304 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-305-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 913.25,
+    "y": 1288.73,
+    "label": "H-305 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-306-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 1025.25,
+    "y": 1288.73,
+    "label": "H-306 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-307-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 1236.93,
+    "y": 1288.73,
+    "label": "H-307 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-308-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 1453.05,
+    "y": 1288.73,
+    "label": "H-308 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-309-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 1565.21,
+    "y": 1288.73,
+    "label": "H-309 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-309@H-basement-1-copy-2-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 1565.21,
+    "y": 1288.73,
+    "label": "H-309 · room 2 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-310-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 1963.65,
+    "y": 1288.73,
+    "label": "H-310 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-311-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 2239.53,
+    "y": 1288.73,
+    "label": "H-311 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-301(A)",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 729.22,
+    "y": 1834.64,
+    "label": "H-301(a)",
+    "aliases": [
+      "H301A",
+      "H-301A",
+      "H-301(A)",
+      "H301a",
+      "H-301a"
+    ]
+  },
+  {
+    "id": "H-301(B)",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 576.42,
+    "y": 1710.41,
+    "label": "H-301(b)",
+    "aliases": [
+      "H301B",
+      "H-301B",
+      "H-301(B)",
+      "H301b",
+      "H-301b"
+    ]
+  },
+  {
+    "id": "H-302(A)",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 601.67,
+    "y": 1343.53,
+    "label": "H-302(a)",
+    "aliases": [
+      "H302A",
+      "H-302A",
+      "H-302(A)",
+      "H302a",
+      "H-302a"
+    ]
+  },
+  {
+    "id": "H-302(B)",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 479.98,
+    "y": 1474.52,
+    "label": "H-302(b)",
+    "aliases": [
+      "H302B",
+      "H-302B",
+      "H-302(B)",
+      "H302b",
+      "H-302b"
+    ]
+  },
+  {
+    "id": "H-303",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 372.93,
+    "y": 1680.89,
+    "label": "H-303",
+    "aliases": [
+      "H-303"
+    ]
+  },
+  {
+    "id": "H-304",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 368.97,
+    "y": 1399.61,
+    "label": "H-304",
+    "aliases": [
+      "H-304"
+    ]
+  },
+  {
+    "id": "H-305",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 913.25,
+    "y": 1973.84,
+    "label": "H-305",
+    "aliases": [
+      "H-305"
+    ]
+  },
+  {
+    "id": "H-306",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 1025.25,
+    "y": 1441.13,
+    "label": "H-306",
+    "aliases": [
+      "H-306"
+    ]
+  },
+  {
+    "id": "H-307",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 1236.93,
+    "y": 1444.73,
+    "label": "H-307",
+    "aliases": [
+      "H-307"
+    ]
+  },
+  {
+    "id": "H-308",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 1453.05,
+    "y": 1442.09,
+    "label": "H-308",
+    "aliases": [
+      "H-308"
+    ]
+  },
+  {
+    "id": "H-309",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 1565.21,
+    "y": 1360.76,
+    "label": "H-309",
+    "aliases": [
+      "H-309"
+    ]
+  },
+  {
+    "id": "H-309@H-basement-1-copy-2",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 1565.21,
+    "y": 1360.76,
+    "label": "H-309 · room 2",
+    "aliases": [
+      "H-309"
+    ],
+    "sourceNote": "The source sheet prints H-309 more than once; this is occurrence 2."
+  },
+  {
+    "id": "H-310",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 1963.65,
+    "y": 1468.25,
+    "label": "H-310",
+    "aliases": [
+      "H-310"
+    ]
+  },
+  {
+    "id": "H-311",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 2239.53,
+    "y": 1452.05,
+    "label": "H-311",
+    "aliases": [
+      "H-311"
+    ]
+  },
+  {
+    "id": "H-basement-1-source-stairs",
+    "type": "stair",
+    "buildingId": "H",
+    "floorId": "H-basement-1",
+    "x": 729.22,
+    "y": 1785.76,
+    "label": "H Block Basement-1 stairs (source plan)",
+    "aliases": [],
+    "approximate": false
+  },
+  {
+    "id": "H-ground-exit",
+    "type": "exit",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 710.9,
+    "y": 961.03,
+    "label": "H Block ground exit",
+    "aliases": [],
+    "approximate": true,
+    "campusX": 335,
+    "campusY": 820
+  },
+  {
+    "id": "H-101-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 1191.17,
+    "y": 1955.41,
+    "label": "H-101 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-102-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 2201.93,
+    "y": 1955.41,
+    "label": "H-102 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-103-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 529.82,
+    "y": 1955.41,
+    "label": "H-103 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-104-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 854.54,
+    "y": 1955.41,
+    "label": "H-104 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "H-105-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 849.14,
+    "y": 1955.41,
+    "label": "H-105 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "C-003",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 2712.86,
+    "y": 867.73,
+    "label": "C-003",
+    "aliases": [
+      "C-003"
+    ],
+    "sourceNote": "This C-coded room is drawn on the supplied H Block Ground Floor sheet and is indexed on that sheet as shown."
+  },
+  {
+    "id": "C-004",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 2902.22,
+    "y": 987.37,
+    "label": "C-004",
+    "aliases": [
+      "C-004"
+    ],
+    "sourceNote": "This C-coded room is drawn on the supplied H Block Ground Floor sheet and is indexed on that sheet as shown."
+  },
+  {
+    "id": "H-101",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 1191.17,
+    "y": 993.21,
+    "label": "H-101",
+    "aliases": [
+      "H101",
+      "H-101"
+    ]
+  },
+  {
+    "id": "H-102",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 2201.93,
+    "y": 974.73,
+    "label": "H-102",
+    "aliases": [
+      "H102",
+      "H-102"
+    ]
+  },
+  {
+    "id": "H-103",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 529.82,
+    "y": 1533.25,
+    "label": "H-103",
+    "aliases": [
+      "H-103"
+    ]
+  },
+  {
+    "id": "H-104",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 854.54,
+    "y": 1627.69,
+    "label": "H-104",
+    "aliases": [
+      "H-104"
+    ]
+  },
+  {
+    "id": "H-105",
+    "type": "room",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 849.14,
+    "y": 1770.73,
+    "label": "H-105",
+    "aliases": [
+      "H-105"
+    ]
+  },
+  {
+    "id": "H-ground-stairs",
+    "type": "stair",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 1191.17,
+    "y": 1414.51,
+    "label": "H Block ground stairs",
+    "aliases": [
+      "stairs"
+    ]
+  },
+  {
+    "id": "K-campus-entry",
+    "type": "entrance",
+    "buildingId": "K",
+    "floorId": null,
+    "x": 240,
+    "y": 580,
+    "label": "K Block campus entry",
+    "aliases": [],
+    "approximate": true,
+    "campusX": 240,
+    "campusY": 580
+  },
+  {
+    "id": "K-ground-exit",
+    "type": "exit",
+    "buildingId": "K",
+    "floorId": "K-ground",
+    "x": 320.54,
+    "y": 1411.95,
+    "label": "K Block ground exit",
+    "aliases": [],
+    "approximate": true,
+    "campusX": 240,
+    "campusY": 580
+  },
+  {
+    "id": "K-02-walking-path",
+    "type": "passage",
+    "buildingId": "K",
+    "floorId": "K-ground",
+    "x": 2635.39,
+    "y": 1656.39,
+    "label": "K-02 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "K-02",
+    "type": "room",
+    "buildingId": "K",
+    "floorId": "K-ground",
+    "x": 2635.39,
+    "y": 1264.8,
+    "label": "K-02",
+    "aliases": [
+      "K02",
+      "K-02"
+    ]
+  },
+  {
+    "id": "K-ground-stairs",
+    "type": "stair",
+    "buildingId": "K",
+    "floorId": "K-ground",
+    "x": 2635.39,
+    "y": 1411.95,
+    "label": "K Block ground stairs",
+    "aliases": [
+      "stairs"
+    ]
+  },
+  {
+    "id": "C-003-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 2712.86,
+    "y": 1955.41,
+    "label": "C-003 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "C-004-walking-path",
+    "type": "passage",
+    "buildingId": "H",
+    "floorId": "H-ground",
+    "x": 2902.22,
+    "y": 1955.41,
+    "label": "C-004 verandah junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-east-upper",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 750,
+    "y": 430,
+    "label": "East road upper bend",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-east-north",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 850,
+    "y": 370,
+    "label": "East road north bend",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-east-bend",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 1000,
+    "y": 600,
+    "label": "East road bend",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-east-south",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 1065,
+    "y": 1000,
+    "label": "East road south bend",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-powerhouse-access",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 130,
+    "y": 470,
+    "label": "Power House access bend",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-powerhouse-road",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 150,
+    "y": 430,
+    "label": "Power House approach road",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-powerhouse-north",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 175,
+    "y": 390,
+    "label": "Power House north perimeter road",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-k-north-access",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 220,
+    "y": 540,
+    "label": "K Block north perimeter road",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-west-upper",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 505,
+    "y": 580,
+    "label": "Campus road junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-C-west",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 300,
+    "y": 750,
+    "label": "Campus road junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-C-south",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 500,
+    "y": 750,
+    "label": "Campus road junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-mar-ground-entry",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 1065,
+    "y": 965,
+    "label": "Mar Ivanios Ground road entry",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-B-west-south",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 500,
+    "y": 810,
+    "label": "Campus road junction",
+    "aliases": [],
+    "approximate": true
+  },
+  {
+    "id": "campus-road-B-south-east",
+    "type": "road",
+    "buildingId": null,
+    "floorId": null,
+    "x": 730,
+    "y": 810,
+    "label": "Campus road junction",
+    "aliases": [],
+    "approximate": true
+  }
+]

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1300" role="img" aria-labelledby="title desc" preserveAspectRatio="xMidYMid meet"><title id="title">MBCET campus map</title><desc id="desc">A simple dark schematic of campus blocks and connecting roads. Route highlights follow the mapped road graph.</desc><defs><pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M 72 0 L 0 0 0 72" fill="none" stroke="#1b2632" stroke-width="1"/></pattern></defs><style>.campus-road{fill:none;stroke:#354252;stroke-width:28;stroke-linecap:round;stroke-linejoin:round}.campus-road-centerline{fill:none;stroke:#8591a0;stroke-width:2;stroke-dasharray:10 14;stroke-linecap:round}.campus-passage{fill:none;stroke:#5b6a7c;stroke-width:12;stroke-dasharray:14 10;stroke-linecap:round}.campus-buildings rect,.campus-buildings ellipse{fill:#1c2735;stroke:#64748b;stroke-width:4}.campus-buildings text{fill:#c7d8f0;font:20px system-ui,sans-serif;text-anchor:middle;dominant-baseline:middle}.venue-route-path{fill:none;stroke:#5f9cff;stroke-width:16;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px #5f9cff)}.venue-route-pin{fill:#39db86;stroke:#e8fff2;stroke-width:4}.venue-route-start{fill:#5f9cff;stroke:#eef5ff;stroke-width:4}.venue-route-chevron{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}</style><rect width="1100" height="1300" fill="#101720"/><rect width="1100" height="1300" fill="url(#grid)"/><g class="campus-road-layer"><path class="campus-passage" d="M 330 680 L 330 680"/>
+<path class="campus-passage" d="M 330 780 L 350 900"/>
+<path class="campus-passage" d="M 430 880 L 440 900"/>
+<path class="campus-passage" d="M 240 580 L 300 590"/>
+<path class="campus-passage" d="M 740 620 L 650 510"/>
+<path class="campus-passage" d="M 330 680 L 330 740"/>
+<path class="campus-passage" d="M 330 740 L 330 780"/>
+<path class="campus-road" d="M 500 1215 L 500 1120"/><path class="campus-road-centerline" d="M 500 1215 L 500 1120"/>
+<path class="campus-road" d="M 500 1120 L 460 1050"/><path class="campus-road-centerline" d="M 500 1120 L 460 1050"/>
+<path class="campus-road" d="M 460 1050 L 780 870"/><path class="campus-road-centerline" d="M 460 1050 L 780 870"/>
+<path class="campus-road" d="M 780 870 L 780 600"/><path class="campus-road-centerline" d="M 780 870 L 780 600"/>
+<path class="campus-road" d="M 500 1120 L 450 1000"/><path class="campus-road-centerline" d="M 500 1120 L 450 1000"/>
+<path class="campus-road" d="M 410 1110 L 460 1050"/><path class="campus-road-centerline" d="M 410 1110 L 460 1050"/>
+<path class="campus-road" d="M 410 1110 L 420 1090"/><path class="campus-road-centerline" d="M 410 1110 L 420 1090"/>
+<path class="campus-road" d="M 410 1110 L 450 1120"/><path class="campus-road-centerline" d="M 410 1110 L 450 1120"/>
+<path class="campus-road" d="M 410 1110 L 380 1085"/><path class="campus-road-centerline" d="M 410 1110 L 380 1085"/>
+<path class="campus-road" d="M 450 1000 L 440 900"/><path class="campus-road-centerline" d="M 450 1000 L 440 900"/>
+<path class="campus-road" d="M 350 900 L 440 900"/><path class="campus-road-centerline" d="M 350 900 L 440 900"/>
+<path class="campus-road" d="M 440 900 L 440 745"/><path class="campus-road-centerline" d="M 440 900 L 440 745"/>
+<path class="campus-road" d="M 440 900 L 425 980"/><path class="campus-road-centerline" d="M 440 900 L 425 980"/>
+<path class="campus-road" d="M 440 745 L 425 785"/><path class="campus-road-centerline" d="M 440 745 L 425 785"/>
+<path class="campus-road" d="M 300 590 L 250 560"/><path class="campus-road-centerline" d="M 300 590 L 250 560"/>
+<path class="campus-road" d="M 250 560 L 240 580"/><path class="campus-road-centerline" d="M 250 560 L 240 580"/>
+<path class="campus-road" d="M 510 700 L 430 880"/><path class="campus-road-centerline" d="M 510 700 L 430 880"/>
+<path class="campus-road" d="M 780 870 L 700 520"/><path class="campus-road-centerline" d="M 780 870 L 700 520"/>
+<path class="campus-road" d="M 780 600 L 700 520"/><path class="campus-road-centerline" d="M 780 600 L 700 520"/>
+<path class="campus-road" d="M 700 520 L 620 520"/><path class="campus-road-centerline" d="M 700 520 L 620 520"/>
+<path class="campus-road" d="M 620 520 L 600 500"/><path class="campus-road-centerline" d="M 620 520 L 600 500"/>
+<path class="campus-road" d="M 780 870 L 760 850"/><path class="campus-road-centerline" d="M 780 870 L 760 850"/>
+<path class="campus-road" d="M 760 850 L 725 710"/><path class="campus-road-centerline" d="M 760 850 L 725 710"/>
+<path class="campus-road" d="M 760 850 L 800 850"/><path class="campus-road-centerline" d="M 760 850 L 800 850"/>
+<path class="campus-road" d="M 800 850 L 800 810"/><path class="campus-road-centerline" d="M 800 850 L 800 810"/>
+<path class="campus-road" d="M 800 810 L 800 780"/><path class="campus-road-centerline" d="M 800 810 L 800 780"/>
+<path class="campus-road" d="M 800 780 L 800 750"/><path class="campus-road-centerline" d="M 800 780 L 800 750"/>
+<path class="campus-road" d="M 300 680 L 330 680"/><path class="campus-road-centerline" d="M 300 680 L 330 680"/>
+<path class="campus-road" d="M 350 900 L 350 780"/><path class="campus-road-centerline" d="M 350 900 L 350 780"/>
+<path class="campus-road" d="M 350 780 L 330 780"/><path class="campus-road-centerline" d="M 350 780 L 330 780"/>
+<path class="campus-road" d="M 700 520 L 750 430"/><path class="campus-road-centerline" d="M 700 520 L 750 430"/>
+<path class="campus-road" d="M 750 430 L 850 370"/><path class="campus-road-centerline" d="M 750 430 L 850 370"/>
+<path class="campus-road" d="M 850 370 L 900 450"/><path class="campus-road-centerline" d="M 850 370 L 900 450"/>
+<path class="campus-road" d="M 900 450 L 1000 600"/><path class="campus-road-centerline" d="M 900 450 L 1000 600"/>
+<path class="campus-road" d="M 1000 600 L 1065 760"/><path class="campus-road-centerline" d="M 1000 600 L 1065 760"/>
+<path class="campus-road" d="M 1065 760 L 1065 1000"/><path class="campus-road-centerline" d="M 1065 760 L 1065 1000"/>
+<path class="campus-road" d="M 1065 1000 L 1065 1150"/><path class="campus-road-centerline" d="M 1065 1000 L 1065 1150"/>
+<path class="campus-road" d="M 900 450 L 900 470"/><path class="campus-road-centerline" d="M 900 450 L 900 470"/>
+<path class="campus-road" d="M 850 370 L 790 390"/><path class="campus-road-centerline" d="M 850 370 L 790 390"/>
+<path class="campus-road" d="M 750 430 L 690 365"/><path class="campus-road-centerline" d="M 750 430 L 690 365"/>
+<path class="campus-road" d="M 760 850 L 690 990"/><path class="campus-road-centerline" d="M 760 850 L 690 990"/>
+<path class="campus-road" d="M 500 1120 L 480 1160"/><path class="campus-road-centerline" d="M 500 1120 L 480 1160"/>
+<path class="campus-road" d="M 850 370 L 820 390"/><path class="campus-road-centerline" d="M 850 370 L 820 390"/>
+<path class="campus-road" d="M 130 470 L 130 470"/><path class="campus-road-centerline" d="M 130 470 L 130 470"/>
+<path class="campus-road" d="M 130 470 L 150 430"/><path class="campus-road-centerline" d="M 130 470 L 150 430"/>
+<path class="campus-road" d="M 150 430 L 175 390"/><path class="campus-road-centerline" d="M 150 430 L 175 390"/>
+<path class="campus-road" d="M 175 390 L 220 540"/><path class="campus-road-centerline" d="M 175 390 L 220 540"/>
+<path class="campus-road" d="M 220 540 L 240 580"/><path class="campus-road-centerline" d="M 220 540 L 240 580"/>
+<path class="campus-road" d="M 500 1120 L 535 1245"/><path class="campus-road-centerline" d="M 500 1120 L 535 1245"/>
+<path class="campus-road" d="M 780 600 L 505 580"/><path class="campus-road-centerline" d="M 780 600 L 505 580"/>
+<path class="campus-road" d="M 505 580 L 300 590"/><path class="campus-road-centerline" d="M 505 580 L 300 590"/>
+<path class="campus-road" d="M 300 590 L 300 750"/><path class="campus-road-centerline" d="M 300 590 L 300 750"/>
+<path class="campus-road" d="M 300 750 L 500 750"/><path class="campus-road-centerline" d="M 300 750 L 500 750"/>
+<path class="campus-road" d="M 500 750 L 510 700"/><path class="campus-road-centerline" d="M 500 750 L 510 700"/>
+<path class="campus-road" d="M 780 870 L 570 590"/><path class="campus-road-centerline" d="M 780 870 L 570 590"/>
+<path class="campus-road" d="M 800 810 L 880 820"/><path class="campus-road-centerline" d="M 800 810 L 880 820"/>
+<path class="campus-road" d="M 1065 1000 L 1065 965"/><path class="campus-road-centerline" d="M 1065 1000 L 1065 965"/>
+<path class="campus-road" d="M 1065 965 L 965 965"/><path class="campus-road-centerline" d="M 1065 965 L 965 965"/>
+<path class="campus-road" d="M 510 700 L 500 810"/><path class="campus-road-centerline" d="M 510 700 L 500 810"/>
+<path class="campus-road" d="M 500 810 L 730 810"/><path class="campus-road-centerline" d="M 500 810 L 730 810"/>
+<path class="campus-road" d="M 730 810 L 780 870"/><path class="campus-road-centerline" d="M 730 810 L 780 870"/>
+<path class="campus-road" d="M 440 745 L 500 810"/><path class="campus-road-centerline" d="M 440 745 L 500 810"/>
+<path class="campus-road" d="M 300 680 L 300 590"/><path class="campus-road-centerline" d="M 300 680 L 300 590"/>
+<path class="campus-road" d="M 510 700 L 500 750"/><path class="campus-road-centerline" d="M 510 700 L 500 750"/></g><g class="campus-buildings"><rect x="420" y="385" width="220" height="115" rx="12"/><text x="530" y="443">A</text><rect x="535" y="635" width="190" height="145" rx="12"/><text x="630" y="710">B</text><rect x="335" y="620" width="155" height="105" rx="12"/><text x="412" y="675">C</text><rect x="280" y="735" width="145" height="90" rx="12"/><text x="352" y="780">D</text><rect x="285" y="845" width="145" height="85" rx="12"/><text x="357" y="887">E</text><rect x="800" y="675" width="175" height="125" rx="12"/><text x="887" y="740">F</text><rect x="255" y="930" width="170" height="105" rx="12"/><text x="340" y="982">G</text><rect x="190" y="780" width="145" height="90" rx="12"/><text x="262" y="825">H</text><rect x="155" y="565" width="130" height="85" rx="12"/><text x="220" y="607">K</text><rect x="735" y="355" width="95" height="62" rx="12"/><text x="782" y="386">J Chapel</text><rect x="620" y="325" width="135" height="55" rx="10"/><text x="687" y="352">Management Office</text><rect x="500" y="535" width="145" height="82" rx="12"/><text x="572" y="576">OAT</text><rect x="475" y="1170" width="52" height="64" rx="20"/><text x="500" y="1255">Main Gate</text><rect x="870" y="900" width="190" height="150" rx="20"/><text x="965" y="978">Mar Ivanios Ground</text><ellipse cx="900" cy="480" rx="75" ry="42"/><text x="900" y="480">Botanical Garden</text></g><g id="campus-route-layer"/></svg>

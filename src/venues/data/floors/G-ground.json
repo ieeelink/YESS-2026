@@ -1,0 +1,1095 @@
+{
+  "id": "G-ground",
+  "block": "G",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    5543,
+    4632
+  ],
+  "rooms": [
+    {
+      "id": "G-106(a)",
+      "label": "G-106(a)",
+      "type": "room",
+      "box": [
+        41.0,
+        965.0,
+        235.0,
+        288.0
+      ],
+      "planBox": [
+        41.0,
+        965.0,
+        235.0,
+        288.0
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          207.0,
+          965.0
+        ],
+        [
+          41.0,
+          1028.0
+        ],
+        [
+          129.0,
+          1253.0
+        ],
+        [
+          197.0,
+          1177.0
+        ],
+        [
+          276.0,
+          1138.0
+        ]
+      ],
+      "sourceLabel": "G-106(a)",
+      "printedLabel": "G - 106(a)",
+      "door": [
+        85.0,
+        1140.5
+      ],
+      "corridor": "G-ground:stair:wing:access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        124,
+        1071
+      ],
+      "labelAngle": -25.43
+    },
+    {
+      "id": "G-106",
+      "label": "G-106",
+      "type": "room",
+      "box": [
+        207,
+        685,
+        872,
+        798
+      ],
+      "planBox": [
+        207,
+        685,
+        872,
+        798
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          207,
+          965
+        ],
+        [
+          847,
+          685
+        ],
+        [
+          1079,
+          1182
+        ],
+        [
+          443,
+          1483
+        ]
+      ],
+      "sourceLabel": "G-106",
+      "printedLabel": "G - 106",
+      "door": [
+        443.0,
+        1483.0
+      ],
+      "corridor": "G-ground:west-wing",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        602,
+        1058
+      ],
+      "labelAngle": -25.34
+    },
+    {
+      "id": "G-107",
+      "label": "G-107",
+      "type": "room",
+      "box": [
+        847,
+        44,
+        1493,
+        1138
+      ],
+      "planBox": [
+        847,
+        44,
+        1493,
+        1138
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          847,
+          685
+        ],
+        [
+          2109,
+          44
+        ],
+        [
+          2340,
+          576
+        ],
+        [
+          1079,
+          1182
+        ]
+      ],
+      "sourceLabel": "G-107",
+      "printedLabel": "G - 107",
+      "door": [
+        1709.5,
+        879.0
+      ],
+      "corridor": "G-ground:wing",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        1536,
+        482
+      ],
+      "labelAngle": -25.34
+    },
+    {
+      "id": "G-107(a)",
+      "label": "G-107(a)",
+      "type": "room",
+      "box": [
+        2296,
+        517,
+        286,
+        296
+      ],
+      "planBox": [
+        2296,
+        517,
+        286,
+        296
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          2296,
+          625
+        ],
+        [
+          2488,
+          517
+        ],
+        [
+          2582,
+          719
+        ],
+        [
+          2380,
+          813
+        ]
+      ],
+      "sourceLabel": "G - 107(a)",
+      "printedLabel": "G - 107(a)",
+      "door": [
+        2329.6,
+        700.2
+      ],
+      "corridor": "G-ground:wing",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        2446,
+        717
+      ],
+      "labelAngle": -25.28
+    },
+    {
+      "id": "G-104(a)",
+      "label": "G-104(a)",
+      "type": "lab",
+      "box": [
+        1517,
+        1516,
+        653,
+        1287
+      ],
+      "planBox": [
+        1517,
+        1516,
+        653,
+        1287
+      ],
+      "source": "plan",
+      "sourceLabel": "G-104(a)",
+      "printedLabel": "G-104(a)",
+      "door": [
+        2170.0,
+        2159.5
+      ],
+      "corridor": "G-ground:material-passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Material Testing Lab-1",
+      "labelPoint": [
+        1840,
+        2044
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-104(b)",
+      "label": "G-104(b)",
+      "type": "room",
+      "box": [
+        2376,
+        1516,
+        636,
+        1291
+      ],
+      "planBox": [
+        2376,
+        1516,
+        636,
+        1291
+      ],
+      "source": "plan",
+      "sourceLabel": "G-104(b)",
+      "printedLabel": "G-104(b)",
+      "door": [
+        3012.0,
+        2807.0
+      ],
+      "corridor": "G-ground:main",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        2666,
+        2037
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-101",
+      "label": "G-101",
+      "type": "room",
+      "box": [
+        3867,
+        2372,
+        639,
+        443
+      ],
+      "planBox": [
+        3867,
+        2372,
+        639,
+        443
+      ],
+      "source": "plan",
+      "sourceLabel": "G-101",
+      "printedLabel": "G-101",
+      "door": [
+        4186.5,
+        2815.0
+      ],
+      "corridor": "G-ground:main",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        4203,
+        2683
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-103(a)",
+      "label": "G-103(a)",
+      "type": "room",
+      "box": [
+        2161,
+        3011,
+        442,
+        867
+      ],
+      "planBox": [
+        2161,
+        3011,
+        442,
+        867
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          2161,
+          3011
+        ],
+        [
+          2603,
+          3011
+        ],
+        [
+          2603,
+          3878
+        ],
+        [
+          2161,
+          3681
+        ]
+      ],
+      "sourceLabel": "G-103(a)",
+      "printedLabel": "G-103(a)",
+      "door": [
+        2382.0,
+        3011.0
+      ],
+      "corridor": "G-ground:main",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        2375,
+        3517
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-103",
+      "label": "G-103",
+      "type": "room",
+      "box": [
+        2603,
+        3011,
+        854,
+        870
+      ],
+      "planBox": [
+        2603,
+        3011,
+        854,
+        870
+      ],
+      "source": "plan",
+      "sourceLabel": "G-103",
+      "printedLabel": "G-103",
+      "door": [
+        3030.0,
+        3011.0
+      ],
+      "corridor": "G-ground:main",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        3031,
+        3517
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-102",
+      "label": "G-102",
+      "type": "lab",
+      "box": [
+        3867,
+        3011,
+        1276,
+        870
+      ],
+      "planBox": [
+        3867,
+        3011,
+        1276,
+        870
+      ],
+      "source": "plan",
+      "sourceLabel": "G-102",
+      "printedLabel": "G-102",
+      "door": [
+        4505.0,
+        3011.0
+      ],
+      "corridor": "G-ground:main",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Geotechnical Engineering Laboratory",
+      "labelPoint": [
+        4526,
+        3277
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-105",
+      "label": "G-105",
+      "type": "room",
+      "box": [
+        993,
+        1678,
+        524,
+        967
+      ],
+      "planBox": [
+        993,
+        1678,
+        524,
+        967
+      ],
+      "source": "plan",
+      "sourceLabel": "G-105",
+      "printedLabel": "G-105",
+      "door": [
+        1255.0,
+        1678.0
+      ],
+      "corridor": "G-ground:wing",
+      "confirmed": false,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        1195,
+        2203
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "G-ground:wing",
+      "label": "Wing",
+      "box": [
+        443,
+        576,
+        1976,
+        1079
+      ],
+      "planBox": [
+        443,
+        576,
+        1976,
+        1079
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          482,
+          1569
+        ],
+        [
+          2380,
+          658
+        ]
+      ],
+      "planPoints": [
+        [
+          443,
+          1483
+        ],
+        [
+          2340,
+          576
+        ],
+        [
+          2419,
+          739
+        ],
+        [
+          522,
+          1655
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "G-ground:west-wing",
+      "label": "West wing",
+      "box": [
+        123,
+        1246,
+        399,
+        409
+      ],
+      "planBox": [
+        123,
+        1246,
+        399,
+        409
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          241,
+          1446
+        ],
+        [
+          482,
+          1569
+        ]
+      ],
+      "planPoints": [
+        [
+          123,
+          1246
+        ],
+        [
+          443,
+          1483
+        ],
+        [
+          522,
+          1655
+        ],
+        [
+          359,
+          1646
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "G-ground:neck",
+      "label": "Neck",
+      "box": [
+        1857,
+        1207,
+        731,
+        309
+      ],
+      "planBox": [
+        1857,
+        1207,
+        731,
+        309
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1857,
+          1361
+        ],
+        [
+          2588,
+          1361
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "G-ground:material-passage",
+      "label": "Material passage",
+      "box": [
+        2170,
+        1517,
+        206,
+        1291
+      ],
+      "planBox": [
+        2170,
+        1517,
+        206,
+        1291
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2273,
+          1517
+        ],
+        [
+          2273,
+          2808
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "G-ground:main",
+      "label": "Main",
+      "box": [
+        2168,
+        2807,
+        2975,
+        204
+      ],
+      "planBox": [
+        2168,
+        2807,
+        2975,
+        204
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2168,
+          2909
+        ],
+        [
+          5143,
+          2909
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "G-ground:exit-access",
+      "label": "Exit access",
+      "box": [
+        3457,
+        3015,
+        410,
+        863
+      ],
+      "planBox": [
+        3457,
+        3015,
+        410,
+        863
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          3662,
+          3015
+        ],
+        [
+          3662,
+          3878
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "G-ground:lobby",
+      "label": "Lobby",
+      "box": [
+        3341,
+        3881,
+        640,
+        391
+      ],
+      "planBox": [
+        3341,
+        3881,
+        640,
+        391
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          3341,
+          4076
+        ],
+        [
+          3981,
+          4076
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "G-ground:stair:wing:access",
+      "label": "Stair landing",
+      "box": [
+        34,
+        1034,
+        409,
+        612
+      ],
+      "planBox": [
+        34,
+        1034,
+        409,
+        612
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          78.5,
+          1140.0
+        ],
+        [
+          401.0,
+          1564.5
+        ]
+      ],
+      "hidden": true,
+      "planPoints": [
+        [
+          34,
+          1034
+        ],
+        [
+          123,
+          1246
+        ],
+        [
+          443,
+          1483
+        ],
+        [
+          359,
+          1646
+        ]
+      ]
+    },
+    {
+      "id": "G-ground:stair:central:access",
+      "label": "Stair landing",
+      "box": [
+        3012,
+        2391,
+        336,
+        417
+      ],
+      "planBox": [
+        3012,
+        2391,
+        336,
+        417
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          3180.0,
+          2391
+        ],
+        [
+          3180.0,
+          2808
+        ]
+      ],
+      "hidden": true
+    }
+  ],
+  "stairs": [
+    {
+      "id": "G-ground:stair:wing",
+      "shaft": "wing",
+      "box": [
+        34,
+        1034,
+        409,
+        612
+      ],
+      "planBox": [
+        34,
+        1034,
+        409,
+        612
+      ],
+      "source": "plan",
+      "point": [
+        233,
+        1344
+      ],
+      "planPoints": [
+        [
+          34,
+          1034
+        ],
+        [
+          123,
+          1246
+        ],
+        [
+          443,
+          1483
+        ],
+        [
+          359,
+          1646
+        ]
+      ],
+      "corridor": "G-ground:stair:wing:access"
+    },
+    {
+      "id": "G-ground:stair:central",
+      "shaft": "central",
+      "box": [
+        3012,
+        2391,
+        336,
+        417
+      ],
+      "planBox": [
+        3012,
+        2391,
+        336,
+        417
+      ],
+      "source": "plan",
+      "point": [
+        3180,
+        2599
+      ],
+      "corridor": "G-ground:stair:central:access"
+    },
+    {
+      "id": "G-ground:stair:east",
+      "shaft": "east",
+      "box": [
+        5143,
+        3881,
+        356,
+        697
+      ],
+      "planBox": [
+        5143,
+        3881,
+        356,
+        697
+      ],
+      "source": "plan",
+      "point": [
+        5143,
+        2909
+      ],
+      "corridor": "G-ground:main"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "G-ground:entry:main",
+      "point": [
+        3661,
+        4076
+      ],
+      "corridor": "G-ground:lobby",
+      "label": "Main entry / porch",
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "G-ground:stair:wing",
+      "to": "G-first:stair:wing",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "G-ground:stair:central",
+      "to": "G-first:stair:central",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "G-ground:stair:east",
+      "to": "G-first:stair:east",
+      "type": "stair",
+      "confirmed": true
+    }
+  ],
+  "areas": [
+    {
+      "id": "G-ground:area:porch",
+      "label": "PORCH",
+      "box": [
+        3341,
+        3881,
+        640,
+        391
+      ],
+      "planBox": [
+        3341,
+        3881,
+        640,
+        391
+      ],
+      "source": "plan",
+      "kind": "open",
+      "labelPoint": [
+        3659,
+        4179
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "labels": [
+    {
+      "label": "verandah",
+      "point": [
+        1336,
+        1181
+      ],
+      "angle": -25.23,
+      "source": "plan"
+    },
+    {
+      "label": "PASSAGE",
+      "point": [
+        2294,
+        2103
+      ],
+      "angle": -90.0,
+      "source": "plan"
+    },
+    {
+      "label": "PASSAGE",
+      "point": [
+        4376,
+        2937
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "PASSAGE",
+      "point": [
+        2775,
+        2937
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "PORCH",
+      "point": [
+        3659,
+        4179
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "ROOM",
+      "point": [
+        2458,
+        660
+      ],
+      "angle": -25.23,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "MATERIAL TESTING LAB-1",
+      "point": [
+        1841,
+        2247
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "GEOTECHNICAL ENGINEERING LABORATORY",
+      "point": [
+        4524,
+        3481
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "G-104",
+      "point": [
+        2278,
+        2790
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "ENTRANCE LOBBY",
+      "point": [
+        3660,
+        3441
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    }
+  ],
+  "joins": [
+    {
+      "a": "G-ground:west-wing",
+      "b": "G-ground:wing",
+      "point": [
+        477,
+        1557
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-ground:material-passage",
+      "b": "G-ground:neck",
+      "point": [
+        2170,
+        1516
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-ground:main",
+      "b": "G-ground:material-passage",
+      "point": [
+        2273,
+        2808
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-ground:main",
+      "b": "G-ground:stair:central:access",
+      "point": [
+        3180,
+        2808
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-ground:exit-access",
+      "b": "G-ground:main",
+      "point": [
+        3457,
+        3013
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-ground:exit-access",
+      "b": "G-ground:lobby",
+      "point": [
+        3867,
+        3880
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-ground:stair:wing:access",
+      "b": "G-ground:wing",
+      "point": [
+        443,
+        1483
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-ground:stair:wing:access",
+      "b": "G-ground:west-wing",
+      "point": [
+        291,
+        1457
+      ],
+      "confirmed": true
+    }
+  ],
+  "planSource": {
+    "page": 11,
+    "cropPixels": [
+      1848,
+      1528,
+      7391,
+      6160
+    ],
+    "dpi": 200
+  }
+}

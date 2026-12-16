@@ -1,0 +1,976 @@
+{
+  "id": "H-ground",
+  "block": "H",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    8253,
+    3227
+  ],
+  "rooms": [
+    {
+      "id": "H-101",
+      "label": "H-101",
+      "type": "lab",
+      "box": [
+        1923,
+        300,
+        1985,
+        998
+      ],
+      "planBox": [
+        1923,
+        300,
+        1985,
+        998
+      ],
+      "source": "plan",
+      "sourceLabel": "H-101",
+      "printedLabel": "H-101",
+      "door": [
+        3908.0,
+        1298.0
+      ],
+      "corridor": "H-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Heat Engines Lab",
+      "labelPoint": [
+        2964,
+        763
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-102",
+      "label": "H-102",
+      "type": "lab",
+      "box": [
+        4880.0,
+        300.0,
+        1816.0,
+        998.0
+      ],
+      "planBox": [
+        4880.0,
+        300.0,
+        1816.0,
+        998.0
+      ],
+      "source": "plan",
+      "sourceLabel": "H-102",
+      "printedLabel": "H-102",
+      "door": [
+        6696.0,
+        1298.0
+      ],
+      "corridor": "H-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Fluid Mechanics and Machines Lab",
+      "labelPoint": [
+        5772,
+        712
+      ],
+      "labelAngle": 0.0,
+      "planPoints": [
+        [
+          4880.0,
+          1298.0
+        ],
+        [
+          6696.0,
+          1298.0
+        ],
+        [
+          6696.0,
+          300.0
+        ],
+        [
+          4880.0,
+          300.0
+        ],
+        [
+          4881.0,
+          524.0
+        ],
+        [
+          4881.0,
+          813.0
+        ]
+      ]
+    },
+    {
+      "id": "H-103",
+      "label": "H-103",
+      "type": "room",
+      "box": [
+        320,
+        2148,
+        1010,
+        267
+      ],
+      "planBox": [
+        320,
+        2148,
+        1010,
+        267
+      ],
+      "source": "plan",
+      "sourceLabel": "H-103",
+      "printedLabel": "H-103",
+      "door": [
+        1330.0,
+        2281.5
+      ],
+      "corridor": "H-ground:west-access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        1127,
+        2264
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-104",
+      "label": "H-104",
+      "type": "room",
+      "box": [
+        1819,
+        2374,
+        351,
+        377
+      ],
+      "planBox": [
+        1819,
+        2374,
+        351,
+        377
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          1819,
+          2374
+        ],
+        [
+          2170,
+          2374
+        ],
+        [
+          2170,
+          2640
+        ],
+        [
+          2046,
+          2640
+        ],
+        [
+          2046,
+          2751
+        ],
+        [
+          1819,
+          2751
+        ]
+      ],
+      "sourceLabel": "H-104",
+      "printedLabel": "H-104",
+      "door": [
+        1994.5,
+        2374.0
+      ],
+      "corridor": "H-ground:stair:west:access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        2029,
+        2526
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-105",
+      "label": "H-105",
+      "type": "room",
+      "box": [
+        1819,
+        2761,
+        351,
+        396
+      ],
+      "planBox": [
+        1819,
+        2761,
+        351,
+        396
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          1819,
+          2761
+        ],
+        [
+          2046,
+          2761
+        ],
+        [
+          2046,
+          2872
+        ],
+        [
+          2170,
+          2872
+        ],
+        [
+          2170,
+          3157
+        ],
+        [
+          1819,
+          3157
+        ]
+      ],
+      "sourceLabel": "H-105",
+      "printedLabel": "H-105",
+      "door": [
+        1819.0,
+        2959.0
+      ],
+      "corridor": "H-ground:lower-access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        2014,
+        2924
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-C-003",
+      "label": "C-003",
+      "type": "room",
+      "box": [
+        6933,
+        309,
+        459,
+        220
+      ],
+      "planBox": [
+        6933,
+        309,
+        459,
+        220
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          6933,
+          309
+        ],
+        [
+          7392,
+          309
+        ],
+        [
+          7392,
+          529
+        ],
+        [
+          7120,
+          529
+        ]
+      ],
+      "sourceLabel": "C-003",
+      "printedLabel": "C-003",
+      "door": [
+        7026.5,
+        419.0
+      ],
+      "corridor": "H-ground:east-lobby",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        7191,
+        415
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-C-004",
+      "label": "C-004",
+      "type": "room",
+      "box": [
+        7392,
+        77,
+        780,
+        1221
+      ],
+      "planBox": [
+        7392,
+        77,
+        780,
+        1221
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          7392,
+          77
+        ],
+        [
+          8172,
+          77
+        ],
+        [
+          8172,
+          813
+        ],
+        [
+          8115,
+          1059
+        ],
+        [
+          7933,
+          1237
+        ],
+        [
+          7637,
+          1298
+        ],
+        [
+          7392,
+          1298
+        ]
+      ],
+      "sourceLabel": "C-004",
+      "printedLabel": "C-004",
+      "door": [
+        7392.0,
+        1236.95
+      ],
+      "corridor": "H-ground:east-access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        7717,
+        747
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "H-ground:passage",
+      "label": "Passage",
+      "box": [
+        1922,
+        1298,
+        4774,
+        123
+      ],
+      "planBox": [
+        1922,
+        1298,
+        4774,
+        123
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1922,
+          1359
+        ],
+        [
+          6696,
+          1359
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-ground:entry-lobby",
+      "label": "Entry lobby",
+      "box": [
+        1553,
+        1298,
+        617,
+        1076
+      ],
+      "planBox": [
+        1553,
+        1298,
+        617,
+        1076
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1861,
+          1298
+        ],
+        [
+          1861,
+          2374
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "H-ground:west-access",
+      "label": "West access",
+      "box": [
+        1330,
+        2143,
+        489,
+        272
+      ],
+      "planBox": [
+        1330,
+        2143,
+        489,
+        272
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1330,
+          2279
+        ],
+        [
+          1819,
+          2279
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-ground:lower-access",
+      "label": "Lower access",
+      "box": [
+        1553,
+        2375,
+        266,
+        788
+      ],
+      "planBox": [
+        1553,
+        2375,
+        266,
+        788
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1686,
+          2375
+        ],
+        [
+          1686,
+          3163
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-ground:east-access",
+      "label": "East access",
+      "box": [
+        7120,
+        1182,
+        272,
+        116
+      ],
+      "planBox": [
+        7120,
+        1182,
+        272,
+        116
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          7120,
+          1240
+        ],
+        [
+          7392,
+          1240
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-ground:east-lobby",
+      "label": "East lobby",
+      "box": [
+        6696,
+        300,
+        429,
+        998
+      ],
+      "planBox": [
+        6696,
+        300,
+        429,
+        998
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          6910,
+          300
+        ],
+        [
+          6910,
+          1298
+        ]
+      ],
+      "planPoints": [
+        [
+          6696,
+          300
+        ],
+        [
+          6933,
+          300
+        ],
+        [
+          7125,
+          521
+        ],
+        [
+          7120,
+          1298
+        ],
+        [
+          6696,
+          1298
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-ground:stair:west:access",
+      "label": "Stair landing",
+      "box": [
+        1800,
+        1971,
+        370,
+        403
+      ],
+      "planBox": [
+        1800,
+        1971,
+        370,
+        403
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1985.0,
+          1971
+        ],
+        [
+          1985.0,
+          2374
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-ground:stair:east:access",
+      "label": "Stair landing",
+      "box": [
+        6696,
+        764,
+        424,
+        534
+      ],
+      "planBox": [
+        6696,
+        764,
+        424,
+        534
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          6908.0,
+          764
+        ],
+        [
+          6908.0,
+          1298
+        ]
+      ],
+      "hidden": true
+    }
+  ],
+  "stairs": [
+    {
+      "id": "H-ground:stair:west",
+      "shaft": "west",
+      "box": [
+        1800,
+        1971,
+        370,
+        403
+      ],
+      "planBox": [
+        1800,
+        1971,
+        370,
+        403
+      ],
+      "source": "plan",
+      "point": [
+        1985,
+        2172
+      ],
+      "corridor": "H-ground:stair:west:access"
+    },
+    {
+      "id": "H-ground:stair:east",
+      "shaft": "east",
+      "box": [
+        6696,
+        764,
+        424,
+        534
+      ],
+      "planBox": [
+        6696,
+        764,
+        424,
+        534
+      ],
+      "source": "plan",
+      "point": [
+        6908,
+        1031
+      ],
+      "corridor": "H-ground:stair:east:access"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "H-ground:entry:main",
+      "point": [
+        1861,
+        1836
+      ],
+      "corridor": "H-ground:entry-lobby",
+      "label": "Entrance lobby entry",
+      "confirmed": true
+    },
+    {
+      "id": "H-ground:entry:g-passage",
+      "point": [
+        4309,
+        1359
+      ],
+      "corridor": "H-ground:passage",
+      "label": "Passage to G Block",
+      "confirmed": true
+    }
+  ],
+  "connections": [],
+  "areas": [
+    {
+      "id": "H-ground:area:balcony",
+      "label": "BALCONY",
+      "box": [
+        0,
+        2148,
+        320,
+        267
+      ],
+      "planBox": [
+        0,
+        2148,
+        320,
+        267
+      ],
+      "source": "plan",
+      "kind": "open",
+      "labelPoint": [
+        201,
+        2229
+      ],
+      "labelAngle": 0.0,
+      "planPoints": [
+        [
+          0,
+          2148
+        ],
+        [
+          320,
+          2148
+        ],
+        [
+          320,
+          2415
+        ],
+        [
+          148,
+          2415
+        ],
+        [
+          0,
+          2267
+        ]
+      ]
+    },
+    {
+      "id": "H-ground:area:server-room",
+      "label": "SERVER ROOM",
+      "box": [
+        6921,
+        77,
+        471,
+        232
+      ],
+      "planBox": [
+        6921,
+        77,
+        471,
+        232
+      ],
+      "source": "plan",
+      "kind": "room",
+      "labelPoint": [
+        7162,
+        170
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-ground:area:ccf-for-staff",
+      "label": "CCF FOR STAFF",
+      "box": [
+        7120,
+        529,
+        272,
+        239
+      ],
+      "planBox": [
+        7120,
+        529,
+        272,
+        239
+      ],
+      "source": "plan",
+      "kind": "room",
+      "labelPoint": [
+        7227,
+        659
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-ground:area:ups",
+      "label": "UPS",
+      "box": [
+        7120,
+        768,
+        272,
+        255
+      ],
+      "planBox": [
+        7120,
+        768,
+        272,
+        255
+      ],
+      "source": "plan",
+      "kind": "room",
+      "labelPoint": [
+        7240,
+        898
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-ground:area:photostat",
+      "label": "PHOTOSTAT",
+      "box": [
+        7120,
+        1023,
+        272,
+        256
+      ],
+      "planBox": [
+        7120,
+        1023,
+        272,
+        256
+      ],
+      "source": "plan",
+      "kind": "room",
+      "labelPoint": [
+        7258,
+        1156
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "labels": [
+    {
+      "label": "Lobby",
+      "point": [
+        2001,
+        1574
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "HEAT ENGINES LAB",
+      "point": [
+        2980,
+        881
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "FLUID MECHANICS AND MACHINES LAB",
+      "point": [
+        5746,
+        900
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "H-ground:passage",
+      "b": "H-ground:stair:east:access",
+      "point": [
+        6696,
+        1298
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-ground:entry-lobby",
+      "b": "H-ground:passage",
+      "point": [
+        2046,
+        1339
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-ground:entry-lobby",
+      "b": "H-ground:west-access",
+      "point": [
+        1686,
+        2258
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-ground:entry-lobby",
+      "b": "H-ground:lower-access",
+      "point": [
+        1553,
+        2374
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-ground:entry-lobby",
+      "b": "H-ground:stair:west:access",
+      "point": [
+        2022,
+        2213
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-ground:lower-access",
+      "b": "H-ground:west-access",
+      "point": [
+        1686,
+        2395
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-ground:lower-access",
+      "b": "H-ground:stair:west:access",
+      "point": [
+        1819,
+        2374
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-ground:east-access",
+      "b": "H-ground:east-lobby",
+      "point": [
+        7120,
+        1252
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-ground:east-access",
+      "b": "H-ground:stair:east:access",
+      "point": [
+        7120,
+        1259
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-ground:east-lobby",
+      "b": "H-ground:passage",
+      "point": [
+        6696,
+        1298
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-ground:east-lobby",
+      "b": "H-ground:stair:east:access",
+      "point": [
+        6908,
+        1098
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-ground:stair:west:access",
+      "b": "H-ground:west-access",
+      "point": [
+        1810,
+        2258
+      ],
+      "confirmed": true
+    }
+  ],
+  "planSource": {
+    "page": 16,
+    "cropPixels": [
+      345,
+      1996,
+      8598,
+      5223
+    ],
+    "dpi": 200
+  }
+}

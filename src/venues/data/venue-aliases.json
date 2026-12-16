@@ -1,0 +1,14 @@
+{
+  "pascal hall": "B-304(a)",
+  "aryabhata hall": "B-303",
+  "shannon hall": "B-104",
+  "visvesvaraya hall": "G-304",
+  "james watt hall": "H-311",
+  "ic lab": "B-117",
+  "model simulation lab": "B-317",
+  "dcf lab": "B-116",
+  "computer aided design cad lab": ["B-306", "G-208"],
+  "cad lab": ["B-306", "G-208"],
+  "senetos hall": null,
+  "faraday hall": null
+}

@@ -3,59 +3,87 @@
   "block": "A",
   "label": "First Floor",
   "level": 1,
+  "hasPlan": false,
   "viewBox": [
     0,
     0,
     1200,
-    250
+    260
   ],
   "rooms": [],
+  "toilets": [],
   "facilities": [],
   "corridors": [],
   "stairs": [
     {
-      "id": "A-first-west-stair",
+      "id": "A-first:stair:west",
       "shaft": "west",
-      "rect": [
-        48,
+      "box": [
+        45,
         156,
-        47,
-        58
+        50,
+        62
       ],
-      "landing": [
-        71,
+      "point": [
+        70,
         156
-      ]
+      ],
+      "hidden": true
     },
     {
-      "id": "A-first-centre-stair",
+      "id": "A-first:stair:centre",
       "shaft": "centre",
-      "rect": [
-        499,
+      "box": [
+        515,
         30,
-        85,
-        90
+        50,
+        70
       ],
-      "landing": [
-        541,
-        120
-      ]
+      "point": [
+        540,
+        100
+      ],
+      "hidden": true
     },
     {
-      "id": "A-first-east-stair",
+      "id": "A-first:stair:east",
       "shaft": "east",
-      "rect": [
-        987,
+      "box": [
+        985,
         156,
-        33,
-        58
+        40,
+        62
       ],
-      "landing": [
-        1003,
+      "point": [
+        1005,
         156
-      ]
+      ],
+      "hidden": true
     }
   ],
   "lifts": [],
-  "entrances": []
+  "entries": [],
+  "joins": [],
+  "connections": [
+    {
+      "to": "A-second:stair:west",
+      "type": "stair",
+      "confirmed": true,
+      "from": "A-first:stair:west"
+    },
+    {
+      "to": "A-second:stair:centre",
+      "type": "stair",
+      "confirmed": true,
+      "from": "A-first:stair:centre"
+    },
+    {
+      "to": "A-second:stair:east",
+      "type": "stair",
+      "confirmed": true,
+      "from": "A-first:stair:east"
+    }
+  ],
+  "areas": [],
+  "labels": []
 }

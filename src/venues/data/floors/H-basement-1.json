@@ -1,0 +1,1060 @@
+{
+  "id": "H-basement-1",
+  "block": "H",
+  "label": "Basement-1",
+  "level": -1,
+  "viewBox": [
+    0,
+    0,
+    6455,
+    2784
+  ],
+  "rooms": [
+    {
+      "id": "H-304",
+      "label": "H-304",
+      "type": "room",
+      "box": [
+        65.0,
+        86.0,
+        449.0,
+        747.0
+      ],
+      "planBox": [
+        65.0,
+        86.0,
+        449.0,
+        747.0
+      ],
+      "source": "plan",
+      "sourceLabel": "H-304",
+      "printedLabel": "H-304",
+      "door": [
+        514.0,
+        833.0
+      ],
+      "corridor": "H-basement-1:west-passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        311,
+        538
+      ],
+      "labelAngle": 0.0,
+      "planPoints": [
+        [
+          65.0,
+          833.0
+        ],
+        [
+          514.0,
+          833.0
+        ],
+        [
+          514.0,
+          86.0
+        ],
+        [
+          212.0,
+          86.0
+        ],
+        [
+          212.0,
+          296.0
+        ],
+        [
+          65.0,
+          296.0
+        ]
+      ]
+    },
+    {
+      "id": "H-302(a)",
+      "label": "H-302(a)",
+      "type": "lab",
+      "box": [
+        514,
+        103,
+        897,
+        626
+      ],
+      "planBox": [
+        514,
+        103,
+        897,
+        626
+      ],
+      "source": "plan",
+      "sourceLabel": "H-302(a)",
+      "printedLabel": "H-302(a)",
+      "door": [
+        1411.0,
+        103.0
+      ],
+      "corridor": "H-basement-1:west-stair-access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Dynamics Lab",
+      "labelPoint": [
+        957,
+        382
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-302(b)",
+      "label": "H-302(b)",
+      "type": "room",
+      "box": [
+        514,
+        729,
+        897,
+        104
+      ],
+      "planBox": [
+        514,
+        729,
+        897,
+        104
+      ],
+      "source": "plan",
+      "sourceLabel": "H-302(b)",
+      "printedLabel": "H-302(b)",
+      "door": [
+        962.5,
+        833.0
+      ],
+      "corridor": "H-basement-1:west-passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        619,
+        746
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-303",
+      "label": "H-303",
+      "type": "room",
+      "box": [
+        65.0,
+        1076.0,
+        453.0,
+        729.0
+      ],
+      "planBox": [
+        65.0,
+        1076.0,
+        453.0,
+        729.0
+      ],
+      "source": "plan",
+      "sourceLabel": "H-303",
+      "printedLabel": "H-303",
+      "door": [
+        291.5,
+        1076.0
+      ],
+      "corridor": "H-basement-1:west-passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        322,
+        1319
+      ],
+      "labelAngle": 0.0,
+      "planPoints": [
+        [
+          518.0,
+          1805.0
+        ],
+        [
+          518.0,
+          1076.0
+        ],
+        [
+          65.0,
+          1076.0
+        ],
+        [
+          65.0,
+          1577.0
+        ],
+        [
+          212.0,
+          1577.0
+        ],
+        [
+          212.0,
+          1805.0
+        ]
+      ]
+    },
+    {
+      "id": "H-301(b)",
+      "label": "H-301(b)",
+      "type": "room",
+      "box": [
+        518,
+        1076,
+        687,
+        729
+      ],
+      "planBox": [
+        518,
+        1076,
+        687,
+        729
+      ],
+      "source": "plan",
+      "sourceLabel": "H-301(b)",
+      "printedLabel": "H-301(b)",
+      "door": [
+        861.5,
+        1076.0
+      ],
+      "corridor": "H-basement-1:west-passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        887,
+        1401
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-301(a)",
+      "label": "H-301(a)",
+      "type": "lab",
+      "box": [
+        1205,
+        1076,
+        206,
+        712
+      ],
+      "planBox": [
+        1205,
+        1076,
+        206,
+        712
+      ],
+      "source": "plan",
+      "sourceLabel": "H-301(a)",
+      "printedLabel": "H-301(a)",
+      "door": [
+        1308.0,
+        1076.0
+      ],
+      "corridor": "H-basement-1:west-passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Vaimanika Aero Innovation Lab",
+      "labelPoint": [
+        1312,
+        1746
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-306",
+      "label": "H-306",
+      "type": "room",
+      "box": [
+        1748,
+        346,
+        690,
+        669
+      ],
+      "planBox": [
+        1748,
+        346,
+        690,
+        669
+      ],
+      "source": "plan",
+      "sourceLabel": "H-306",
+      "printedLabel": "H-306",
+      "door": [
+        1748.0,
+        921.34
+      ],
+      "corridor": "H-basement-1:c-passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        2134,
+        653
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-307",
+      "label": "H-307",
+      "type": "room",
+      "box": [
+        2438,
+        346,
+        674,
+        669
+      ],
+      "planBox": [
+        2438,
+        346,
+        674,
+        669
+      ],
+      "source": "plan",
+      "sourceLabel": "H-307",
+      "printedLabel": "H-307",
+      "door": [
+        2775.0,
+        346.0
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        2722,
+        663
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-308",
+      "label": "H-308",
+      "type": "room",
+      "box": [
+        3112,
+        346,
+        440,
+        669
+      ],
+      "planBox": [
+        3112,
+        346,
+        440,
+        669
+      ],
+      "source": "plan",
+      "sourceLabel": "H-308",
+      "printedLabel": "H-308",
+      "door": [
+        3332.0,
+        346.0
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        3323,
+        656
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-309",
+      "label": "H-309",
+      "type": "room",
+      "box": [
+        3552,
+        346,
+        218,
+        246
+      ],
+      "planBox": [
+        3552,
+        346,
+        218,
+        246
+      ],
+      "source": "plan",
+      "sourceLabel": "H-309",
+      "printedLabel": "H-309",
+      "door": [
+        3661.0,
+        346.0
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Staff Room",
+      "labelPoint": [
+        3634,
+        430
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-310",
+      "label": "H-310",
+      "type": "room",
+      "box": [
+        4418.0,
+        346.0,
+        483.0,
+        686.0
+      ],
+      "planBox": [
+        4418.0,
+        346.0,
+        483.0,
+        686.0
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          4901.0,
+          1032.0
+        ],
+        [
+          4901.0,
+          346.0
+        ],
+        [
+          4668.0,
+          346.0
+        ],
+        [
+          4668.0,
+          592.0
+        ],
+        [
+          4418.0,
+          592.0
+        ],
+        [
+          4418.0,
+          838.0
+        ],
+        [
+          4583.0,
+          838.0
+        ],
+        [
+          4583.0,
+          1032.0
+        ]
+      ],
+      "sourceLabel": "H-310",
+      "printedLabel": "H-310",
+      "door": [
+        4620.5,
+        592.0
+      ],
+      "corridor": "H-basement-1:washroom-access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        4741,
+        728
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-311",
+      "label": "H-311",
+      "type": "room",
+      "box": [
+        4901,
+        346,
+        1197,
+        686
+      ],
+      "planBox": [
+        4901,
+        346,
+        1197,
+        686
+      ],
+      "source": "plan",
+      "sourceLabel": "H-311",
+      "printedLabel": "H-311",
+      "door": [
+        5499.5,
+        346.0
+      ],
+      "corridor": "H-basement-1:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        5508,
+        683
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "H-305",
+      "label": "H-305",
+      "type": "room",
+      "box": [
+        1653,
+        1922,
+        337,
+        314
+      ],
+      "planBox": [
+        1653,
+        1922,
+        337,
+        314
+      ],
+      "source": "plan",
+      "sourceLabel": "H-305",
+      "printedLabel": "H-305",
+      "door": [
+        1821.5,
+        1922.0
+      ],
+      "corridor": "H-basement-1:stair-access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        1823,
+        2133
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "H-basement-1:passage",
+      "label": "Passage",
+      "box": [
+        1750,
+        88,
+        4346,
+        258
+      ],
+      "planBox": [
+        1750,
+        88,
+        4346,
+        258
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1750,
+          217
+        ],
+        [
+          6096,
+          217
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "H-basement-1:west-passage",
+      "label": "West passage",
+      "box": [
+        65,
+        833,
+        1350,
+        243
+      ],
+      "planBox": [
+        65,
+        833,
+        1350,
+        243
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          65,
+          954
+        ],
+        [
+          1415,
+          954
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-basement-1:west-stair-access",
+      "label": "West stair access",
+      "box": [
+        1411,
+        86,
+        242,
+        747
+      ],
+      "planBox": [
+        1411,
+        86,
+        242,
+        747
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1532,
+          86
+        ],
+        [
+          1532,
+          833
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-basement-1:c-passage",
+      "label": "C passage",
+      "box": [
+        1415,
+        833,
+        333,
+        236
+      ],
+      "planBox": [
+        1415,
+        833,
+        333,
+        236
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1415,
+          951
+        ],
+        [
+          1748,
+          951
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-basement-1:stair-access",
+      "label": "Stair access",
+      "box": [
+        1411,
+        1069,
+        579,
+        853
+      ],
+      "planBox": [
+        1411,
+        1069,
+        579,
+        853
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1700,
+          1069
+        ],
+        [
+          1700,
+          1922
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-basement-1:washroom-access",
+      "label": "Washroom access",
+      "box": [
+        4583,
+        340,
+        85,
+        252
+      ],
+      "planBox": [
+        4583,
+        340,
+        85,
+        252
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          4625,
+          340
+        ],
+        [
+          4625,
+          592
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-basement-1:stair:west:access",
+      "label": "Stair landing",
+      "box": [
+        1411,
+        86,
+        242,
+        747
+      ],
+      "planBox": [
+        1411,
+        86,
+        242,
+        747
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1532.0,
+          86
+        ],
+        [
+          1532.0,
+          833
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "H-basement-1:stair:east:access",
+      "label": "Stair landing",
+      "box": [
+        6098,
+        340,
+        343,
+        692
+      ],
+      "planBox": [
+        6098,
+        340,
+        343,
+        692
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          6269.5,
+          340
+        ],
+        [
+          6269.5,
+          1032
+        ]
+      ],
+      "hidden": true
+    }
+  ],
+  "stairs": [
+    {
+      "id": "H-basement-1:stair:west",
+      "shaft": "west",
+      "box": [
+        1411,
+        86,
+        242,
+        747
+      ],
+      "planBox": [
+        1411,
+        86,
+        242,
+        747
+      ],
+      "source": "plan",
+      "point": [
+        1532,
+        459
+      ],
+      "corridor": "H-basement-1:west-stair-access"
+    },
+    {
+      "id": "H-basement-1:stair:east",
+      "shaft": "east",
+      "box": [
+        6098,
+        340,
+        343,
+        692
+      ],
+      "planBox": [
+        6098,
+        340,
+        343,
+        692
+      ],
+      "source": "plan",
+      "point": [
+        6270,
+        686
+      ],
+      "corridor": "H-basement-1:stair:east:access"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "H-basement-1:entry:c-passage",
+      "point": [
+        1582,
+        951
+      ],
+      "corridor": "H-basement-1:c-passage",
+      "label": "Passage to C Block",
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "H-basement-1:stair:west",
+      "to": "H-ground:stair:west",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "H-basement-1:stair:east",
+      "to": "H-ground:stair:east",
+      "type": "stair",
+      "confirmed": true
+    }
+  ],
+  "areas": [
+    {
+      "id": "H-basement-1:area:balcony",
+      "label": "BALCONY",
+      "box": [
+        65,
+        1805,
+        224,
+        243
+      ],
+      "planBox": [
+        65,
+        1805,
+        224,
+        243
+      ],
+      "source": "plan",
+      "kind": "open",
+      "labelPoint": [
+        182,
+        1878
+      ],
+      "labelAngle": 0.0,
+      "planPoints": [
+        [
+          65,
+          1805
+        ],
+        [
+          289,
+          1805
+        ],
+        [
+          289,
+          2048
+        ],
+        [
+          173,
+          2048
+        ],
+        [
+          65,
+          1912
+        ]
+      ]
+    },
+    {
+      "id": "H-basement-1:area:terrace",
+      "label": "TERRACE",
+      "box": [
+        289,
+        1805,
+        1131,
+        243
+      ],
+      "planBox": [
+        289,
+        1805,
+        1131,
+        243
+      ],
+      "source": "plan",
+      "kind": "open",
+      "labelPoint": [
+        596,
+        1925
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "labels": [
+    {
+      "label": "PASSAGE",
+      "point": [
+        2100,
+        229
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "PASSAGE",
+      "point": [
+        3143,
+        229
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "PASSAGE",
+      "point": [
+        4621,
+        229
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "TERRACE",
+      "point": [
+        1177,
+        1925
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "DYNAMICS LAB",
+      "point": [
+        1030,
+        489
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "VAIMANIKA AERO INNOVATION LAB",
+      "point": [
+        1309,
+        1389
+      ],
+      "angle": -90.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "STAFF",
+      "point": [
+        3661,
+        481
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "H-basement-1:passage",
+      "b": "H-basement-1:washroom-access",
+      "point": [
+        4626,
+        343
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement-1:passage",
+      "b": "H-basement-1:stair:east:access",
+      "point": [
+        6097,
+        340
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement-1:west-passage",
+      "b": "H-basement-1:west-stair-access",
+      "point": [
+        1412,
+        833
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement-1:c-passage",
+      "b": "H-basement-1:west-passage",
+      "point": [
+        1415,
+        892
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement-1:c-passage",
+      "b": "H-basement-1:west-stair-access",
+      "point": [
+        1574,
+        833
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement-1:c-passage",
+      "b": "H-basement-1:stair-access",
+      "point": [
+        1582,
+        1069
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement-1:c-passage",
+      "b": "H-basement-1:stair:west:access",
+      "point": [
+        1574,
+        833
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement-1:stair-access",
+      "b": "H-basement-1:west-passage",
+      "point": [
+        1413,
+        1072
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement-1:stair:west:access",
+      "b": "H-basement-1:west-passage",
+      "point": [
+        1412,
+        833
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "H-basement-1:stair:west:access",
+      "b": "H-basement-1:west-stair-access",
+      "point": [
+        1508,
+        385
+      ],
+      "confirmed": true
+    }
+  ],
+  "planSource": {
+    "page": 15,
+    "cropPixels": [
+      714,
+      3351,
+      7169,
+      6135
+    ],
+    "dpi": 200
+  }
+}

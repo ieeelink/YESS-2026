@@ -1,0 +1,2982 @@
+[
+  {
+    "id": "A-108",
+    "label": "A-108",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-108",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-106",
+    "label": "A-106",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-106",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-104",
+    "label": "A-104",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-104",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-104-2",
+    "label": "A-104",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-104-2",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-102",
+    "label": "A-102",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-102",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-101",
+    "label": "A-101",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-101",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-103",
+    "label": "A-103",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-103",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-105",
+    "label": "A-105",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-105",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-107",
+    "label": "A-107",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-107",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-109",
+    "label": "A-109",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-109",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-101A",
+    "label": "A-101A",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-101A",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-105A1",
+    "label": "A-105A1",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-105A1",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-106A",
+    "label": "A-106A",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-106A",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-105A2",
+    "label": "A-105A2",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-105A2",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-110",
+    "label": "A-110",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-110",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "A-ground-toilet-1",
+    "label": "Washroom",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-ground-toilet-1",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "A-ground-toilet-2",
+    "label": "Washroom",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-ground-toilet-2",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "A-ground-toilet-3",
+    "label": "Washroom",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-ground-toilet-3",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "A-ground-accessible",
+    "label": "Washroom",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-ground-accessible",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "accessible"
+  },
+  {
+    "id": "A-staff-toilet",
+    "label": "Staff Toilet",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-staff-toilet",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "staff"
+  },
+  {
+    "id": "A-ground-toilet-4",
+    "label": "Washroom",
+    "block": "A",
+    "floor": "A-ground",
+    "nodeId": "A-ground-toilet-4",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "A-308",
+    "label": "A-308",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-308",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-306",
+    "label": "A-306",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-306",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-304(b)",
+    "label": "A-304(b)",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-304(b)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-304(a)",
+    "label": "A-304(a)",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-304(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-302",
+    "label": "A-302",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-302",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-301",
+    "label": "A-301",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-301",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-303",
+    "label": "A-303",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-303",
+    "type": "lab",
+    "searchAliases": [],
+    "hallName": "Physics Lab & Chemistry Lab"
+  },
+  {
+    "id": "A-305",
+    "label": "A-305",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-305",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "A-307",
+    "label": "A-307",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-307",
+    "type": "room",
+    "searchAliases": [
+      "A0307"
+    ]
+  },
+  {
+    "id": "A-vice-principal",
+    "label": "Vice Principal",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-vice-principal",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "A-second-cooler",
+    "label": "Cooler",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-second-cooler",
+    "type": "facility",
+    "searchAliases": [
+      "Drinking water"
+    ],
+    "facility": "water"
+  },
+  {
+    "id": "A-310",
+    "label": "A-310",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-310",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "A-second-toilet-1",
+    "label": "Washroom",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-second-toilet-1",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "A-309",
+    "label": "A-309",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-309",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "A-second-toilet-3",
+    "label": "Washroom",
+    "block": "A",
+    "floor": "A-second",
+    "nodeId": "A-second-toilet-3",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "B-A-004",
+    "label": "A-004",
+    "block": "B",
+    "floor": "B-basement",
+    "nodeId": "B-A-004",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-A-005",
+    "label": "A-005",
+    "block": "B",
+    "floor": "B-basement",
+    "nodeId": "B-A-005",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-A-003",
+    "label": "A-003",
+    "block": "B",
+    "floor": "B-basement",
+    "nodeId": "B-A-003",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-A-002",
+    "label": "A-002",
+    "block": "B",
+    "floor": "B-basement",
+    "nodeId": "B-A-002",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-basement-parking",
+    "label": "Parking",
+    "block": "B",
+    "floor": "B-basement",
+    "nodeId": "B-basement-parking",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "B-basement-iedc",
+    "label": "Innovation and Entrepreneurship Development Centre",
+    "block": "B",
+    "floor": "B-basement",
+    "nodeId": "B-basement-iedc",
+    "type": "facility",
+    "searchAliases": [
+      "IEDC"
+    ]
+  },
+  {
+    "id": "B-basement-male",
+    "label": "Washroom",
+    "block": "B",
+    "floor": "B-basement",
+    "nodeId": "B-basement-male",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "boys"
+  },
+  {
+    "id": "B-basement-female",
+    "label": "Washroom",
+    "block": "B",
+    "floor": "B-basement",
+    "nodeId": "B-basement-female",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "girls"
+  },
+  {
+    "id": "B-213",
+    "label": "B-213",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-213",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-211",
+    "label": "B-211",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-211",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-215(a)",
+    "label": "B-215(a)",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-215(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-215",
+    "label": "B-215",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-215",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-217",
+    "label": "B-217",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-217",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-209",
+    "label": "B-209",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-209",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-212",
+    "label": "B-212",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-212",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-214(a)",
+    "label": "B-214(a)",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-214(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-214",
+    "label": "B-214",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-214",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-210",
+    "label": "B-210",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-210",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-216",
+    "label": "B-216",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-216",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-208",
+    "label": "B-208",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-208",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-205(a)",
+    "label": "B-205(a)",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-205(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-205",
+    "label": "B-205",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-205",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-203",
+    "label": "B-203",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-203",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-201",
+    "label": "B-201",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-201",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-200",
+    "label": "B-200",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-200",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-200(a)",
+    "label": "B-200(a)",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-200(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-202",
+    "label": "B-202",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-202",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-204",
+    "label": "B-204",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-204",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-207",
+    "label": "B-207",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-207",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "girls"
+  },
+  {
+    "id": "B-206",
+    "label": "B-206",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-206",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "B-first-toilet-1",
+    "label": "Washroom",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-first-toilet-1",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "B-first-toilet-2",
+    "label": "Washroom",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-first-toilet-2",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "B-first-toilet-3",
+    "label": "Washroom",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-first-toilet-3",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "B-first-toilet-4",
+    "label": "Washroom",
+    "block": "B",
+    "floor": "B-first",
+    "nodeId": "B-first-toilet-4",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "B-113",
+    "label": "B-113",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-113",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-111",
+    "label": "B-111",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-111",
+    "type": "room",
+    "searchAliases": [],
+    "hallName": "Staff Room"
+  },
+  {
+    "id": "B-115",
+    "label": "B-115",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-115",
+    "type": "room",
+    "searchAliases": [],
+    "hallName": "Staff Room"
+  },
+  {
+    "id": "B-117",
+    "label": "B-117",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-117",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-109",
+    "label": "B-109",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-109",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-112",
+    "label": "B-112",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-112",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-114",
+    "label": "B-114",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-114",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-114(a)",
+    "label": "B-114(a)",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-114(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-110(a)",
+    "label": "B-110a",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-110(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-108",
+    "label": "B-108",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-108",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-116",
+    "label": "B-116",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-116",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-105(a)",
+    "label": "B-105(a)",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-105(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-105(b)",
+    "label": "B-105(b)",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-105(b)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-102",
+    "label": "B-102",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-102",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-101",
+    "label": "B-101",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-101",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-100",
+    "label": "B-100",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-100",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-103",
+    "label": "B-103",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-103",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-104",
+    "label": "B-104",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-104",
+    "type": "hall",
+    "searchAliases": [
+      "Shanon Hall",
+      "Shannon"
+    ],
+    "hallName": "Shannon Hall"
+  },
+  {
+    "id": "B-ground-toilet-1",
+    "label": "Washroom",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-ground-toilet-1",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "B-107",
+    "label": "B-107",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-107",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "staff"
+  },
+  {
+    "id": "B-110",
+    "label": "B-110",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-110",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "B-ground-gents-toilet",
+    "label": "Gents’ Toilet",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-ground-gents-toilet",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "boys"
+  },
+  {
+    "id": "B-ground-toilet-3",
+    "label": "Washroom",
+    "block": "B",
+    "floor": "B-ground",
+    "nodeId": "B-ground-toilet-3",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "B-313",
+    "label": "B-313",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-313",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-311(a)",
+    "label": "B-311(a)",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-311(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-311(b)",
+    "label": "B-311(b)",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-311(b)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-311",
+    "label": "B-311",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-311",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-315",
+    "label": "B-315",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-315",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-315-2",
+    "label": "B-315",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-315-2",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-309",
+    "label": "B-309",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-309",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-317",
+    "label": "B-317",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-317",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-312",
+    "label": "B-312",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-312",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-310(a)",
+    "label": "B-310(a)",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-310(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-310",
+    "label": "B-310",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-310",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-314",
+    "label": "B-314",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-314",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-316",
+    "label": "B-316",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-316",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-308",
+    "label": "B-308",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-308",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-305(a)",
+    "label": "B-305(a)",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-305(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-305",
+    "label": "B-305",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-305",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-303",
+    "label": "B-303",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-303",
+    "type": "hall",
+    "searchAliases": [
+      "Aryabhatta Hall"
+    ],
+    "hallName": "Aryabhata Hall"
+  },
+  {
+    "id": "B-301",
+    "label": "B-301",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-301",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-300",
+    "label": "B-300",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-300",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-300(a)",
+    "label": "B-300(a)",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-300(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-302",
+    "label": "B-302",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-302",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "B-304(a)",
+    "label": "B-304(a)",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-304(a)",
+    "type": "hall",
+    "searchAliases": [
+      "Pascal Hall"
+    ],
+    "hallName": "Pascal Hall"
+  },
+  {
+    "id": "B-307",
+    "label": "B-307",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-307",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "girls"
+  },
+  {
+    "id": "B-306",
+    "label": "B-306",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-306",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "B-second-toilet-1",
+    "label": "Washroom",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-second-toilet-1",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "B-second-toilet-2",
+    "label": "Washroom",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-second-toilet-2",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "B-second-toilet-3",
+    "label": "Washroom",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-second-toilet-3",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "B-second-toilet-4",
+    "label": "Washroom",
+    "block": "B",
+    "floor": "B-second",
+    "nodeId": "B-second-toilet-4",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "C-204",
+    "label": "C-204",
+    "block": "C",
+    "floor": "C-first",
+    "nodeId": "C-204",
+    "type": "lab",
+    "searchAliases": [
+      "Networking Lab"
+    ],
+    "hallName": "Networking Lab"
+  },
+  {
+    "id": "C-itms",
+    "label": "ITMS",
+    "block": "C",
+    "floor": "C-first",
+    "nodeId": "C-itms",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "C-203",
+    "label": "C-203",
+    "block": "C",
+    "floor": "C-first",
+    "nodeId": "C-203",
+    "type": "lab",
+    "searchAliases": [
+      "Software Lab-3"
+    ],
+    "hallName": "Software Lab-3"
+  },
+  {
+    "id": "C-202",
+    "label": "C-202",
+    "block": "C",
+    "floor": "C-first",
+    "nodeId": "C-202",
+    "type": "lab",
+    "searchAliases": [
+      "Software Lab-2"
+    ],
+    "hallName": "Software Lab-2"
+  },
+  {
+    "id": "C-201",
+    "label": "C-201",
+    "block": "C",
+    "floor": "C-first",
+    "nodeId": "C-201",
+    "type": "lab",
+    "searchAliases": [
+      "Software Lab-1"
+    ],
+    "hallName": "Software Lab-1"
+  },
+  {
+    "id": "C-first-toilet",
+    "label": "Washroom",
+    "block": "C",
+    "floor": "C-first",
+    "nodeId": "C-first-toilet",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "C-301",
+    "label": "C-301",
+    "block": "C",
+    "floor": "C-second",
+    "nodeId": "C-301",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "C-302",
+    "label": "C-302",
+    "block": "C",
+    "floor": "C-second",
+    "nodeId": "C-302",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "C-303",
+    "label": "C-303",
+    "block": "C",
+    "floor": "C-second",
+    "nodeId": "C-303",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "C-304",
+    "label": "C-304",
+    "block": "C",
+    "floor": "C-second",
+    "nodeId": "C-304",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "D-welding",
+    "label": "Welding",
+    "block": "D",
+    "floor": "D-ground",
+    "nodeId": "D-welding",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "D-smithy",
+    "label": "Smithy",
+    "block": "D",
+    "floor": "D-ground",
+    "nodeId": "D-smithy",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "D-foundry",
+    "label": "Foundry",
+    "block": "D",
+    "floor": "D-ground",
+    "nodeId": "D-foundry",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "D-carpentry",
+    "label": "Carpentry",
+    "block": "D",
+    "floor": "D-ground",
+    "nodeId": "D-carpentry",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "D-staff",
+    "label": "Staff",
+    "block": "D",
+    "floor": "D-ground",
+    "nodeId": "D-staff",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "D-superintendent",
+    "label": "Workshop Superintendent",
+    "block": "D",
+    "floor": "D-ground",
+    "nodeId": "D-superintendent",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "D-fittings",
+    "label": "Fittings",
+    "block": "D",
+    "floor": "D-ground",
+    "nodeId": "D-fittings",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "D-sheet-metal",
+    "label": "Sheet Metal",
+    "block": "D",
+    "floor": "D-ground",
+    "nodeId": "D-sheet-metal",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "D-store",
+    "label": "Store",
+    "block": "D",
+    "floor": "D-ground",
+    "nodeId": "D-store",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "D-07",
+    "label": "D-07",
+    "block": "D",
+    "floor": "D-ground",
+    "nodeId": "D-07",
+    "type": "lab",
+    "searchAliases": [],
+    "hallName": "Electrical Workshop"
+  },
+  {
+    "id": "D-toilet",
+    "label": "Toilet",
+    "block": "D",
+    "floor": "D-ground",
+    "nodeId": "D-toilet",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "E-power-systems-lab",
+    "label": "Power Systems Lab",
+    "block": "E",
+    "floor": "E-ground",
+    "nodeId": "E-power-systems-lab",
+    "type": "lab",
+    "searchAliases": []
+  },
+  {
+    "id": "E-digital-lab",
+    "label": "Digital Lab",
+    "block": "E",
+    "floor": "E-ground",
+    "nodeId": "E-digital-lab",
+    "type": "lab",
+    "searchAliases": []
+  },
+  {
+    "id": "E-staff",
+    "label": "Staff",
+    "block": "E",
+    "floor": "E-ground",
+    "nodeId": "E-staff",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "E-superintendent",
+    "label": "Workshop Superintendent",
+    "block": "E",
+    "floor": "E-ground",
+    "nodeId": "E-superintendent",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "E-store",
+    "label": "Store",
+    "block": "E",
+    "floor": "E-ground",
+    "nodeId": "E-store",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "E-drives-lab",
+    "label": "Drives Lab",
+    "block": "E",
+    "floor": "E-ground",
+    "nodeId": "E-drives-lab",
+    "type": "lab",
+    "searchAliases": []
+  },
+  {
+    "id": "E-11",
+    "label": "E-11",
+    "block": "E",
+    "floor": "E-ground",
+    "nodeId": "E-11",
+    "type": "lab",
+    "searchAliases": [],
+    "hallName": "Electrical Machines Lab"
+  },
+  {
+    "id": "E-toilet",
+    "label": "Toilet",
+    "block": "E",
+    "floor": "E-ground",
+    "nodeId": "E-toilet",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "F-green-room-west",
+    "label": "Green Room",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-green-room-west",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "F-green-room-east",
+    "label": "Green Room",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-green-room-east",
+    "type": "facility",
+    "searchAliases": []
+  },
+  {
+    "id": "F-100",
+    "label": "F-100",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-100",
+    "type": "hall",
+    "searchAliases": [
+      "Olympia",
+      "Main Auditorium"
+    ],
+    "hallName": "Olympia Main Auditorium"
+  },
+  {
+    "id": "F-109",
+    "label": "F-109",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-109",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-108A",
+    "label": "F-108A",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-108A",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-108",
+    "label": "F-108",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-108",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-107",
+    "label": "F-107",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-107",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-106",
+    "label": "F-106",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-106",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-105",
+    "label": "F-105",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-105",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-104",
+    "label": "F-104",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-104",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-103",
+    "label": "F-103",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-103",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-102",
+    "label": "F-102",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-102",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-101",
+    "label": "F-101",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-101",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-registration",
+    "label": "Registration Desk",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-registration",
+    "type": "facility",
+    "searchAliases": [
+      "Registration"
+    ],
+    "facility": "registration"
+  },
+  {
+    "id": "F-first-toilet-1",
+    "label": "Washroom",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-first-toilet-1",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "F-first-toilet-2",
+    "label": "Washroom",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-first-toilet-2",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "F-first-toilet-3",
+    "label": "Washroom",
+    "block": "F",
+    "floor": "F-first",
+    "nodeId": "F-first-toilet-3",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "F-003",
+    "label": "F-003",
+    "block": "F",
+    "floor": "F-ground",
+    "nodeId": "F-003",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-kitchen",
+    "label": "Kitchen",
+    "block": "F",
+    "floor": "F-ground",
+    "nodeId": "F-kitchen",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-pantry",
+    "label": "Pantry",
+    "block": "F",
+    "floor": "F-ground",
+    "nodeId": "F-pantry",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-store",
+    "label": "Store",
+    "block": "F",
+    "floor": "F-ground",
+    "nodeId": "F-store",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-work-area",
+    "label": "Work Area",
+    "block": "F",
+    "floor": "F-ground",
+    "nodeId": "F-work-area",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-room",
+    "label": "Room",
+    "block": "F",
+    "floor": "F-ground",
+    "nodeId": "F-room",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-001",
+    "label": "F-001",
+    "block": "F",
+    "floor": "F-ground",
+    "nodeId": "F-001",
+    "type": "facility",
+    "searchAliases": [
+      "Canteen"
+    ],
+    "hallName": "Canteen",
+    "facility": "canteen"
+  },
+  {
+    "id": "F-002",
+    "label": "F-002",
+    "block": "F",
+    "floor": "F-ground",
+    "nodeId": "F-002",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-dining-hall",
+    "label": "Dining Hall",
+    "block": "F",
+    "floor": "F-ground",
+    "nodeId": "F-dining-hall",
+    "type": "hall",
+    "searchAliases": [],
+    "facility": "canteen"
+  },
+  {
+    "id": "F-ground-toilet-1",
+    "label": "Toilet",
+    "block": "F",
+    "floor": "F-ground",
+    "nodeId": "F-ground-toilet-1",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "F-ground-toilet-2",
+    "label": "Toilet",
+    "block": "F",
+    "floor": "F-ground",
+    "nodeId": "F-ground-toilet-2",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "F-ground-toilet-3",
+    "label": "Toilet",
+    "block": "F",
+    "floor": "F-ground",
+    "nodeId": "F-ground-toilet-3",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "F-ground-toilet-4",
+    "label": "Toilet",
+    "block": "F",
+    "floor": "F-ground",
+    "nodeId": "F-ground-toilet-4",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "F-211",
+    "label": "F-211",
+    "block": "F",
+    "floor": "F-second",
+    "nodeId": "F-211",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-210",
+    "label": "F-210",
+    "block": "F",
+    "floor": "F-second",
+    "nodeId": "F-210",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-209",
+    "label": "F-209",
+    "block": "F",
+    "floor": "F-second",
+    "nodeId": "F-209",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-208",
+    "label": "F-208",
+    "block": "F",
+    "floor": "F-second",
+    "nodeId": "F-208",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-207",
+    "label": "F-207",
+    "block": "F",
+    "floor": "F-second",
+    "nodeId": "F-207",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-206",
+    "label": "F-206",
+    "block": "F",
+    "floor": "F-second",
+    "nodeId": "F-206",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-205",
+    "label": "F-205",
+    "block": "F",
+    "floor": "F-second",
+    "nodeId": "F-205",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-204",
+    "label": "F-204",
+    "block": "F",
+    "floor": "F-second",
+    "nodeId": "F-204",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-201",
+    "label": "F-201",
+    "block": "F",
+    "floor": "F-second",
+    "nodeId": "F-201",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-202",
+    "label": "F-202",
+    "block": "F",
+    "floor": "F-second",
+    "nodeId": "F-202",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-203",
+    "label": "F-203",
+    "block": "F",
+    "floor": "F-second",
+    "nodeId": "F-203",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "F-second-toilet",
+    "label": "Washroom",
+    "block": "F",
+    "floor": "F-second",
+    "nodeId": "F-second-toilet",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "G-214",
+    "label": "G-214",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-214",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-213",
+    "label": "G-213",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-213",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-212",
+    "label": "G-212",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-212",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-211",
+    "label": "G-211",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-211",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-210",
+    "label": "G-210",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-210",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-206",
+    "label": "G-206",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-206",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-205",
+    "label": "G-205",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-205",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-207",
+    "label": "G-207",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-207",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-208",
+    "label": "G-208",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-208",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-201",
+    "label": "G-201",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-201",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-204(b)",
+    "label": "G-204(b)",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-204(b)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-204(a)",
+    "label": "G-204(a)",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-204(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-203",
+    "label": "G-203",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-203",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-202",
+    "label": "G-202",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-202",
+    "type": "lab",
+    "searchAliases": [],
+    "hallName": "Pavement Engineering Laboratory"
+  },
+  {
+    "id": "G-first-toilet-1",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-first-toilet-1",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "G-first-toilet-2",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-first-toilet-2",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "G-first-toilet-3",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-first-toilet-3",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "girls"
+  },
+  {
+    "id": "G-first-toilet-4",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-first-toilet-4",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "girls"
+  },
+  {
+    "id": "G-first-toilet-5",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-first-toilet-5",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "boys"
+  },
+  {
+    "id": "G-first-toilet-6",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-first-toilet-6",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "boys"
+  },
+  {
+    "id": "G-first-toilet-7",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-first-toilet-7",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "G-first-toilet-8",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-first",
+    "nodeId": "G-first-toilet-8",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "G-106(a)",
+    "label": "G-106(a)",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-106(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-106",
+    "label": "G-106",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-106",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-107",
+    "label": "G-107",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-107",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-107(a)",
+    "label": "G-107(a)",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-107(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-104(a)",
+    "label": "G-104(a)",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-104(a)",
+    "type": "lab",
+    "searchAliases": [],
+    "hallName": "Material Testing Lab-1"
+  },
+  {
+    "id": "G-104(b)",
+    "label": "G-104(b)",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-104(b)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-101",
+    "label": "G-101",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-101",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-103(a)",
+    "label": "G-103(a)",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-103(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-103",
+    "label": "G-103",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-103",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-102",
+    "label": "G-102",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-102",
+    "type": "lab",
+    "searchAliases": [],
+    "hallName": "Geotechnical Engineering Laboratory"
+  },
+  {
+    "id": "G-105",
+    "label": "G-105",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-105",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-ground-toilet-0",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-ground-toilet-0",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "G-ground-toilet-2",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-ground-toilet-2",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "boys"
+  },
+  {
+    "id": "G-ground-toilet-3",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-ground",
+    "nodeId": "G-ground-toilet-3",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "boys"
+  },
+  {
+    "id": "G-314",
+    "label": "G-314",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-314",
+    "type": "room",
+    "searchAliases": [],
+    "hallName": "Staff Room"
+  },
+  {
+    "id": "G-313",
+    "label": "G-313",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-313",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "PG Lecture Hall"
+  },
+  {
+    "id": "G-312",
+    "label": "G-312",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-312",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "PG Lecture Hall"
+  },
+  {
+    "id": "G-311",
+    "label": "G-311",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-311",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "UG Lecture Hall"
+  },
+  {
+    "id": "G-310",
+    "label": "G-310",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-310",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-307",
+    "label": "G-307",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-307",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "Lecture Hall"
+  },
+  {
+    "id": "G-306",
+    "label": "G-306",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-306",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "Lecture Hall"
+  },
+  {
+    "id": "G-308",
+    "label": "G-308",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-308",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "Lecture Hall"
+  },
+  {
+    "id": "G-309",
+    "label": "G-309",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-309",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "Elective / Tutorial"
+  },
+  {
+    "id": "G-301",
+    "label": "G-301",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-301",
+    "type": "room",
+    "searchAliases": [],
+    "hallName": "Reception"
+  },
+  {
+    "id": "G-305",
+    "label": "G-305",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-305",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "Drawing Hall"
+  },
+  {
+    "id": "G-304",
+    "label": "G-304",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-304",
+    "type": "hall",
+    "searchAliases": [
+      "Visveswaraya Hall"
+    ],
+    "hallName": "Visvesvaraya Hall"
+  },
+  {
+    "id": "G-second-toilet-1",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-second-toilet-1",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "G-second-toilet-2",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-second-toilet-2",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "G-second-toilet-3",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-second-toilet-3",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "girls"
+  },
+  {
+    "id": "G-second-toilet-4",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-second-toilet-4",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "girls"
+  },
+  {
+    "id": "G-302",
+    "label": "G-302",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-302",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "G-303",
+    "label": "G-303",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-303",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "G-second-toilet-5",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-second",
+    "nodeId": "G-second-toilet-5",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "G-414",
+    "label": "G-414",
+    "block": "G",
+    "floor": "G-third",
+    "nodeId": "G-414",
+    "type": "room",
+    "searchAliases": [],
+    "hallName": "Staff Room"
+  },
+  {
+    "id": "G-413",
+    "label": "G-413",
+    "block": "G",
+    "floor": "G-third",
+    "nodeId": "G-413",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "PG Lecture Hall"
+  },
+  {
+    "id": "G-412",
+    "label": "G-412",
+    "block": "G",
+    "floor": "G-third",
+    "nodeId": "G-412",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "PG Lecture Hall"
+  },
+  {
+    "id": "G-411",
+    "label": "G-411",
+    "block": "G",
+    "floor": "G-third",
+    "nodeId": "G-411",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "UG Lecture Hall"
+  },
+  {
+    "id": "G-410",
+    "label": "G-410",
+    "block": "G",
+    "floor": "G-third",
+    "nodeId": "G-410",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "G-407",
+    "label": "G-407",
+    "block": "G",
+    "floor": "G-third",
+    "nodeId": "G-407",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "Lecture Hall"
+  },
+  {
+    "id": "G-406",
+    "label": "G-406",
+    "block": "G",
+    "floor": "G-third",
+    "nodeId": "G-406",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "Lecture Hall"
+  },
+  {
+    "id": "G-408",
+    "label": "G-408",
+    "block": "G",
+    "floor": "G-third",
+    "nodeId": "G-408",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "Lecture Hall"
+  },
+  {
+    "id": "G-409",
+    "label": "G-409",
+    "block": "G",
+    "floor": "G-third",
+    "nodeId": "G-409",
+    "type": "hall",
+    "searchAliases": [],
+    "hallName": "Lecture Hall"
+  },
+  {
+    "id": "G-third-toilet-1",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-third",
+    "nodeId": "G-third-toilet-1",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "G-third-toilet-2",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-third",
+    "nodeId": "G-third-toilet-2",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "G-third-toilet-3",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-third",
+    "nodeId": "G-third-toilet-3",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "boys"
+  },
+  {
+    "id": "G-third-toilet-4",
+    "label": "Washroom",
+    "block": "G",
+    "floor": "G-third",
+    "nodeId": "G-third-toilet-4",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "boys"
+  },
+  {
+    "id": "H-304",
+    "label": "H-304",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-304",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-302(a)",
+    "label": "H-302(a)",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-302(a)",
+    "type": "lab",
+    "searchAliases": [],
+    "hallName": "Dynamics Lab"
+  },
+  {
+    "id": "H-302(b)",
+    "label": "H-302(b)",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-302(b)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-303",
+    "label": "H-303",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-303",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-301(b)",
+    "label": "H-301(b)",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-301(b)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-301(a)",
+    "label": "H-301(a)",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-301(a)",
+    "type": "lab",
+    "searchAliases": [],
+    "hallName": "Vaimanika Aero Innovation Lab"
+  },
+  {
+    "id": "H-306",
+    "label": "H-306",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-306",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-307",
+    "label": "H-307",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-307",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-308",
+    "label": "H-308",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-308",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-309",
+    "label": "H-309",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-309",
+    "type": "room",
+    "searchAliases": [],
+    "hallName": "Staff Room"
+  },
+  {
+    "id": "H-310",
+    "label": "H-310",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-310",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-311",
+    "label": "H-311",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-311",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-305",
+    "label": "H-305",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-305",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-basement-1-toilet-1",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-basement-1-toilet-1",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "H-basement-1-toilet-2",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-basement-1-toilet-2",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "H-basement-1-toilet-3",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-basement-1-toilet-3",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "boys"
+  },
+  {
+    "id": "H-basement-1-wc-1",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-basement-1-wc-1",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "boys"
+  },
+  {
+    "id": "H-basement-1-wc-2",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-basement-1-wc-2",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "boys"
+  },
+  {
+    "id": "H-basement-1-wc-3",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-basement-1-wc-3",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "boys"
+  },
+  {
+    "id": "H-basement-1-wc-4",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-basement-1-wc-4",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "boys"
+  },
+  {
+    "id": "H-basement-1-toilet-4",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-basement-1-toilet-4",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "H-basement-1-toilet-5",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-basement-1-toilet-5",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "girls"
+  },
+  {
+    "id": "H-basement-1-toilet-6",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-basement-1",
+    "nodeId": "H-basement-1-toilet-6",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "H-001",
+    "label": "H-001",
+    "block": "H",
+    "floor": "H-basement",
+    "nodeId": "H-001",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-001(d)",
+    "label": "H-001(d)",
+    "block": "H",
+    "floor": "H-basement",
+    "nodeId": "H-001(d)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-001(c)",
+    "label": "H-001(c)",
+    "block": "H",
+    "floor": "H-basement",
+    "nodeId": "H-001(c)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-001(b)",
+    "label": "H-001(b)",
+    "block": "H",
+    "floor": "H-basement",
+    "nodeId": "H-001(b)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-001(a)",
+    "label": "H-001(a)",
+    "block": "H",
+    "floor": "H-basement",
+    "nodeId": "H-001(a)",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-002",
+    "label": "H-002",
+    "block": "H",
+    "floor": "H-basement",
+    "nodeId": "H-002",
+    "type": "lab",
+    "searchAliases": [],
+    "hallName": "C.N.C Lab"
+  },
+  {
+    "id": "H-003",
+    "label": "H-003",
+    "block": "H",
+    "floor": "H-basement",
+    "nodeId": "H-003",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-basement-toilet",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-basement",
+    "nodeId": "H-basement-toilet",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "H-basement-wc",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-basement",
+    "nodeId": "H-basement-wc",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "H-101",
+    "label": "H-101",
+    "block": "H",
+    "floor": "H-ground",
+    "nodeId": "H-101",
+    "type": "lab",
+    "searchAliases": [],
+    "hallName": "Heat Engines Lab"
+  },
+  {
+    "id": "H-102",
+    "label": "H-102",
+    "block": "H",
+    "floor": "H-ground",
+    "nodeId": "H-102",
+    "type": "lab",
+    "searchAliases": [],
+    "hallName": "Fluid Mechanics and Machines Lab"
+  },
+  {
+    "id": "H-103",
+    "label": "H-103",
+    "block": "H",
+    "floor": "H-ground",
+    "nodeId": "H-103",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-104",
+    "label": "H-104",
+    "block": "H",
+    "floor": "H-ground",
+    "nodeId": "H-104",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-105",
+    "label": "H-105",
+    "block": "H",
+    "floor": "H-ground",
+    "nodeId": "H-105",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-C-003",
+    "label": "C-003",
+    "block": "H",
+    "floor": "H-ground",
+    "nodeId": "H-C-003",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-C-004",
+    "label": "C-004",
+    "block": "H",
+    "floor": "H-ground",
+    "nodeId": "H-C-004",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "H-ground-toilet",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-ground",
+    "nodeId": "H-ground-toilet",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "H-ground-wc-1",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-ground",
+    "nodeId": "H-ground-wc-1",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "H-ground-wc-2",
+    "label": "Washroom",
+    "block": "H",
+    "floor": "H-ground",
+    "nodeId": "H-ground-wc-2",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "K-02",
+    "label": "K-02",
+    "block": "K",
+    "floor": "K-ground",
+    "nodeId": "K-02",
+    "type": "room",
+    "searchAliases": []
+  },
+  {
+    "id": "K-toilet",
+    "label": "Toilet",
+    "block": "K",
+    "floor": "K-ground",
+    "nodeId": "K-toilet",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "toilet",
+    "washroomKind": "unspecified"
+  },
+  {
+    "id": "campus:cafeteria",
+    "label": "Cafeteria",
+    "block": "Campus",
+    "floor": "campus",
+    "nodeId": "campus:cafeteria",
+    "type": "facility",
+    "searchAliases": [],
+    "facility": "canteen"
+  }
+]

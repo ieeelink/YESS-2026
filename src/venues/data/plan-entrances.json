@@ -1,0 +1,218 @@
+{
+  "A-ground": [
+    {
+      "label": "Exit",
+      "printed": "PORCH",
+      "point": [
+        3873.91,
+        1440.0
+      ],
+      "sourcePoint": [
+        3873.91,
+        1262.95
+      ]
+    }
+  ],
+  "B-ground": [],
+  "D-ground": [],
+  "E-ground": [],
+  "F-ground": [
+    {
+      "label": "Exit",
+      "printed": "ENTRY",
+      "point": [
+        4790.43,
+        3779.0
+      ],
+      "sourcePoint": [
+        4790.43,
+        3880.12
+      ]
+    },
+    {
+      "label": "Exit",
+      "printed": "ENTRY",
+      "point": [
+        3125.41,
+        2262.91
+      ],
+      "sourcePoint": [
+        3125.33,
+        2435.86
+      ]
+    },
+    {
+      "label": "Exit",
+      "printed": "ENTRY",
+      "point": [
+        3552,
+        3779
+      ],
+      "sourcePoint": [
+        3206.28,
+        3999.81
+      ]
+    }
+  ],
+  "G-ground": [
+    {
+      "label": "Exit",
+      "printed": "EXIT",
+      "point": [
+        2223.42,
+        1517.0
+      ],
+      "sourcePoint": [
+        2223.42,
+        1337.87
+      ]
+    },
+    {
+      "label": "Main Entry",
+      "printed": "ENTRY",
+      "point": [
+        3666.43,
+        3881.0
+      ],
+      "sourcePoint": [
+        3666.43,
+        4014.45
+      ]
+    },
+    {
+      "label": "Exit",
+      "printed": "PORCH",
+      "point": [
+        3658.59,
+        4272.0
+      ],
+      "sourcePoint": [
+        3658.59,
+        4179.26
+      ]
+    },
+    {
+      "label": "Exit",
+      "printed": "ENTRY",
+      "point": [
+        489.38,
+        1583.99
+      ],
+      "sourcePoint": [
+        478.79,
+        1588.85
+      ]
+    },
+    {
+      "label": "Exit",
+      "printed": "ENTRY",
+      "point": [
+        2122.44,
+        882.2
+      ],
+      "sourcePoint": [
+        2101.44,
+        838.71
+      ]
+    },
+    {
+      "label": "Exit",
+      "printed": "EXIT",
+      "point": [
+        1517.0,
+        2267.05
+      ],
+      "sourcePoint": [
+        1543.69,
+        2267.05
+      ]
+    },
+    {
+      "label": "Exit",
+      "printed": "EXIT",
+      "point": [
+        993.0,
+        2165.36
+      ],
+      "sourcePoint": [
+        967.3,
+        2165.36
+      ]
+    },
+    {
+      "label": "Exit",
+      "printed": "ENTRY",
+      "point": [
+        2376.0,
+        2352.87
+      ],
+      "sourcePoint": [
+        2372.52,
+        2352.87
+      ]
+    },
+    {
+      "label": "Exit",
+      "printed": "ENTRY",
+      "point": [
+        2170.0,
+        2642.6
+      ],
+      "sourcePoint": [
+        2115.49,
+        2642.6
+      ]
+    },
+    {
+      "label": "Exit",
+      "printed": "ENTRY",
+      "point": [
+        2170.0,
+        1682.75
+      ],
+      "sourcePoint": [
+        2122.83,
+        1682.75
+      ]
+    },
+    {
+      "label": "Exit",
+      "printed": "ENTRY",
+      "point": [
+        2376.0,
+        1674.41
+      ],
+      "sourcePoint": [
+        2457.86,
+        1674.41
+      ]
+    },
+    {
+      "label": "Exit",
+      "printed": "EXIT",
+      "point": [
+        1559.86,
+        2803.0
+      ],
+      "sourcePoint": [
+        1559.86,
+        3072.25
+      ]
+    }
+  ],
+  "H-ground": [
+    {
+      "label": "Exit",
+      "printed": "ENTRY",
+      "point": [
+        2170.0,
+        1634.22
+      ],
+      "sourcePoint": [
+        2453.67,
+        1634.22
+      ]
+    }
+  ],
+  "K-ground": []
+}

@@ -1,0 +1,264 @@
+{
+  "id": "K-ground",
+  "block": "K",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    8524,
+    2710
+  ],
+  "rooms": [
+    {
+      "id": "K-02",
+      "label": "K-02",
+      "type": "room",
+      "box": [
+        5784,
+        717,
+        2155,
+        1480
+      ],
+      "planBox": [
+        5784,
+        717,
+        2155,
+        1480
+      ],
+      "source": "plan",
+      "sourceLabel": "K-02",
+      "printedLabel": "K-02",
+      "door": [
+        7939.0,
+        2197.0
+      ],
+      "corridor": "K-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        6853,
+        1321
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "K-ground:passage",
+      "label": "Passage",
+      "box": [
+        49,
+        2197,
+        8421,
+        439
+      ],
+      "planBox": [
+        49,
+        2197,
+        8421,
+        439
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          49,
+          2416
+        ],
+        [
+          8470,
+          2416
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K-ground:rear",
+      "label": "Rear",
+      "box": [
+        3975,
+        22,
+        1809,
+        695
+      ],
+      "planBox": [
+        3975,
+        22,
+        1809,
+        695
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          3975,
+          369
+        ],
+        [
+          5784,
+          369
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "K-ground:stair:west:access",
+      "label": "Stair landing",
+      "box": [
+        36,
+        717,
+        531,
+        1480
+      ],
+      "planBox": [
+        36,
+        717,
+        531,
+        1480
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          301.5,
+          717
+        ],
+        [
+          301.5,
+          2197
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "K-ground:stair:east:access",
+      "label": "Stair landing",
+      "box": [
+        7939,
+        717,
+        531,
+        1469
+      ],
+      "planBox": [
+        7939,
+        717,
+        531,
+        1469
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          8204.5,
+          717
+        ],
+        [
+          8204.5,
+          2186
+        ]
+      ],
+      "hidden": true
+    }
+  ],
+  "stairs": [
+    {
+      "id": "K-ground:stair:west",
+      "shaft": "west",
+      "box": [
+        36,
+        717,
+        531,
+        1480
+      ],
+      "planBox": [
+        36,
+        717,
+        531,
+        1480
+      ],
+      "source": "plan",
+      "point": [
+        302,
+        1457
+      ],
+      "corridor": "K-ground:stair:west:access"
+    },
+    {
+      "id": "K-ground:stair:east",
+      "shaft": "east",
+      "box": [
+        7939,
+        717,
+        531,
+        1469
+      ],
+      "planBox": [
+        7939,
+        717,
+        531,
+        1469
+      ],
+      "source": "plan",
+      "point": [
+        8204,
+        1451
+      ],
+      "corridor": "K-ground:stair:east:access"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "K-ground:entry:passage",
+      "point": [
+        4260,
+        2416
+      ],
+      "corridor": "K-ground:passage",
+      "label": "Passage access",
+      "confirmed": true
+    }
+  ],
+  "connections": [],
+  "areas": [],
+  "labels": [
+    {
+      "label": "PASSAGE",
+      "point": [
+        3954,
+        2409
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    }
+  ],
+  "joins": [
+    {
+      "a": "K-ground:passage",
+      "b": "K-ground:stair:west:access",
+      "point": [
+        394,
+        2197
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "K-ground:passage",
+      "b": "K-ground:stair:east:access",
+      "point": [
+        8470,
+        2192
+      ],
+      "confirmed": true
+    }
+  ],
+  "planSource": {
+    "page": 17,
+    "cropPixels": [
+      468,
+      2193,
+      8992,
+      4903
+    ],
+    "dpi": 200
+  }
+}

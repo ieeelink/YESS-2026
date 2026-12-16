@@ -6,190 +6,518 @@
   "viewBox": [
     0,
     0,
-    1200,
-    300
+    7243,
+    1133
   ],
   "rooms": [
     {
-      "id": "A-004",
+      "id": "B-A-004",
       "label": "A-004",
       "type": "room",
-      "rect": [
-        460,
-        140,
-        55,
-        85
+      "box": [
+        2836,
+        334,
+        450,
+        467
       ],
+      "planBox": [
+        2836,
+        334,
+        450,
+        467
+      ],
+      "source": "plan",
+      "sourceLabel": "A-004",
+      "printedLabel": "A-004",
       "door": [
-        487,
-        140
+        2836.0,
+        567.5
       ],
-      "corridorId": "B-basement-lobby"
+      "corridor": "B-basement:parking",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        3073,
+        539
+      ],
+      "labelAngle": 0.0
     },
     {
-      "id": "A-005",
+      "id": "B-A-005",
       "label": "A-005",
       "type": "room",
-      "rect": [
-        515,
-        140,
-        65,
-        85
+      "box": [
+        3286,
+        342,
+        431,
+        459
       ],
+      "planBox": [
+        3286,
+        342,
+        431,
+        459
+      ],
+      "source": "plan",
+      "sourceLabel": "A-005",
+      "printedLabel": "A-005",
       "door": [
-        547,
-        140
+        3620,
+        342
       ],
-      "corridorId": "B-basement-lobby"
+      "corridor": "B-basement:lobby",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        3498,
+        629
+      ],
+      "labelAngle": 0.0
     },
     {
-      "id": "A-002",
-      "label": "A-002",
-      "type": "room",
-      "rect": [
-        580,
-        140,
-        120,
-        85
-      ],
-      "door": [
-        640,
-        140
-      ],
-      "corridorId": "B-basement-lobby"
-    },
-    {
-      "id": "A-003",
+      "id": "B-A-003",
       "label": "A-003",
       "type": "room",
-      "rect": [
-        580,
-        55,
-        120,
-        45
+      "box": [
+        3540,
+        109,
+        868,
+        230
       ],
+      "planBox": [
+        3540,
+        109,
+        868,
+        230
+      ],
+      "source": "plan",
+      "sourceLabel": "A-003",
+      "printedLabel": "A-003",
       "door": [
-        640,
-        100
+        3620,
+        339
       ],
-      "corridorId": "B-basement-lobby"
+      "corridor": "B-basement:lobby",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        3945,
+        237
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "B-A-002",
+      "label": "A-002",
+      "type": "room",
+      "box": [
+        3717,
+        339,
+        691,
+        468
+      ],
+      "planBox": [
+        3717,
+        339,
+        691,
+        468
+      ],
+      "source": "plan",
+      "sourceLabel": "A-002",
+      "printedLabel": "A-002",
+      "door": [
+        3717,
+        448
+      ],
+      "corridor": "B-basement:lobby",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        4063,
+        566
+      ],
+      "labelAngle": 0.0
     },
     {
       "id": "B-basement-parking",
       "label": "Parking",
       "type": "facility",
-      "rect": [
-        220,
-        140,
-        240,
-        135
+      "box": [
+        808,
+        109,
+        2028,
+        979
       ],
+      "planBox": [
+        808,
+        109,
+        2028,
+        979
+      ],
+      "source": "plan",
+      "sourceLabel": "PARKING",
+      "printedLabel": "PARKING",
       "door": [
-        340,
-        140
+        808,
+        204
       ],
-      "corridorId": "B-basement-parking-walk"
+      "corridor": "B-basement:parking",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        1795,
+        565
+      ],
+      "labelAngle": 0.0,
+      "walkable": true
     },
     {
       "id": "B-basement-iedc",
       "label": "Innovation and Entrepreneurship Development Centre",
       "type": "facility",
-      "rect": [
-        800,
-        140,
-        150,
-        135
-      ],
-      "door": [
-        875,
-        140
-      ],
-      "corridorId": "B-basement-iedc-walk",
       "aliases": [
         "IEDC"
-      ]
+      ],
+      "box": [
+        5390,
+        109,
+        1037,
+        979
+      ],
+      "planBox": [
+        5390,
+        109,
+        1037,
+        979
+      ],
+      "source": "plan",
+      "sourceLabel": "Innovation and Entrepreneurship Development Centre",
+      "printedLabel": "Innovation and Entrepreneurship Development Centre",
+      "door": [
+        6427.0,
+        598.5
+      ],
+      "corridor": "B-basement:iedc",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        5915,
+        602
+      ],
+      "labelAngle": 0.0
     }
   ],
+  "toilets": [],
   "facilities": [],
   "corridors": [
     {
-      "id": "B-basement-lobby",
-      "label": "Basement lobby",
-      "rect": [
-        460,
-        100,
-        240,
-        40
-      ]
+      "id": "B-basement:parking",
+      "label": "Parking",
+      "box": [
+        808,
+        109,
+        2028,
+        979
+      ],
+      "planBox": [
+        808,
+        109,
+        2028,
+        979
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          808,
+          598
+        ],
+        [
+          2836,
+          598
+        ]
+      ],
+      "hidden": true
     },
     {
-      "id": "B-basement-parking-walk",
-      "label": "Parking access",
-      "rect": [
-        130,
-        100,
-        330,
-        40
-      ]
+      "id": "B-basement:lobby",
+      "label": "Lobby",
+      "box": [
+        3286,
+        342,
+        431,
+        459
+      ],
+      "planBox": [
+        3286,
+        342,
+        431,
+        459
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          3501,
+          342
+        ],
+        [
+          3501,
+          801
+        ]
+      ],
+      "hidden": false
     },
     {
-      "id": "B-basement-iedc-walk",
-      "label": "IEDC access",
-      "rect": [
-        700,
-        100,
-        320,
-        40
-      ]
+      "id": "B-basement:iedc",
+      "label": "Iedc",
+      "box": [
+        4408,
+        109,
+        2019,
+        979
+      ],
+      "planBox": [
+        4408,
+        109,
+        2019,
+        979
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          4408,
+          598
+        ],
+        [
+          6427,
+          598
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "B-basement:stair:south-west:access",
+      "label": "Stair landing",
+      "box": [
+        545,
+        340,
+        263,
+        458
+      ],
+      "planBox": [
+        545,
+        340,
+        263,
+        458
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          676.5,
+          340
+        ],
+        [
+          676.5,
+          798
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "B-basement:stair:centre:access",
+      "label": "Stair landing",
+      "box": [
+        3286,
+        340,
+        153,
+        461
+      ],
+      "planBox": [
+        3286,
+        340,
+        153,
+        461
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          3362.5,
+          340
+        ],
+        [
+          3362.5,
+          801
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "B-basement:stair:south-east:access",
+      "label": "Stair landing",
+      "box": [
+        6427,
+        340,
+        255,
+        458
+      ],
+      "planBox": [
+        6427,
+        340,
+        255,
+        458
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          6554.5,
+          340
+        ],
+        [
+          6554.5,
+          798
+        ]
+      ],
+      "hidden": true
     }
   ],
   "stairs": [
     {
-      "id": "B-basement-south-west-stair",
+      "id": "B-basement:stair:south-west",
       "shaft": "south-west",
-      "rect": [
-        175,
-        140,
-        45,
-        85
+      "box": [
+        545,
+        340,
+        263,
+        458
       ],
-      "landing": [
-        197,
-        140
+      "planBox": [
+        545,
+        340,
+        263,
+        458
       ],
-      "corridorId": "B-basement-parking-walk"
+      "source": "plan",
+      "point": [
+        676,
+        569
+      ],
+      "corridor": "B-basement:stair:south-west:access"
     },
     {
-      "id": "B-basement-centre-stair",
+      "id": "B-basement:stair:centre",
       "shaft": "centre",
-      "rect": [
-        515,
-        55,
-        45,
-        45
+      "box": [
+        3286,
+        340,
+        153,
+        461
       ],
-      "landing": [
-        537,
-        100
+      "planBox": [
+        3286,
+        340,
+        153,
+        461
       ],
-      "corridorId": "B-basement-lobby"
+      "source": "plan",
+      "point": [
+        3362,
+        570
+      ],
+      "corridor": "B-basement:stair:centre:access"
     },
     {
-      "id": "B-basement-south-east-stair",
+      "id": "B-basement:stair:south-east",
       "shaft": "south-east",
-      "rect": [
-        975,
-        140,
-        45,
-        85
+      "box": [
+        6427,
+        340,
+        255,
+        458
       ],
-      "landing": [
-        997,
-        140
+      "planBox": [
+        6427,
+        340,
+        255,
+        458
       ],
-      "corridorId": "B-basement-iedc-walk"
+      "source": "plan",
+      "point": [
+        6554,
+        569
+      ],
+      "corridor": "B-basement:stair:south-east:access"
     }
   ],
   "lifts": [],
-  "entrances": []
+  "entries": [],
+  "connections": [
+    {
+      "to": "B-ground:stair:south-west",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-basement:stair:south-west"
+    },
+    {
+      "to": "B-ground:stair:centre",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-basement:stair:centre"
+    },
+    {
+      "to": "B-ground:stair:south-east",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-basement:stair:south-east"
+    }
+  ],
+  "areas": [],
+  "labels": [
+    {
+      "label": "Lobby",
+      "point": [
+        3498,
+        508
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    }
+  ],
+  "joins": [
+    {
+      "a": "B-basement:parking",
+      "b": "B-basement:stair:south-west:access",
+      "point": [
+        808,
+        569
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "B-basement:lobby",
+      "b": "B-basement:stair:centre:access",
+      "point": [
+        3337,
+        572
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "B-basement:iedc",
+      "b": "B-basement:stair:south-east:access",
+      "point": [
+        6427,
+        569
+      ],
+      "confirmed": true
+    }
+  ],
+  "planSource": {
+    "page": 4,
+    "cropPixels": [
+      1010,
+      5002,
+      8253,
+      6135
+    ],
+    "dpi": 200
+  }
 }

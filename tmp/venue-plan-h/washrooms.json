@@ -1,0 +1,267 @@
+[
+  {
+    "id": "H-basement-toilet",
+    "block": "H",
+    "floor": "H-basement",
+    "planBox": [
+      827,
+      2803,
+      182,
+      252
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      832.46,
+      2803.0
+    ],
+    "corridor": "H-basement:hall-walking",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "H-001(c)",
+    "nearestRoom": "H-001(c)"
+  },
+  {
+    "id": "H-basement-wc",
+    "block": "H",
+    "floor": "H-basement",
+    "planBox": [
+      2820,
+      3695,
+      170,
+      141
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "W/C",
+    "door": [
+      2820.0,
+      3765.5
+    ],
+    "corridor": "H-basement:wash-access",
+    "doorSource": "wall-midpoint",
+    "nearestRoom": "H-003"
+  },
+  {
+    "id": "H-basement-1-toilet-1",
+    "block": "H",
+    "floor": "H-basement-1",
+    "planBox": [
+      65,
+      86,
+      147,
+      210
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      138.5,
+      296.0
+    ],
+    "corridor": "H-basement-1:west-passage",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "H-304",
+    "nearestRoom": "H-304"
+  },
+  {
+    "id": "H-basement-1-toilet-2",
+    "block": "H",
+    "floor": "H-basement-1",
+    "planBox": [
+      65,
+      1577,
+      147,
+      228
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      138.5,
+      1577.0
+    ],
+    "corridor": "H-basement-1:west-passage",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "H-303",
+    "nearestRoom": "H-303"
+  },
+  {
+    "id": "H-basement-1-toilet-3",
+    "block": "H",
+    "floor": "H-basement-1",
+    "planBox": [
+      1651,
+      2236,
+      197,
+      499
+    ],
+    "kind": "boys",
+    "source": "plan-label",
+    "sourceLabel": "TOILET GENTS",
+    "door": [
+      1749.5,
+      2236.0
+    ],
+    "corridor": "H-basement-1:stair-access",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "H-305",
+    "nearestRoom": "H-305"
+  },
+  {
+    "id": "H-basement-1-wc-1",
+    "block": "H",
+    "floor": "H-basement-1",
+    "planBox": [
+      1848,
+      2236,
+      142,
+      109
+    ],
+    "kind": "boys",
+    "source": "plan-label",
+    "sourceLabel": "W/C",
+    "door": [
+      1848.0,
+      2290.5
+    ],
+    "corridor": "H-basement-1:stair-access",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "H-basement-1-toilet-3",
+    "nearestRoom": "H-305",
+    "kindEvidence": "GENTS in the shared washroom"
+  },
+  {
+    "id": "H-basement-1-wc-2",
+    "block": "H",
+    "floor": "H-basement-1",
+    "planBox": [
+      1848,
+      2345,
+      142,
+      117
+    ],
+    "kind": "boys",
+    "source": "plan-label",
+    "sourceLabel": "W/C",
+    "door": [
+      1848.0,
+      2403.5
+    ],
+    "corridor": "H-basement-1:stair-access",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "H-basement-1-toilet-3",
+    "nearestRoom": "H-305",
+    "kindEvidence": "GENTS in the shared washroom"
+  },
+  {
+    "id": "H-basement-1-wc-3",
+    "block": "H",
+    "floor": "H-basement-1",
+    "planBox": [
+      1848,
+      2462,
+      142,
+      117
+    ],
+    "kind": "boys",
+    "source": "plan-label",
+    "sourceLabel": "W/C",
+    "door": [
+      1848.0,
+      2520.5
+    ],
+    "corridor": "H-basement-1:stair-access",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "H-basement-1-toilet-3",
+    "nearestRoom": "H-305",
+    "kindEvidence": "GENTS in the shared washroom"
+  },
+  {
+    "id": "H-basement-1-wc-4",
+    "block": "H",
+    "floor": "H-basement-1",
+    "planBox": [
+      1848,
+      2579,
+      142,
+      143
+    ],
+    "kind": "boys",
+    "source": "plan-label",
+    "sourceLabel": "W/C",
+    "door": [
+      1848.0,
+      2650.5
+    ],
+    "corridor": "H-basement-1:stair-access",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "H-basement-1-toilet-3",
+    "nearestRoom": "H-305",
+    "kindEvidence": "GENTS in the shared washroom"
+  },
+  {
+    "id": "H-basement-1-toilet-4",
+    "block": "H",
+    "floor": "H-basement-1",
+    "planBox": [
+      4418,
+      838,
+      165,
+      194
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      4500.5,
+      838.0
+    ],
+    "corridor": "H-basement-1:washroom-access",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "H-310",
+    "nearestRoom": "H-310"
+  },
+  {
+    "id": "H-basement-1-toilet-5",
+    "block": "H",
+    "floor": "H-basement-1",
+    "planBox": [
+      4419,
+      346,
+      164,
+      123
+    ],
+    "kind": "girls",
+    "source": "plan-label",
+    "sourceLabel": "LADIESTOILET",
+    "door": [
+      4583.0,
+      407.5
+    ],
+    "corridor": "H-basement-1:washroom-access",
+    "doorSource": "wall-midpoint",
+    "nearestRoom": "H-310"
+  },
+  {
+    "id": "H-basement-1-toilet-6",
+    "block": "H",
+    "floor": "H-basement-1",
+    "planBox": [
+      4419,
+      469,
+      164,
+      123
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      4583.0,
+      530.5
+    ],
+    "corridor": "H-basement-1:washroom-access",
+    "doorSource": "wall-midpoint",
+    "nearestRoom": "H-310"
+  }
+]

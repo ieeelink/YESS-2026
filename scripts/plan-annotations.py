@@ -1,0 +1,623 @@
+"""Plan outlines measured on the rotated 1900 px reference sheets.
+
+Each row is an existing venue ID followed by its left, top, right and bottom
+wall coordinates. Polygons use comma-separated points. The exporter snaps
+these measurements to the corresponding source wall strokes and converts
+them to pixels in the 200 dpi floor crop.
+"""
+ROOMS = {
+    "A-ground": """
+A-108 150 822 287 962
+A-106 287 822 424 962
+A-104 424 822 543 962
+A-104-2 543 822 697 962
+A-102 699,822 760,822 760,860 789,860 789,962 699,962
+A-101 925 822 1015 962
+A-103 1015,862 1043,862 1043,822 1151,822 1151,962 1015,962
+A-105 1151 822 1288 962
+A-107 1288 822 1424 962
+A-109 1424 822 1562 962
+A-101A 1717,902 1735,902 1735,1075 1685,1075 1685,975 1717,975
+A-105A1 1735 902 1780 960
+A-106A 1780 902 1830 960
+A-105A2 1735 960 1830 1075
+""",
+    "A-second": """
+A-308 150 373 287 513
+A-306 287 373 424 510
+A-304(b) 424 373 561 510
+A-304(a) 561 373 697 510
+A-302 699,373 760,373 760,402 789,402 789,510 699,510
+A-301 925,402 951,402 951,373 1015,373 1015,510 925,510
+A-303 1015 373 1288 510
+A-305 1288 373 1424 510
+A-307 1424 373 1562 510
+A-vice-principal 812 556 925 650
+A-second-cooler 78 518 112 545
+""",
+    "B-ground": """
+B-113 265 369 403 505
+B-111 265 527 358 642
+B-115 447 505 518 642
+B-117 447 642 607 778
+B-109 265 642 403 778
+B-112 1538 369 1678 505
+B-114 1425 505 1494 642
+B-114(a) 1425 505 1494 642
+B-110(a) 1538 505 1585 550
+B-108 1538 642 1678 778
+B-116 1334 642 1494 778
+B-105(a) 402 822 539 962
+B-105(b) 539 822 674 962
+B-102 674 822 812 962
+B-101 812 822 902 915
+B-100 958 822 1129 915
+B-103 1129 822 1269 962
+B-104 1269 822 1541 962
+""",
+    "B-first": """
+B-213 209 490 344 624
+B-211 209 650 300 760
+B-215(a) 390 624 459 670
+B-215 390 670 459 760
+B-217 390 760 550 900
+B-209 209 760 344 900
+B-212 1480 490 1618 624
+B-214(a) 1365 624 1436 670
+B-214 1365 670 1436 760
+B-210 1525 650 1618 760
+B-216 1275 760 1436 900
+B-208 1480 760 1618 900
+B-205(a) 344 944 480 1081
+B-205 480 944 614 1081
+B-203 614 944 753 1081
+B-201 753 944 844 1035
+B-200 900 944 980 1035
+B-200(a) 980 944 1069 1035
+B-202 1069 944 1211 1081
+B-204 1211 944 1481 1081
+""",
+    "B-second": """
+B-313 249 572 387 660
+B-311(a) 249 660 342 751
+B-311(b) 342 660 387 704
+B-311 249 775 342 842
+B-315 431 751 501 842
+B-315-2 431 704 501 751
+B-309 249 842 387 978
+B-317 431 842 592 978
+B-312 1521 572 1661 660
+B-310(a) 1521 660 1661 752
+B-310 1568 775 1661 842
+B-314 1408 704 1478 842
+B-316 1317 842 1478 978
+B-308 1521 842 1661 978
+B-305(a) 386 1022 522 1160
+B-305 522 1022 655 1160
+B-303 655 1022 799 1160
+B-301 799 1022 887 1114
+B-300 945,1022 1022,1022 1022,1080 994,1080 994,1114 945,1114
+B-300(a) 1022,1022 1111,1022 1111,1080 1090,1080 1090,1114 1022,1114
+B-302 1111 1022 1248 1160
+B-304(a) 1248 1022 1524 1160
+""",
+    "B-basement": """
+B-A-004 779 1084 871 1178
+B-A-005 871 1084 960 1178
+B-A-003 924 1037 1098 1084
+B-A-002 960 1084 1098 1178
+B-basement-parking 369 1037 779 1235
+B-basement-iedc 1301 1037 1508 1235
+""",
+    "C-second": """
+C-301 651 402 847 713
+C-302 847 402 1040 713
+C-303 1040 402 1240 713
+C-304 1240 402 1422 713
+""",
+    "C-first": """
+C-204 413,995 548,995 548,1042 595,1070 647,1070 647,1226 596,1226 520,1213 464,1185 433,1140 413,1080
+C-itms 647 915 720 1070
+C-203 720 915 953 1226
+C-202 953 915 1188 1226
+C-201 1188 915 1422 1226
+""",
+    "E-ground": """
+E-power-systems-lab 170 342 516 600
+E-digital-lab 516 342 857 600
+E-staff 857 429 1032 600
+E-superintendent 857,342 995,342 995,400 1032,400 1032,429 857,429
+E-store 1032 342 1117 515
+E-drives-lab 1117 342 1376 600
+E-11 1376 342 1722 600
+""",
+    "D-ground": """
+D-welding 170 771 342 1030
+D-smithy 342 771 516 1030
+D-foundry 516 771 686 1030
+D-carpentry 686 771 857 1030
+D-staff 857 860 1032 1030
+D-superintendent 857,771 995,771 995,830 1032,830 1032,860 857,860
+D-fittings 1032 771 1200 1030
+D-sheet-metal 1200 771 1291 1030
+D-store 1291 771 1376 1030
+D-07 1376 771 1722 1030
+""",
+    "F-first": """
+F-green-room-west 440,242 542,242 542,282 575,282 575,342 440,342
+F-green-room-east 712,242 811,242 811,342 680,342 680,282 712,282
+F-100 405 350 850 1147
+F-109 905 355 983 475
+F-108A 1085,355 1140,355 1140,475 1060,475 1060,425 1085,425
+F-108 1140 355 1216 475
+F-107 1216 355 1290 475
+F-106 1290 355 1402 510
+F-105 1250 510 1402 743
+F-104 1250 817 1402 973
+F-103 1290 973 1364 1020
+F-102 1207 1017 1285 1147
+F-101 1056 1017 1207 1147
+F-registration 902 1017 1056 1147
+""",
+    "F-second": """
+F-211 915 342 994 460
+F-210 1096,342 1147,342 1147,460 1069,460 1069,411 1096,411
+F-209 1147 342 1224 460
+F-208 1224 342 1408 460
+F-207 1257 460 1408 573
+F-206 1257 573 1408 730
+F-205 1257 803 1408 957
+F-204 1293 957 1368 1004
+F-201 911 1004 1065 1125
+F-202 1065 1004 1221 1125
+F-203 1221 1004 1293 1125
+""",
+    "F-ground": """
+F-003 282,496 523,496 523,840 465,840 465,958 282,958
+F-kitchen 1208 393 1457 620
+F-pantry 1208 620 1364 738
+F-store 1364 620 1457 850
+F-work-area 1457 393 1555 620
+F-room 1457 620 1506 700
+F-001 523,393 1208,393 1208,738 1364,738 1364,840 523,840
+F-002 530 902 758 1147
+F-dining-hall 988 902 1457 1147
+""",
+    "G-first": """
+G-214 290,524 399,427 450,546 340,600
+G-213 399,427 489,385 540,503 450,546
+G-212 489,385 579,344 632,459 540,503
+G-211 579,344 714,280 766,399 632,459
+G-210 773 451 831 525
+G-206 590 595 728 730
+G-205 590 730 728 869
+G-207 773 595 911 686
+G-208 773 686 911 869
+G-201 1045 775 1227 869
+G-204(b) 727,914 817,914 817,1097 727,1055
+G-204(a) 817 914 1000 1097
+G-203 1000 914 1093 1097
+G-202 1093 914 1365 1097
+""",
+    "G-ground": """
+G-106(a) 382,520 417,506 431,541 415,549 400,563
+G-106 417,506 547,449 594,550 465,611
+G-107 547,449 803,319 850,427 594,550
+G-107(a) 841,437 880,415 899,456 858,475
+G-104(a) 683 618 815 880
+G-104(b) 857 618 988 880
+G-101 1160 793 1291 880
+G-103(a) 815,922 902,922 902,1097 815,1057
+G-103 902 922 1075 1097
+G-102 1161 922 1420 1097
+G-105 576 650 683 846
+""",
+    "G-second": """
+G-314 220,544 310,501 363,620 274,662
+G-313 310,501 400,459 453,577 363,620
+G-312 400,459 490,417 543,535 453,577
+G-311 490,417 664,330 718,448 543,535
+G-310 724 504 783 578
+G-307 541 646 681 784
+G-306 541 784 681 922
+G-308 725 646 864 784
+G-309 725 784 864 922
+G-301 1091 828 1183 920
+G-305 680,965 953,965 953,1149 770,1149 680,1107
+G-304 1045 965 1318 1149
+""",
+    "G-third": """
+G-414 335,551 425,508 478,626 388,669
+G-413 425,508 515,466 568,584 478,626
+G-412 515,466 605,424 658,542 568,584
+G-411 605,424 783,342 836,460 658,542
+G-410 839 519 884 610
+G-407 655 656 795 796
+G-406 655 796 795 934
+G-408 839 656 977 796
+G-409 839 796 977 934
+""",
+    "H-basement": """
+H-001 597 345 1009 862
+H-001(d) 597,862 668,862 668,938 632,938 597,901
+H-001(c) 668 862 736 938
+H-001(b) 803 862 872 938
+H-001(a) 872 862 958 938
+H-002 1076 860 1180 1068
+H-003 1076 1099 1180 1147
+""",
+    "H-basement-1": """
+H-304 158 699 250 849
+H-302(a) 250 699 432 828
+H-302(b) 250 828 432 849
+H-303 158 897 250 1045
+H-301(b) 250 897 389 1045
+H-301(a) 389 897 432 1045
+H-306 500 749 639 889
+H-307 639 749 775 889
+H-308 775 749 865 889
+H-309 865 749 910 800
+H-310 1043,800 1091,800 1091,749 1138,749 1138,889 1043,889
+H-311 1138 749 1382 889
+H-305 480 1070 550 1132
+""",
+    "H-ground": """
+H-101 460 465 863 669
+H-102 1059 465 1429 669
+H-103 135 840 340 895
+H-104 438,887 512,887 512,941 485,941 485,963 438,963
+H-105 438,965 485,965 485,988 512,988 512,1047 438,1047
+H-C-003 1477,465 1570,465 1570,510 1515,510
+H-C-004 1570,420 1730,420 1730,570 1717,620 1680,656 1620,669 1570,669
+""",
+    "K-ground": """
+K-02 1272 590 1707 890
+""",
+}
+
+# These are the visible walking surfaces, stairs and lifts. Adjacent rectangles
+# describe separate straight portions of the same verandah.
+FEATURES = {
+    "A-ground": """
+c verandah 74 962 1639 1005
+c lobby 789 917 925 1005
+c porch 778 1027 934 1103
+c annex 1639 959 1685 1005
+c annex-east 1685 944 1830 960
+s west 74 1005 150 1083
+s centre 835 863 881 917
+s east 1562 1005 1639 1083
+s annex 1688 920 1717 975
+""",
+    "A-second": """
+c verandah 74 510 1639 556
+c lobby 789 465 925 556
+s west 74 556 150 635
+s centre 789 373 925 465
+s east 1562 556 1639 635
+""",
+    "B-ground": """
+c west 403 369 447 778
+c west-lobby 358 505 403 642
+c east 1494 323 1538 778
+c east-lobby 1494 550 1585 642
+c east-upper 1494 505 1538 550
+c south 265 778 1678 822
+s north-west 305 323 403 369
+s north-east 1538 323 1638 369
+s south-west 347 822 402 915
+s centre 902 822 958 915
+s south-east 1541 822 1595 915
+l north-east-lift 1435 280 1494 323
+a basketball-court 754 418 1179 646
+a stage 887 675 1054 778
+""",
+    "B-first": """
+c west 344 443 390 900
+c west-lobby 300 624 390 760
+c east 1436 443 1480 900
+c east-lobby 1436 624 1525 760
+c south 209 900 1618 944
+a terrace 828 795 997 900
+s north-west 250 443 344 490
+s north-east 1480 443 1578 490
+s south-west 288 944 344 1035
+s centre 844 944 900 1035
+s south-east 1481 944 1536 1035
+l north-east-lift 1376 443 1436 480
+""",
+    "B-second": """
+c west 387 525 431 978
+c west-lobby 342 660 431 842
+c east 1478 525 1521 978
+c east-lobby 1478 660 1568 842
+c south 249 978 1661 1022
+s north-west 289 525 387 572
+s north-east 1521 525 1620 572
+s south-west 331 1022 386 1114
+s centre 887 1022 945 1114
+s south-east 1524 1022 1578 1114
+l north-east-lift 1420 525 1478 560
+""",
+    "B-basement": """
+c parking 369 1037 779 1235
+c lobby 871 1084 960 1178
+c iedc 1098 1037 1508 1235
+s south-west 315 1084 369 1178
+s centre 871 1084 903 1178
+s south-east 1508 1084 1562 1178
+""",
+    "C-second": """
+c hallway 651 335 1264 402
+c passage 550 280 720 402
+s west 413 280 550 405
+s east 1264 245 1422 402
+""",
+    "C-first": """
+c hallway 647 850 1264 915
+c passage 550 795 720 920
+c service-access 565 920 647 1070
+s west 413 795 550 920
+s east 1264 770 1422 915
+a dining 450 920 476 995
+a store 476 920 565 965
+a server 647 1070 720 1226
+""",
+    "E-ground": """
+c passage 170 600 1722 680
+c service-access 1032 515 1117 600
+""",
+    "D-ground": """
+c passage 170 1030 1722 1108
+""",
+    "F-first": """
+c north 850 475 1402 510
+c west 850 510 968 1017
+c east 1210 510 1250 1017
+c south 902 985 1285 1017
+c backstage 440 342 850 350
+c north-west 850 342 905 510
+c entrance-access 570 1147 902 1180
+c west-lower 850 1017 902 1147
+c south-east 1285 1017 1402 1030
+s auditorium-entry 570 1147 675 1180
+s north 983 355 1060 475
+s east 1250 743 1402 817
+a stage 474 350 791 474
+a lower-terrace 905 280 1115 355
+a canteen-below 968 510 1210 985
+a room-north 1060 355 1085 390
+a room-south 1060 390 1085 425
+""",
+    "F-second": """
+c north 994 460 1408 500
+c west 850 342 953 1125
+c east 1221 500 1257 1004
+c south 911 962 1293 1004
+s north 994 342 1069 460
+s east 1257 730 1408 803
+a indoor-play-area-below 415 342 850 1125
+a courtyard-below 953 500 1221 962
+a room-north 1069 342 1096 377
+a room-south 1069 377 1096 411
+""",
+    "F-ground": """
+c west 465 840 530 1147
+c canteen 860 840 988 1147
+c dining 988 840 1210 902
+c entry 860 1147 988 1190
+c wash 530 840 860 902
+s central 758 970 850 1080
+""",
+    "G-first": """
+c wing 340,600 766,399 780,431 355,634
+c lobby 355,634 728,458 773,525 590,595
+c neck 728 525 773 595
+c spine 728 595 773 869
+c main 727 869 1365 914
+s wing 269,489 290,524 340,600 318,611
+s central 911 775 979 869
+s east 1319 793 1365 869
+""",
+    "G-ground": """
+c wing 465,611 850,427 866,460 481,646
+c west-wing 400,563 465,611 481,646 448,644
+c neck 752 555 901 618
+c material-passage 815 618 857 880
+c main 815 880 1420 922
+c exit-access 1075 922 1161 1097
+c lobby 1053 1097 1183 1177
+s wing 382,520 400,563 465,611 448,644
+s central 988 793 1053 880
+s east 1420 1097 1491 1239
+a porch 1053 1097 1183 1177
+""",
+    "G-second": """
+c wing 274,662 718,448 733,480 289,692
+c lobby 289,692 681,503 725,578 541,646
+c neck 681 578 725 646
+c spine 681 646 725 920
+c main 541 920 1318 965
+s wing 220,544 240,580 290,660 308,650
+s central 864 828 930 922
+s east 1271 828 1318 922
+a stage 953 965 1045 1149
+a asst-bursar 1000 828 1091 920
+""",
+    "G-third": """
+c wing 388,669 836,460 850,492 402,702
+c lobby 402,702 795,518 839,610 655,656
+c neck 795 610 839 656
+c main 795 656 839 934
+c south 747 934 1045 978
+c roof-terrace 1045 837 1365 978
+a roof-terrace 1045 837 1365 978
+c terrace-east 1365 934 1433 978
+c east-passage 1433 734 1483 1160
+s wing 335,551 355,589 406,666 388,669
+s central 977 837 1045 934
+s east 1365 837 1433 934
+""",
+    "H-basement": """
+c entrance-hall 958 862 1076 1068
+c hall-walking 597 820 1009 862
+c entry 1009 1068 1076 1147
+c wash-access 1076 1068 1142 1099
+s entry 1009 785 1076 862
+""",
+    "H-basement-1": """
+c passage 500 699 1382 749
+c west-passage 158 849 432 897
+c west-stair-access 432 699 480 849
+c c-passage 432 849 500 897
+c stair-access 432 897 550 1070
+c washroom-access 1075 749 1091 800
+s west 432 699 480 849
+s east 1382 749 1452 889
+a balcony 158,1045 204,1045 204,1095 180,1095 158,1068
+a terrace 204 1045 432 1095
+""",
+    "H-ground": """
+c passage 460 669 1429 694
+c entry-lobby 386 669 512 887
+c west-access 340 840 438 895
+c lower-access 386 887 438 1047
+c east-access 1515 645 1570 669
+c east-lobby 1429,465 1477,465 1515,510 1515,669 1429,669
+s west 436 805 511 887
+s east 1429 560 1515 669
+a balcony 70,840 135,840 135,895 100,895 70,865
+a server-room 1477 420 1570 465
+a ccf-for-staff 1515 510 1570 558
+a ups 1515 558 1570 613
+a photostat 1515 613 1570 663
+""",
+    "K-ground": """
+c passage 105 890 1814 980
+c rear 905 450 1272 590
+s west 105 590 210 890
+s east 1707 590 1814 890
+""",
+}
+
+WASHROOMS = {
+    "A-ground": """
+A-110 74 912 150 962 unspecified TOILET
+A-ground-toilet-1 760 822 789 861 unspecified TOILET
+A-ground-toilet-2 895 822 925 865 unspecified TOILET
+A-ground-toilet-3 1015 822 1043 862 unspecified TOILET
+A-ground-accessible 1562 822 1598 900 accessible TOILET for DESIABLED
+A-staff-toilet 1562 912 1639 962 staff STAFF TOILET
+A-ground-toilet-4 1685 902 1717 920 unspecified TOILET
+""",
+    "A-second": """
+A-310 74 463 150 513 unspecified TOILET
+A-second-toilet-1 760 373 789 402 unspecified TOILET
+A-309 1562 463 1639 513 unspecified TOILET
+A-second-toilet-3 789 556 812 590 unspecified TOILET
+""",
+    "B-ground": """
+B-ground-toilet-1 265 505 313 527 unspecified TOILET
+B-107 265,822 347,822 347,915 288,915 265,891 staff STAFF TOILET
+B-110 1585 505 1678 642 unspecified TOILET
+B-ground-gents-toilet 1595,822 1678,822 1678,891 1653,915 1595,915 boys GENTS' TOILET
+B-ground-toilet-3 1107 881 1129 915 unspecified TOILET
+""",
+    "B-first": """
+B-207 209,944 288,944 288,1035 250,1035 209,995 girls LADIES' TOILET
+B-206 1536,944 1618,944 1618,995 1577,1035 1536,1035 unspecified TOILET
+B-first-toilet-1 954 1000 980 1035 unspecified TOILET
+B-first-toilet-2 1046 1000 1069 1035 unspecified TOILET
+B-first-toilet-3 209 624 250 650 unspecified TOILET
+B-first-toilet-4 1576 624 1618 650 unspecified TOILET
+""",
+    "B-second": """
+B-307 249,1022 331,1022 331,1114 290,1114 249,1073 girls TOILET Female
+B-306 1578,1022 1661,1022 1661,1073 1620,1114 1578,1114 unspecified TOILET
+B-second-toilet-1 249 751 300 775 unspecified TOILET
+B-second-toilet-2 1608 752 1661 775 unspecified TOILET
+B-second-toilet-3 994 1080 1022 1114 unspecified TOILET
+B-second-toilet-4 1090 1080 1111 1114 unspecified TOILET
+""",
+    "B-basement": """
+B-basement-male 230 1037 315 1158 boys ROOM FOR MALE
+B-basement-female 1561 1037 1649 1158 girls ROOM FEMALE
+""",
+    "C-first": """
+C-first-toilet 413 920 450 960 unspecified TOILET
+""",
+    "D-ground": """
+D-toilet 170 1030 258 1108 unspecified TOILET
+""",
+    "E-ground": """
+E-toilet 170 600 258 680 unspecified TOILET
+""",
+    "F-first": """
+F-first-toilet-1 542 242 575 282 unspecified TOILET
+F-first-toilet-2 680 242 712 282 unspecified TOILET
+F-first-toilet-3 1364 973 1402 1020 unspecified TOILET
+""",
+    "F-second": """
+F-second-toilet 1370 957 1408 1004 unspecified TOILET
+""",
+    "F-ground": """
+F-ground-toilet-1 282 393 523 445 unspecified TOILET
+F-ground-toilet-2 282 445 523 496 unspecified TOILET
+F-ground-toilet-3 465 1050 530 1147 unspecified TOILET
+F-ground-toilet-4 1506 640 1555 700 unspecified TOILET
+""",
+    "G-first": """
+G-first-toilet-1 773,420 806,403 831,451 800,466 unspecified TOILET
+G-first-toilet-2 290,490 318,477 332,508 304,521 unspecified TOILET
+G-first-toilet-3 681 550 728 595 girls Ladies
+G-first-toilet-4 773 550 820 595 girls Ladies
+G-first-toilet-5 1227 775 1250 826 boys TOILET GENTS
+G-first-toilet-6 1291 775 1319 826 boys TOILET GENTS
+G-first-toilet-7 727 914 755 960 unspecified TOILET
+G-first-toilet-8 953 1049 1000 1097 unspecified TOILET
+""",
+    "G-ground": """
+G-ground-toilet-0 415,549 431,541 448,577 432,585 unspecified Toilet
+G-ground-toilet-2 1291 793 1333 880 boys GENTS TOILET
+G-ground-toilet-3 1333 793 1376 880 boys GENTS TOILET
+""",
+    "G-second": """
+G-second-toilet-1 728,447 757,435 777,474 748,489 unspecified toilet
+G-second-toilet-2 222,540 248,526 264,560 238,574 unspecified TOILET
+G-second-toilet-3 633 601 681 646 girls Ladies
+G-second-toilet-4 725 601 773 646 girls Ladies
+G-302 1203 828 1237 900 unspecified TOILET
+G-303 1237 828 1271 900 unspecified TOILET
+G-second-toilet-5 1183 828 1203 869 unspecified TOILET
+""",
+    "G-third": """
+G-third-toilet-1 839 485 884 519 unspecified toilet
+G-third-toilet-2 335,550 363,536 379,570 351,584 unspecified toilet
+G-third-toilet-3 748 610 795 656 boys Gents Toilet
+G-third-toilet-4 839 610 884 656 boys Gents Toilet
+""",
+    "H-basement": """
+H-basement-toilet 736 889 775 938 unspecified TOILET
+H-basement-wc 1142 1070 1177 1099 unspecified W/C
+""",
+    "H-basement-1": """
+H-basement-1-toilet-1 158 699 190 740 unspecified TOILET
+H-basement-1-toilet-2 158 1000 190 1045 unspecified TOILET
+H-basement-1-toilet-3 480 1132 520 1235 boys TOILET GENTS
+H-basement-1-wc-1 520 1132 550 1157 boys W/C
+H-basement-1-wc-2 520 1157 550 1181 boys W/C
+H-basement-1-wc-3 520 1181 550 1205 boys W/C
+H-basement-1-wc-4 520 1205 550 1235 boys W/C
+H-basement-1-toilet-4 1043 850 1075 889 unspecified TOILET
+H-basement-1-toilet-5 1043 749 1075 775 girls LADIESTOILET
+H-basement-1-toilet-6 1043 775 1075 800 unspecified TOILET
+""",
+    "H-ground": """
+H-ground-toilet 1030 511 1059 570 unspecified TOILET
+H-ground-wc-1 485 941 512 963 unspecified W/C
+H-ground-wc-2 485 965 512 988 unspecified W/C
+""",
+    "K-ground": """
+K-toilet 840 450 905 535 unspecified Toilet
+""",
+}

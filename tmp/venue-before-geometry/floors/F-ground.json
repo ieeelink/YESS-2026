@@ -1,0 +1,358 @@
+{
+  "id": "F-ground",
+  "block": "F",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    650
+  ],
+  "rooms": [
+    {
+      "id": "F-003",
+      "label": "F-003",
+      "type": "room",
+      "box": [
+        20,
+        80,
+        130,
+        230
+      ],
+      "door": [
+        150,
+        252.5
+      ],
+      "corridor": "F-ground:west",
+      "confirmed": true
+    },
+    {
+      "id": "F-002",
+      "label": "F-002",
+      "type": "room",
+      "box": [
+        220,
+        360,
+        320,
+        190
+      ],
+      "door": [
+        460.0,
+        360
+      ],
+      "corridor": "F-ground:canteen",
+      "confirmed": true
+    }
+  ],
+  "toilets": [
+    {
+      "id": "F-ground-toilet-1",
+      "label": "Toilet",
+      "type": "facility",
+      "box": [
+        20,
+        20,
+        130,
+        30
+      ],
+      "door": [
+        150,
+        42.5
+      ],
+      "corridor": "F-ground:west",
+      "confirmed": true,
+      "facility": "toilet"
+    },
+    {
+      "id": "F-ground-toilet-2",
+      "label": "Toilet",
+      "type": "facility",
+      "box": [
+        20,
+        50,
+        130,
+        30
+      ],
+      "door": [
+        150,
+        72.5
+      ],
+      "corridor": "F-ground:west",
+      "confirmed": true,
+      "facility": "toilet"
+    },
+    {
+      "id": "F-ground-toilet-3",
+      "label": "Toilet",
+      "type": "facility",
+      "box": [
+        140,
+        470,
+        40,
+        80
+      ],
+      "door": [
+        180,
+        530.0
+      ],
+      "corridor": "F-ground:wash",
+      "confirmed": true,
+      "facility": "toilet"
+    },
+    {
+      "id": "F-ground-toilet-4",
+      "label": "Toilet",
+      "type": "facility",
+      "box": [905, 245, 35, 65],
+      "door": [931.25, 310],
+      "corridor": "F-ground:dining",
+      "confirmed": false,
+      "facility": "toilet"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "F-001",
+      "label": "F-001",
+      "type": "facility",
+      "box": [
+        220,
+        20,
+        550,
+        290
+      ],
+      "door": [
+        632.5,
+        310
+      ],
+      "corridor": "F-ground:dining",
+      "confirmed": true,
+      "hallName": "Canteen",
+      "aliases": [
+        "Canteen"
+      ],
+      "facility": "canteen"
+    },
+    {
+      "id": "F-dining-hall",
+      "label": "Dining Hall",
+      "type": "hall",
+      "box": [
+        620,
+        360,
+        320,
+        190
+      ],
+      "door": [
+        860.0,
+        360
+      ],
+      "corridor": "F-ground:dining",
+      "confirmed": true,
+      "facility": "canteen"
+    }
+  ],
+  "corridors": [
+    {
+      "id": "F-ground:west",
+      "box": [
+        150,
+        20,
+        30,
+        340
+      ],
+      "spine": [
+        [
+          165.0,
+          20
+        ],
+        [
+          165.0,
+          360
+        ]
+      ],
+      "label": "Passage"
+    },
+    {
+      "id": "F-ground:canteen",
+      "box": [
+        180,
+        310,
+        440,
+        50
+      ],
+      "spine": [
+        [
+          180,
+          335.0
+        ],
+        [
+          620,
+          335.0
+        ]
+      ],
+      "label": "Canteen passage"
+    },
+    {
+      "id": "F-ground:dining",
+      "box": [
+        620,
+        310,
+        320,
+        50
+      ],
+      "spine": [
+        [
+          620,
+          335.0
+        ],
+        [
+          940,
+          335.0
+        ]
+      ],
+      "label": "Passage"
+    },
+    {
+      "id": "F-ground:entry",
+      "box": [
+        540,
+        360,
+        80,
+        235
+      ],
+      "spine": [
+        [
+          580.0,
+          360
+        ],
+        [
+          580.0,
+          595
+        ]
+      ],
+      "label": "Entry"
+    },
+    {
+      "id": "F-ground:wash",
+      "box": [
+        180,
+        360,
+        40,
+        235
+      ],
+      "spine": [
+        [
+          200.0,
+          360
+        ],
+        [
+          200.0,
+          595
+        ]
+      ],
+      "label": "Passage"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "F-ground:stair:auditorium-entry",
+      "shaft": "auditorium-entry",
+      "box": [440, 595, 80, 35],
+      "point": [480, 595]
+    },
+    {
+      "id": "F-ground:stair:central",
+      "shaft": "central",
+      "box": [
+        440,
+        360,
+        100,
+        190
+      ],
+      "point": [
+        540,
+        455
+      ],
+      "corridor": "F-ground:entry"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "F-ground:entry:main",
+      "point": [
+        580,
+        595
+      ],
+      "corridor": "F-ground:entry",
+      "label": "Canteen entry",
+      "confirmed": true
+    },
+    {
+      "id": "F-ground:entry:dining",
+      "point": [
+        780,
+        360
+      ],
+      "corridor": "F-ground:dining",
+      "label": "Dining Hall entry",
+      "confirmed": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "F-ground:west",
+      "b": "F-ground:canteen",
+      "point": [
+        180,
+        335
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-ground:canteen",
+      "b": "F-ground:dining",
+      "point": [
+        620,
+        335
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-ground:canteen",
+      "b": "F-ground:entry",
+      "point": [
+        580,
+        360
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-ground:canteen",
+      "b": "F-ground:wash",
+      "point": [
+        200,
+        360
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "F-ground:stair:auditorium-entry",
+      "to": "F-first:stair:auditorium-entry",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "F-ground:stair:central",
+      "to": "F-first:stair:north",
+      "type": "stair",
+      "confirmed": false
+    }
+  ],
+  "areas": [],
+  "labels": []
+}

@@ -1,0 +1,642 @@
+{
+  "id": "C-first",
+  "block": "C",
+  "label": "First Floor",
+  "level": 1,
+  "viewBox": [
+    0,
+    0,
+    5470,
+    2390
+  ],
+  "rooms": [
+    {
+      "id": "C-204",
+      "label": "C-204",
+      "type": "lab",
+      "aliases": [
+        "Networking Lab"
+      ],
+      "box": [
+        86,
+        1202,
+        1156,
+        1154
+      ],
+      "planBox": [
+        86,
+        1202,
+        1156,
+        1154
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          86,
+          1202
+        ],
+        [
+          754,
+          1202
+        ],
+        [
+          754,
+          1439
+        ],
+        [
+          986,
+          1589
+        ],
+        [
+          1242,
+          1589
+        ],
+        [
+          1242,
+          2356
+        ],
+        [
+          991,
+          2356
+        ],
+        [
+          616,
+          2281
+        ],
+        [
+          340,
+          2143
+        ],
+        [
+          188,
+          1922
+        ],
+        [
+          86,
+          1626
+        ]
+      ],
+      "sourceLabel": "C-204",
+      "printedLabel": "C-204",
+      "door": [
+        1114.0,
+        1589.0
+      ],
+      "corridor": "C-first:service-access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Networking Lab",
+      "labelPoint": [
+        583,
+        1855
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "C-itms",
+      "label": "ITMS",
+      "type": "facility",
+      "box": [
+        1242,
+        820,
+        350,
+        769
+      ],
+      "planBox": [
+        1242,
+        820,
+        350,
+        769
+      ],
+      "source": "plan",
+      "sourceLabel": "ITMS",
+      "printedLabel": "ITMS",
+      "door": [
+        1417.0,
+        820.0
+      ],
+      "corridor": "C-first:hallway",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        1416,
+        1095
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "C-203",
+      "label": "C-203",
+      "type": "lab",
+      "aliases": [
+        "Software Lab-3"
+      ],
+      "box": [
+        1592,
+        820,
+        1148,
+        1536
+      ],
+      "planBox": [
+        1592,
+        820,
+        1148,
+        1536
+      ],
+      "source": "plan",
+      "sourceLabel": "C-203",
+      "printedLabel": "C-203",
+      "door": [
+        2166.0,
+        820.0
+      ],
+      "corridor": "C-first:hallway",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Software Lab-3",
+      "labelPoint": [
+        2204,
+        1683
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "C-202",
+      "label": "C-202",
+      "type": "lab",
+      "aliases": [
+        "Software Lab-2"
+      ],
+      "box": [
+        2740,
+        820,
+        1176,
+        1536
+      ],
+      "planBox": [
+        2740,
+        820,
+        1176,
+        1536
+      ],
+      "source": "plan",
+      "sourceLabel": "C-202",
+      "printedLabel": "C-202",
+      "door": [
+        3328.0,
+        820.0
+      ],
+      "corridor": "C-first:hallway",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Software Lab-2",
+      "labelPoint": [
+        3285,
+        1604
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "C-201",
+      "label": "C-201",
+      "type": "lab",
+      "aliases": [
+        "Software Lab-1"
+      ],
+      "box": [
+        3916,
+        820,
+        1149,
+        1536
+      ],
+      "planBox": [
+        3916,
+        820,
+        1149,
+        1536
+      ],
+      "source": "plan",
+      "sourceLabel": "C-201",
+      "printedLabel": "C-201",
+      "door": [
+        4099.84,
+        820.0
+      ],
+      "corridor": "C-first:hallway",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Software Lab-1",
+      "labelPoint": [
+        4409,
+        1690
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "C-first:hallway",
+      "label": "Hallway",
+      "box": [
+        1242,
+        488,
+        3040,
+        332
+      ],
+      "planBox": [
+        1242,
+        488,
+        3040,
+        332
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1242,
+          654
+        ],
+        [
+          4282,
+          654
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "C-first:passage",
+      "label": "Passage",
+      "box": [
+        764,
+        231,
+        838,
+        607
+      ],
+      "planBox": [
+        764,
+        231,
+        838,
+        607
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          764,
+          534
+        ],
+        [
+          1602,
+          534
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "C-first:service-access",
+      "label": "Service access",
+      "box": [
+        837,
+        838,
+        405,
+        751
+      ],
+      "planBox": [
+        837,
+        838,
+        405,
+        751
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1039,
+          838
+        ],
+        [
+          1039,
+          1589
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "C-first:stair:west:access",
+      "label": "Stair landing",
+      "box": [
+        87,
+        222,
+        677,
+        616
+      ],
+      "planBox": [
+        87,
+        222,
+        677,
+        616
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          87,
+          530.0
+        ],
+        [
+          764,
+          530.0
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "C-first:stair:east:access",
+      "label": "Stair landing",
+      "box": [
+        4275,
+        104,
+        790,
+        716
+      ],
+      "planBox": [
+        4275,
+        104,
+        790,
+        716
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          4275,
+          462.0
+        ],
+        [
+          5065,
+          462.0
+        ]
+      ],
+      "hidden": true
+    }
+  ],
+  "stairs": [
+    {
+      "id": "C-first:stair:west",
+      "shaft": "west",
+      "box": [
+        87,
+        222,
+        677,
+        616
+      ],
+      "planBox": [
+        87,
+        222,
+        677,
+        616
+      ],
+      "source": "plan",
+      "point": [
+        425,
+        530
+      ],
+      "corridor": "C-first:stair:west:access"
+    },
+    {
+      "id": "C-first:stair:east",
+      "shaft": "east",
+      "box": [
+        4275,
+        104,
+        790,
+        716
+      ],
+      "planBox": [
+        4275,
+        104,
+        790,
+        716
+      ],
+      "source": "plan",
+      "point": [
+        4670,
+        462
+      ],
+      "corridor": "C-first:stair:east:access"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "C-first:entry:h-passage",
+      "point": [
+        1183,
+        534
+      ],
+      "corridor": "C-first:passage",
+      "label": "Passage to H Block",
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "C-first:stair:west",
+      "to": "C-second:stair:west",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "C-first:stair:east",
+      "to": "C-second:stair:east",
+      "type": "stair",
+      "confirmed": true
+    }
+  ],
+  "areas": [
+    {
+      "id": "C-first:area:dining",
+      "label": "DINING",
+      "box": [
+        281,
+        838,
+        119,
+        364
+      ],
+      "planBox": [
+        281,
+        838,
+        119,
+        364
+      ],
+      "source": "plan",
+      "kind": "room",
+      "labelPoint": [
+        325,
+        953
+      ],
+      "labelAngle": 90.0
+    },
+    {
+      "id": "C-first:area:store",
+      "label": "STORE",
+      "box": [
+        400,
+        838,
+        439,
+        219
+      ],
+      "planBox": [
+        400,
+        838,
+        439,
+        219
+      ],
+      "source": "plan",
+      "kind": "room",
+      "labelPoint": [
+        674,
+        956
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "C-first:area:server",
+      "label": "SERVER",
+      "box": [
+        1242,
+        1589,
+        350,
+        767
+      ],
+      "planBox": [
+        1242,
+        1589,
+        350,
+        767
+      ],
+      "source": "plan",
+      "kind": "room",
+      "labelPoint": [
+        1404,
+        1843
+      ],
+      "labelAngle": -90.0
+    }
+  ],
+  "labels": [
+    {
+      "label": "HALLWAY",
+      "point": [
+        2784,
+        642
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "PASSAGE",
+      "point": [
+        1336,
+        398
+      ],
+      "angle": -90.0,
+      "source": "plan"
+    },
+    {
+      "label": "UPS",
+      "point": [
+        1399,
+        2151
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "NETWORKING LAB",
+      "point": [
+        694,
+        1762
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "SOFTWARE LAB-3",
+      "point": [
+        2343,
+        1832
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "SOFTWARE LAB-2",
+      "point": [
+        3424,
+        1753
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "SOFTWARE LAB-1",
+      "point": [
+        4573,
+        1454
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "C-first:hallway",
+      "b": "C-first:passage",
+      "point": [
+        1422,
+        654
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "C-first:hallway",
+      "b": "C-first:stair:east:access",
+      "point": [
+        4278,
+        654
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "C-first:passage",
+      "b": "C-first:service-access",
+      "point": [
+        1040,
+        838
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "C-first:passage",
+      "b": "C-first:stair:west:access",
+      "point": [
+        764,
+        636
+      ],
+      "confirmed": true
+    }
+  ],
+  "planSource": {
+    "page": 5,
+    "cropPixels": [
+      1946,
+      3696,
+      7416,
+      6086
+    ],
+    "dpi": 200
+  }
+}

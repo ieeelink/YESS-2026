@@ -1,0 +1,510 @@
+{
+  "id": "F-first",
+  "block": "F",
+  "label": "First Floor",
+  "level": 1,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    850
+  ],
+  "rooms": [
+    {
+      "id": "F-green-room-west",
+      "label": "Green Room",
+      "type": "facility",
+      "box": [
+        30,
+        20,
+        175,
+        65
+      ],
+      "door": [
+        161.25,
+        85
+      ],
+      "corridor": "F-first:backstage",
+      "confirmed": true
+    },
+    {
+      "id": "F-green-room-east",
+      "label": "Green Room",
+      "type": "facility",
+      "box": [
+        290,
+        20,
+        175,
+        65
+      ],
+      "door": [
+        421.25,
+        85
+      ],
+      "corridor": "F-first:backstage",
+      "confirmed": true
+    },
+    {
+      "id": "F-100",
+      "label": "F-100",
+      "type": "hall",
+      "box": [
+        20,
+        115,
+        450,
+        620
+      ],
+      "door": [
+        357.5,
+        735
+      ],
+      "corridor": "F-first:south",
+      "confirmed": true,
+      "hallName": "Olympia Main Auditorium",
+      "aliases": [
+        "Olympia",
+        "Main Auditorium"
+      ]
+    },
+    {
+      "id": "F-109",
+      "label": "F-109",
+      "type": "room",
+      "box": [
+        565,
+        115,
+        80,
+        95
+      ],
+      "door": [
+        625.0,
+        210
+      ],
+      "corridor": "F-first:north",
+      "confirmed": true
+    },
+    {
+      "id": "F-108A",
+      "label": "F-108A",
+      "type": "room",
+      "box": [
+        745,
+        115,
+        95,
+        95
+      ],
+      "door": [
+        816.25,
+        210
+      ],
+      "corridor": "F-first:north",
+      "confirmed": true
+    },
+    {
+      "id": "F-108",
+      "label": "F-108",
+      "type": "room",
+      "box": [
+        840,
+        115,
+        90,
+        95
+      ],
+      "door": [
+        907.5,
+        210
+      ],
+      "corridor": "F-first:north",
+      "confirmed": true
+    },
+    {
+      "id": "F-107",
+      "label": "F-107",
+      "type": "room",
+      "box": [
+        930,
+        115,
+        95,
+        95
+      ],
+      "door": [
+        1001.25,
+        210
+      ],
+      "corridor": "F-first:north",
+      "confirmed": true
+    },
+    {
+      "id": "F-106",
+      "label": "F-106",
+      "type": "room",
+      "box": [
+        1025,
+        115,
+        110,
+        95
+      ],
+      "door": [
+        1107.5,
+        210
+      ],
+      "corridor": "F-first:north",
+      "confirmed": true
+    },
+    {
+      "id": "F-105",
+      "label": "F-105",
+      "type": "room",
+      "box": [
+        980,
+        255,
+        155,
+        165
+      ],
+      "door": [
+        980,
+        378.75
+      ],
+      "corridor": "F-first:east",
+      "confirmed": true
+    },
+    {
+      "id": "F-104",
+      "label": "F-104",
+      "type": "room",
+      "box": [
+        980,
+        490,
+        155,
+        130
+      ],
+      "door": [
+        980,
+        587.5
+      ],
+      "corridor": "F-first:east",
+      "confirmed": true
+    },
+    {
+      "id": "F-103",
+      "label": "F-103",
+      "type": "room",
+      "box": [
+        980,
+        620,
+        155,
+        115
+      ],
+      "door": [
+        980,
+        706.25
+      ],
+      "corridor": "F-first:east",
+      "confirmed": true
+    },
+    {
+      "id": "F-101",
+      "label": "F-101",
+      "type": "room",
+      "box": [
+        675,
+        665,
+        150,
+        70
+      ],
+      "door": [
+        787.5,
+        735
+      ],
+      "corridor": "F-first:south",
+      "confirmed": true
+    },
+    {
+      "id": "F-102",
+      "label": "F-102",
+      "type": "room",
+      "box": [
+        825,
+        665,
+        105,
+        70
+      ],
+      "door": [
+        903.75,
+        735
+      ],
+      "corridor": "F-first:south",
+      "confirmed": true
+    }
+  ],
+  "toilets": [],
+  "facilities": [
+    {
+      "id": "F-registration",
+      "label": "Registration Desk",
+      "type": "facility",
+      "box": [
+        535,
+        665,
+        140,
+        70
+      ],
+      "door": [
+        640.0,
+        735
+      ],
+      "corridor": "F-first:south",
+      "confirmed": true,
+      "aliases": [
+        "Registration"
+      ],
+      "facility": "registration"
+    }
+  ],
+  "corridors": [
+    {
+      "id": "F-first:north",
+      "box": [
+        470,
+        210,
+        665,
+        45
+      ],
+      "spine": [
+        [
+          470,
+          232.5
+        ],
+        [
+          1135,
+          232.5
+        ]
+      ],
+      "label": "Passage"
+    },
+    {
+      "id": "F-first:west",
+      "box": [
+        470,
+        115,
+        65,
+        620
+      ],
+      "spine": [
+        [
+          502.5,
+          115
+        ],
+        [
+          502.5,
+          735
+        ]
+      ],
+      "label": "Balcony"
+    },
+    {
+      "id": "F-first:east",
+      "box": [
+        930,
+        255,
+        50,
+        480
+      ],
+      "spine": [
+        [
+          955.0,
+          255
+        ],
+        [
+          955.0,
+          735
+        ]
+      ],
+      "label": "Passage"
+    },
+    {
+      "id": "F-first:south",
+      "box": [
+        20,
+        735,
+        960,
+        45
+      ],
+      "spine": [
+        [
+          20,
+          757.5
+        ],
+        [
+          980,
+          757.5
+        ]
+      ],
+      "label": "Entry passage"
+    },
+    {
+      "id": "F-first:backstage",
+      "box": [
+        20,
+        85,
+        515,
+        30
+      ],
+      "spine": [
+        [
+          20,
+          100.0
+        ],
+        [
+          535,
+          100.0
+        ]
+      ],
+      "label": "Backstage passage"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "F-first:stair:auditorium-entry",
+      "shaft": "auditorium-entry",
+      "box": [205, 780, 80, 35],
+      "point": [245, 780],
+      "corridor": "F-first:south"
+    },
+    {
+      "id": "F-first:stair:north",
+      "shaft": "north",
+      "box": [
+        645,
+        115,
+        100,
+        95
+      ],
+      "point": [
+        695,
+        210
+      ],
+      "corridor": "F-first:north"
+    },
+    {
+      "id": "F-first:stair:east",
+      "shaft": "east",
+      "box": [
+        980,
+        420,
+        155,
+        70
+      ],
+      "point": [
+        980,
+        455
+      ],
+      "corridor": "F-first:east"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "F-first:entry:main",
+      "point": [
+        245,
+        780
+      ],
+      "corridor": "F-first:south",
+      "label": "Main Auditorium entrance",
+      "confirmed": true
+    },
+    {
+      "id": "F-first:entry:registration",
+      "point": [
+        605,
+        780
+      ],
+      "corridor": "F-first:south",
+      "label": "Registration entry",
+      "confirmed": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "F-first:north",
+      "b": "F-first:west",
+      "point": [
+        502,
+        255
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:north",
+      "b": "F-first:east",
+      "point": [
+        955,
+        255
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:west",
+      "b": "F-first:south",
+      "point": [
+        502,
+        735
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:east",
+      "b": "F-first:south",
+      "point": [
+        955,
+        735
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:backstage",
+      "b": "F-first:west",
+      "point": [
+        502.5,
+        115
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "F-first:stair:north",
+      "to": "F-second:stair:north",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "F-first:stair:east",
+      "to": "F-second:stair:east",
+      "type": "stair",
+      "confirmed": true
+    }
+  ],
+  "areas": [
+    {
+      "label": "Canteen below",
+      "box": [
+        555,
+        275,
+        350,
+        365
+      ],
+      "kind": "open"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Stage",
+      "point": [
+        245,
+        140
+      ]
+    }
+  ]
+}

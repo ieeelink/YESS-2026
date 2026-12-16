@@ -6,499 +6,1334 @@
   "viewBox": [
     0,
     0,
-    1200,
-    590
+    7096,
+    3942
   ],
   "rooms": [
     {
       "id": "B-213",
       "label": "B-213",
       "type": "room",
-      "rect": [
-        140,
-        100,
-        90,
-        105
+      "box": [
+        94,
+        989,
+        671,
+        654
       ],
+      "planBox": [
+        94,
+        989,
+        671,
+        654
+      ],
+      "source": "plan",
+      "sourceLabel": "B-213",
+      "printedLabel": "B-213",
       "door": [
-        230,
-        152
+        765.0,
+        1643.0
       ],
-      "corridorId": "B-first-west-verandah"
+      "corridor": "B-first:west-lobby",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        441,
+        1346
+      ],
+      "labelAngle": 0.0
     },
     {
       "id": "B-211",
       "label": "B-211",
       "type": "room",
-      "rect": [
-        140,
-        205,
-        90,
-        95
+      "box": [
+        89,
+        1765,
+        453,
+        549
       ],
+      "planBox": [
+        89,
+        1765,
+        453,
+        549
+      ],
+      "source": "plan",
+      "sourceLabel": "B-211",
+      "printedLabel": "B-211",
       "door": [
-        230,
-        252
+        542.0,
+        2039.5
       ],
-      "corridorId": "B-first-west-verandah"
-    },
-    {
-      "id": "B-209",
-      "label": "B-209",
-      "type": "room",
-      "rect": [
-        140,
-        300,
-        90,
-        105
+      "corridor": "B-first:west-lobby",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        218,
+        2051
       ],
-      "door": [
-        230,
-        352
-      ],
-      "corridorId": "B-first-west-verandah"
+      "labelAngle": 0.0
     },
     {
       "id": "B-215(a)",
       "label": "B-215(a)",
       "type": "room",
-      "rect": [
-        272,
-        205,
-        76,
-        42
+      "box": [
+        989,
+        1646,
+        337,
+        229
       ],
+      "planBox": [
+        989,
+        1646,
+        337,
+        229
+      ],
+      "source": "plan",
+      "sourceLabel": "B-215(a)",
+      "printedLabel": "B-215(a)",
       "door": [
-        272,
-        226
+        989,
+        1734
       ],
-      "corridorId": "B-first-west-verandah"
+      "corridor": "B-first:west",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        1153,
+        1776
+      ],
+      "labelAngle": 0.0
     },
     {
       "id": "B-215",
       "label": "B-215",
       "type": "room",
-      "rect": [
-        272,
-        247,
-        76,
-        53
+      "box": [
+        989,
+        1875,
+        337,
+        441
       ],
+      "planBox": [
+        989,
+        1875,
+        337,
+        441
+      ],
+      "source": "plan",
+      "sourceLabel": "B-215",
+      "printedLabel": "B-215",
       "door": [
-        272,
-        273
+        989,
+        2188
       ],
-      "corridorId": "B-first-west-verandah"
+      "corridor": "B-first:west",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        1197,
+        2052
+      ],
+      "labelAngle": 0.0
     },
     {
       "id": "B-217",
       "label": "B-217",
       "type": "room",
-      "rect": [
-        272,
-        300,
-        76,
-        105
+      "box": [
+        989,
+        2316,
+        785,
+        690
       ],
+      "planBox": [
+        989,
+        2316,
+        785,
+        690
+      ],
+      "source": "plan",
+      "sourceLabel": "B-217",
+      "printedLabel": "B-217",
       "door": [
-        272,
-        352
+        1381.5,
+        3006.0
       ],
-      "corridorId": "B-first-west-verandah"
+      "corridor": "B-first:south",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        1413,
+        2687
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "B-209",
+      "label": "B-209",
+      "type": "room",
+      "box": [
+        91,
+        2314,
+        674,
+        688
+      ],
+      "planBox": [
+        91,
+        2314,
+        674,
+        688
+      ],
+      "source": "plan",
+      "sourceLabel": "B-209",
+      "printedLabel": "B-209",
+      "door": [
+        765,
+        2860
+      ],
+      "corridor": "B-first:west",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        447,
+        2689
+      ],
+      "labelAngle": 0.0
     },
     {
       "id": "B-212",
       "label": "B-212",
       "type": "room",
-      "rect": [
-        970,
-        100,
-        90,
-        105
+      "box": [
+        6350,
+        989,
+        688,
+        654
       ],
+      "planBox": [
+        6350,
+        989,
+        688,
+        654
+      ],
+      "source": "plan",
+      "sourceLabel": "B-212",
+      "printedLabel": "B-212",
       "door": [
-        970,
-        152
+        6350,
+        1545
       ],
-      "corridorId": "B-first-east-verandah"
-    },
-    {
-      "id": "B-210",
-      "label": "B-210",
-      "type": "room",
-      "rect": [
-        970,
-        205,
-        90,
-        95
+      "corridor": "B-first:east",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        6674,
+        1338
       ],
-      "door": [
-        970,
-        252
-      ],
-      "corridorId": "B-first-east-verandah"
-    },
-    {
-      "id": "B-208",
-      "label": "B-208",
-      "type": "room",
-      "rect": [
-        970,
-        300,
-        90,
-        105
-      ],
-      "door": [
-        970,
-        352
-      ],
-      "corridorId": "B-first-east-verandah"
+      "labelAngle": 0.0
     },
     {
       "id": "B-214(a)",
       "label": "B-214(a)",
       "type": "room",
-      "rect": [
-        852,
-        205,
-        76,
-        42
+      "box": [
+        5787,
+        1643,
+        353,
+        230
       ],
+      "planBox": [
+        5787,
+        1643,
+        353,
+        230
+      ],
+      "source": "plan",
+      "sourceLabel": "B-214(a)",
+      "printedLabel": "B-214(a)",
       "door": [
-        928,
-        226
+        6140,
+        1771
       ],
-      "corridorId": "B-first-east-verandah"
+      "corridor": "B-first:east",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        6053,
+        1781
+      ],
+      "labelAngle": 0.0
     },
     {
       "id": "B-214",
       "label": "B-214",
       "type": "room",
-      "rect": [
-        852,
-        247,
-        76,
-        53
+      "box": [
+        5787,
+        1873,
+        353,
+        441
       ],
+      "planBox": [
+        5787,
+        1873,
+        353,
+        441
+      ],
+      "source": "plan",
+      "sourceLabel": "B-214",
+      "printedLabel": "B-214",
       "door": [
-        928,
-        273
+        6140,
+        2188
       ],
-      "corridorId": "B-first-east-verandah"
+      "corridor": "B-first:east",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        6022,
+        2083
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "B-210",
+      "label": "B-210",
+      "type": "room",
+      "box": [
+        6573,
+        1765,
+        465,
+        549
+      ],
+      "planBox": [
+        6573,
+        1765,
+        465,
+        549
+      ],
+      "source": "plan",
+      "sourceLabel": "B-210",
+      "printedLabel": "B-210",
+      "door": [
+        6573.0,
+        2039.5
+      ],
+      "corridor": "B-first:east-lobby",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        6761,
+        2057
+      ],
+      "labelAngle": 0.0
     },
     {
       "id": "B-216",
       "label": "B-216",
       "type": "room",
-      "rect": [
-        852,
-        300,
-        76,
-        105
+      "box": [
+        5346,
+        2314,
+        794,
+        688
       ],
+      "planBox": [
+        5346,
+        2314,
+        794,
+        688
+      ],
+      "source": "plan",
+      "sourceLabel": "B-216",
+      "printedLabel": "B-216",
       "door": [
-        928,
-        352
+        6140,
+        2419
       ],
-      "corridorId": "B-first-east-verandah"
+      "corridor": "B-first:east",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        5685,
+        2617
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "B-208",
+      "label": "B-208",
+      "type": "room",
+      "box": [
+        6365,
+        2314,
+        673,
+        683
+      ],
+      "planBox": [
+        6365,
+        2314,
+        673,
+        683
+      ],
+      "source": "plan",
+      "sourceLabel": "B-208",
+      "printedLabel": "B-208",
+      "door": [
+        6365.0,
+        2314.0
+      ],
+      "corridor": "B-first:east-lobby",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        6634,
+        2657
+      ],
+      "labelAngle": 0.0
     },
     {
       "id": "B-205(a)",
       "label": "B-205(a)",
       "type": "room",
-      "rect": [
-        230,
-        445,
-        83,
-        105
+      "box": [
+        765,
+        3226,
+        661,
+        672
       ],
+      "planBox": [
+        765,
+        3226,
+        661,
+        672
+      ],
+      "source": "plan",
+      "sourceLabel": "B-205(a)",
+      "printedLabel": "B-205(a)",
       "door": [
-        271,
-        445
+        877,
+        3226
       ],
-      "corridorId": "B-first-south-verandah"
+      "corridor": "B-first:south",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        1165,
+        3554
+      ],
+      "labelAngle": 0.0
     },
     {
       "id": "B-205",
       "label": "B-205",
       "type": "room",
-      "rect": [
-        313,
-        445,
-        87,
-        105
+      "box": [
+        1426,
+        3226,
+        670,
+        672
       ],
+      "planBox": [
+        1426,
+        3226,
+        670,
+        672
+      ],
+      "source": "plan",
+      "sourceLabel": "B-205",
+      "printedLabel": "B-205",
       "door": [
-        356,
-        445
+        1967,
+        3226
       ],
-      "corridorId": "B-first-south-verandah"
+      "corridor": "B-first:south",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        1752,
+        3597
+      ],
+      "labelAngle": 0.0
     },
     {
       "id": "B-203",
       "label": "B-203",
       "type": "room",
-      "rect": [
-        400,
-        445,
-        85,
-        105
+      "box": [
+        2096,
+        3226,
+        672,
+        672
       ],
+      "planBox": [
+        2096,
+        3226,
+        672,
+        672
+      ],
+      "source": "plan",
+      "sourceLabel": "B-203",
+      "printedLabel": "B-203",
       "door": [
-        442,
-        445
+        2234,
+        3226
       ],
-      "corridorId": "B-first-south-verandah"
+      "corridor": "B-first:south",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        2416,
+        3597
+      ],
+      "labelAngle": 0.0
     },
     {
       "id": "B-201",
       "label": "B-201",
       "type": "room",
-      "rect": [
-        485,
-        445,
-        60,
-        105
+      "box": [
+        2768,
+        3226,
+        448,
+        448
       ],
+      "planBox": [
+        2768,
+        3226,
+        448,
+        448
+      ],
+      "source": "plan",
+      "sourceLabel": "B-201",
+      "printedLabel": "B-201",
       "door": [
-        515,
-        445
+        3106,
+        3226
       ],
-      "corridorId": "B-first-south-verandah"
+      "corridor": "B-first:south",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        3130,
+        3174
+      ],
+      "labelAngle": 0.0
     },
     {
       "id": "B-200",
       "label": "B-200",
       "type": "room",
-      "rect": [
-        590,
-        445,
-        50,
-        105
+      "box": [
+        3505.0,
+        3226.0,
+        392.0,
+        448.0
       ],
+      "planBox": [
+        3505.0,
+        3226.0,
+        392.0,
+        448.0
+      ],
+      "source": "plan",
+      "sourceLabel": "B-200",
+      "printedLabel": "B-200",
       "door": [
-        615,
-        445
+        3554,
+        3226
       ],
-      "corridorId": "B-first-south-verandah"
+      "corridor": "B-first:south",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        3635,
+        3370
+      ],
+      "labelAngle": 0.0,
+      "planPoints": [
+        [
+          3897.0,
+          3226.0
+        ],
+        [
+          3505.0,
+          3226.0
+        ],
+        [
+          3505.0,
+          3674.0
+        ],
+        [
+          3765.0,
+          3674.0
+        ],
+        [
+          3765.0,
+          3499.0
+        ],
+        [
+          3897.0,
+          3499.0
+        ]
+      ]
     },
     {
       "id": "B-200(a)",
       "label": "B-200(a)",
       "type": "room",
-      "rect": [
-        640,
-        445,
-        45,
-        105
+      "box": [
+        3897.0,
+        3226.0,
+        431.0,
+        448.0
       ],
+      "planBox": [
+        3897.0,
+        3226.0,
+        431.0,
+        448.0
+      ],
+      "source": "plan",
+      "sourceLabel": "B-200(a)",
+      "printedLabel": "B-200(a)",
       "door": [
-        662,
-        445
+        3965,
+        3226
       ],
-      "corridorId": "B-first-south-verandah"
+      "corridor": "B-first:south",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        4162,
+        3392
+      ],
+      "labelAngle": 0.0,
+      "planPoints": [
+        [
+          4328.0,
+          3226.0
+        ],
+        [
+          3897.0,
+          3226.0
+        ],
+        [
+          3897.0,
+          3674.0
+        ],
+        [
+          4224.0,
+          3669.0
+        ],
+        [
+          4224.0,
+          3499.0
+        ],
+        [
+          4328.0,
+          3499.0
+        ]
+      ]
     },
     {
       "id": "B-202",
       "label": "B-202",
       "type": "room",
-      "rect": [
-        685,
-        445,
-        85,
-        105
+      "box": [
+        4328,
+        3226,
+        711,
+        671
       ],
+      "planBox": [
+        4328,
+        3226,
+        711,
+        671
+      ],
+      "source": "plan",
+      "sourceLabel": "B-202",
+      "printedLabel": "B-202",
       "door": [
-        727,
-        445
+        4884,
+        3226
       ],
-      "corridorId": "B-first-south-verandah"
+      "corridor": "B-first:south",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        4648,
+        3531
+      ],
+      "labelAngle": 0.0
     },
     {
       "id": "B-204",
       "label": "B-204",
       "type": "room",
-      "rect": [
-        770,
-        445,
-        200,
-        105
+      "box": [
+        5039,
+        3226,
+        1326,
+        671
       ],
+      "planBox": [
+        5039,
+        3226,
+        1326,
+        671
+      ],
+      "source": "plan",
+      "sourceLabel": "B-204",
+      "printedLabel": "B-204",
       "door": [
-        870,
-        445
+        5152,
+        3226
       ],
-      "corridorId": "B-first-south-verandah"
+      "corridor": "B-first:south",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        5725,
+        3538
+      ],
+      "labelAngle": 0.0
     }
   ],
-  "facilities": [
-    {
-      "id": "B-207",
-      "label": "B-207",
-      "type": "facility",
-      "rect": [
-        140,
-        445,
-        45,
-        65
-      ],
-      "door": [
-        162,
-        445
-      ],
-      "corridorId": "B-first-south-verandah",
-      "aliases": [
-        "Toilet"
-      ],
-      "facility": "toilet"
-    },
-    {
-      "id": "B-206",
-      "label": "B-206",
-      "type": "facility",
-      "rect": [
-        1015,
-        445,
-        45,
-        65
-      ],
-      "door": [
-        1037,
-        445
-      ],
-      "corridorId": "B-first-south-verandah",
-      "aliases": [
-        "Toilet"
-      ],
-      "facility": "toilet"
-    }
-  ],
+  "toilets": [],
+  "facilities": [],
   "corridors": [
     {
-      "id": "B-first-west-verandah",
-      "label": "West verandah",
-      "rect": [
-        230,
-        100,
-        42,
-        345
-      ]
+      "id": "B-first:west",
+      "label": "West",
+      "box": [
+        765,
+        753,
+        224,
+        2253
+      ],
+      "planBox": [
+        765,
+        753,
+        224,
+        2253
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          877,
+          753
+        ],
+        [
+          877,
+          3006
+        ]
+      ],
+      "hidden": false
     },
     {
-      "id": "B-first-east-verandah",
-      "label": "East verandah",
-      "rect": [
-        928,
-        100,
-        42,
-        345
-      ]
+      "id": "B-first:west-lobby",
+      "label": "West lobby",
+      "box": [
+        542,
+        1643,
+        447,
+        671
+      ],
+      "planBox": [
+        542,
+        1643,
+        447,
+        671
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          765,
+          1643
+        ],
+        [
+          765,
+          2314
+        ]
+      ],
+      "hidden": false
     },
     {
-      "id": "B-first-south-verandah",
-      "label": "South verandah",
-      "rect": [
-        140,
-        405,
-        920,
-        40
-      ]
+      "id": "B-first:east",
+      "label": "East",
+      "box": [
+        6140,
+        756,
+        210,
+        2250
+      ],
+      "planBox": [
+        6140,
+        756,
+        210,
+        2250
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          6245,
+          756
+        ],
+        [
+          6245,
+          3006
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "B-first:east-lobby",
+      "label": "East lobby",
+      "box": [
+        6140,
+        1643,
+        433,
+        671
+      ],
+      "planBox": [
+        6140,
+        1643,
+        433,
+        671
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          6356,
+          1643
+        ],
+        [
+          6356,
+          2314
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "B-first:south",
+      "label": "South",
+      "box": [
+        91,
+        3002,
+        6947,
+        224
+      ],
+      "planBox": [
+        91,
+        3002,
+        6947,
+        224
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          91,
+          3114
+        ],
+        [
+          7038,
+          3114
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "B-first:stair:north-west:access",
+      "label": "Stair landing",
+      "box": [
+        301,
+        748,
+        458,
+        241
+      ],
+      "planBox": [
+        301,
+        748,
+        458,
+        241
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          301,
+          868.5
+        ],
+        [
+          759,
+          868.5
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "B-first:stair:north-east:access",
+      "label": "Stair landing",
+      "box": [
+        6357,
+        748,
+        482,
+        241
+      ],
+      "planBox": [
+        6357,
+        748,
+        482,
+        241
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          6357,
+          868.5
+        ],
+        [
+          6839,
+          868.5
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "B-first:stair:south-west:access",
+      "label": "Stair landing",
+      "box": [
+        477,
+        3223,
+        288,
+        448
+      ],
+      "planBox": [
+        477,
+        3223,
+        288,
+        448
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          621.0,
+          3223
+        ],
+        [
+          621.0,
+          3671
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "B-first:stair:centre:access",
+      "label": "Stair landing",
+      "box": [
+        3216,
+        3223,
+        289,
+        446
+      ],
+      "planBox": [
+        3216,
+        3223,
+        289,
+        446
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          3360.5,
+          3223
+        ],
+        [
+          3360.5,
+          3669
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "B-first:stair:south-east:access",
+      "label": "Stair landing",
+      "box": [
+        6365,
+        3223,
+        272,
+        448
+      ],
+      "planBox": [
+        6365,
+        3223,
+        272,
+        448
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          6501.0,
+          3223
+        ],
+        [
+          6501.0,
+          3671
+        ]
+      ],
+      "hidden": true
     }
   ],
   "stairs": [
     {
-      "id": "B-first-north-west-stair",
+      "id": "B-first:stair:north-west",
       "shaft": "north-west",
-      "rect": [
-        180,
-        55,
-        92,
-        45
+      "box": [
+        301,
+        748,
+        458,
+        241
       ],
-      "landing": [
-        251,
-        100
+      "planBox": [
+        301,
+        748,
+        458,
+        241
       ],
-      "corridorId": "B-first-west-verandah"
+      "source": "plan",
+      "point": [
+        530,
+        868
+      ],
+      "corridor": "B-first:stair:north-west:access"
     },
     {
-      "id": "B-first-north-east-stair",
+      "id": "B-first:stair:north-east",
       "shaft": "north-east",
-      "rect": [
-        928,
-        55,
-        92,
-        45
+      "box": [
+        6357,
+        748,
+        482,
+        241
       ],
-      "landing": [
-        949,
-        100
+      "planBox": [
+        6357,
+        748,
+        482,
+        241
       ],
-      "corridorId": "B-first-east-verandah"
+      "source": "plan",
+      "point": [
+        6598,
+        868
+      ],
+      "corridor": "B-first:stair:north-east:access"
     },
     {
-      "id": "B-first-south-west-stair",
+      "id": "B-first:stair:south-west",
       "shaft": "south-west",
-      "rect": [
-        185,
-        445,
-        45,
-        75
+      "box": [
+        477,
+        3223,
+        288,
+        448
       ],
-      "landing": [
-        207,
-        445
+      "planBox": [
+        477,
+        3223,
+        288,
+        448
       ],
-      "corridorId": "B-first-south-verandah"
+      "source": "plan",
+      "point": [
+        621,
+        3447
+      ],
+      "corridor": "B-first:stair:south-west:access"
     },
     {
-      "id": "B-first-centre-stair",
+      "id": "B-first:stair:centre",
       "shaft": "centre",
-      "rect": [
-        545,
-        445,
-        45,
-        75
+      "box": [
+        3216,
+        3223,
+        289,
+        446
       ],
-      "landing": [
-        567,
-        445
+      "planBox": [
+        3216,
+        3223,
+        289,
+        446
       ],
-      "corridorId": "B-first-south-verandah"
+      "source": "plan",
+      "point": [
+        3360,
+        3446
+      ],
+      "corridor": "B-first:stair:centre:access"
     },
     {
-      "id": "B-first-south-east-stair",
+      "id": "B-first:stair:south-east",
       "shaft": "south-east",
-      "rect": [
-        970,
-        445,
-        45,
-        75
+      "box": [
+        6365,
+        3223,
+        272,
+        448
       ],
-      "landing": [
-        992,
-        445
+      "planBox": [
+        6365,
+        3223,
+        272,
+        448
       ],
-      "corridorId": "B-first-south-verandah"
+      "source": "plan",
+      "point": [
+        6501,
+        3447
+      ],
+      "corridor": "B-first:stair:south-east:access"
     }
   ],
   "lifts": [
     {
-      "id": "B-first-north-east-lift",
+      "id": "B-first:lift:north-east-lift",
       "shaft": "north-east-lift",
-      "rect": [
-        885,
-        55,
-        43,
-        45
+      "box": [
+        5845,
+        748,
+        288,
+        183
       ],
-      "landing": [
-        928,
-        100
+      "planBox": [
+        5845,
+        748,
+        288,
+        183
       ],
-      "corridorId": "B-first-east-verandah",
-      "label": "Lift"
+      "source": "plan",
+      "point": [
+        6245,
+        839
+      ],
+      "corridor": "B-first:east"
     }
   ],
-  "entrances": []
+  "entries": [],
+  "connections": [
+    {
+      "to": "B-second:stair:north-west",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-first:stair:north-west"
+    },
+    {
+      "to": "B-second:stair:north-east",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-first:stair:north-east"
+    },
+    {
+      "to": "B-second:stair:south-west",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-first:stair:south-west"
+    },
+    {
+      "to": "B-second:stair:centre",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-first:stair:centre"
+    },
+    {
+      "to": "B-second:stair:south-east",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-first:stair:south-east"
+    },
+    {
+      "to": "B-second:lift:north-east-lift",
+      "type": "lift",
+      "confirmed": true,
+      "from": "B-first:lift:north-east-lift"
+    }
+  ],
+  "areas": [
+    {
+      "id": "B-first:area:terrace",
+      "label": "TERRACE",
+      "box": [
+        3141,
+        2486,
+        830,
+        506
+      ],
+      "planBox": [
+        3141,
+        2486,
+        830,
+        506
+      ],
+      "source": "plan",
+      "kind": "open",
+      "labelPoint": [
+        3489,
+        2752
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "labels": [
+    {
+      "label": "VERANDAH",
+      "point": [
+        886,
+        1031
+      ],
+      "angle": -90.0,
+      "source": "plan"
+    },
+    {
+      "label": "Lobby",
+      "point": [
+        742,
+        2014
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "VERANDAH",
+      "point": [
+        6225,
+        1031
+      ],
+      "angle": -90.0,
+      "source": "plan"
+    },
+    {
+      "label": "Lobby",
+      "point": [
+        6366,
+        2014
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "VERANDAH",
+      "point": [
+        4718,
+        3105
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "VERANDAH",
+      "point": [
+        1877,
+        3106
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    }
+  ],
+  "joins": [
+    {
+      "a": "B-first:west",
+      "b": "B-first:west-lobby",
+      "point": [
+        877,
+        1978
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "B-first:east",
+      "b": "B-first:east-lobby",
+      "point": [
+        6210,
+        1978
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "B-first:east",
+      "b": "B-first:south",
+      "point": [
+        6245,
+        3004
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "B-first:east",
+      "b": "B-first:stair:north-east:access",
+      "point": [
+        6354,
+        756
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "B-first:south",
+      "b": "B-first:west",
+      "point": [
+        877,
+        3004
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "B-first:south",
+      "b": "B-first:stair:south-west:access",
+      "point": [
+        621,
+        3224
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "B-first:south",
+      "b": "B-first:stair:centre:access",
+      "point": [
+        3360,
+        3224
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "B-first:south",
+      "b": "B-first:stair:south-east:access",
+      "point": [
+        6501,
+        3224
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "B-first:stair:north-west:access",
+      "b": "B-first:west",
+      "point": [
+        762,
+        753
+      ],
+      "confirmed": true
+    }
+  ],
+  "planSource": {
+    "page": 2,
+    "cropPixels": [
+      936,
+      1429,
+      8032,
+      5371
+    ],
+    "dpi": 200
+  }
 }

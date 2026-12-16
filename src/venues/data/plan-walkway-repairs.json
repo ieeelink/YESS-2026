@@ -1,0 +1,68 @@
+{
+  "[\"A-ground\",\"door:A-105A2\",\"junction:A-ground:annex-east:8325,703\"]": null,
+  "[\"A-ground\",\"door:A-ground-accessible\",\"door:A-109\"]": null,
+  "[\"A-ground\",\"junction:A-ground:annex:8014,840\",\"junction:A-ground:annex-east:8014,703\"]": null,
+  "[\"A-ground\",\"junction:A-ground:annex:8021,840\",\"junction:A-ground:stair:annex:access:8092.5,756\"]": null,
+  "[\"A-ground\",\"junction:A-ground:annex-east:8164,703\",\"junction:A-ground:annex-east:8325,703\"]": null,
+  "[\"A-ground\",\"junction:A-ground:annex-east:8325,703\",\"junction:A-ground:annex-east:8721,703\"]": null,
+  "[\"A-ground\",\"junction:A-ground:annex:7779,840\",\"junction:A-ground:annex:8014,840\"]": null,
+  "[\"A-ground\",\"junction:A-ground:annex:8014,840\",\"junction:A-ground:annex:8021,840\"]": null,
+  "[\"B-basement\",\"door:B-A-002\",\"junction:B-basement:lobby:3501,448\"]": null,
+  "[\"B-basement\",\"B-basement:stair:centre\",\"junction:B-basement:stair:centre:access:3362.5,570\"]": null,
+  "[\"B-basement\",\"junction:B-basement:lobby:3501,572\",\"junction:B-basement:stair:centre:access:3362.5,572\"]": null,
+  "[\"B-basement\",\"junction:B-basement:lobby:3501,342\",\"junction:B-basement:lobby:3501,448\"]": null,
+  "[\"B-basement\",\"junction:B-basement:lobby:3501,448\",\"junction:B-basement:lobby:3501,572\"]": null,
+  "[\"B-basement\",\"junction:B-basement:stair:centre:access:3362.5,570\",\"junction:B-basement:stair:centre:access:3362.5,572\"]": null,
+  "[\"B-first\",\"door:B-first-toilet-1\",\"door:B-200(a)\"]": null,
+  "[\"B-ground\",\"door:B-ground-toilet-3\",\"door:B-103\"]": null,
+  "[\"B-second\",\"junction:B-second:east:6260,1870\",\"junction:B-second:east-lobby:6373,1870\"]": null,
+  "[\"B-second\",\"junction:B-second:east-lobby:6373,1870\",\"junction:B-second:east-lobby:6373,1888\"]": null,
+  "[\"F-first\",\"door:F-105\",\"junction:F-first:north:4630,1269\"]": null,
+  "[\"F-first\",\"junction:F-first:south:4435,3771\",\"junction:F-first:south-east:4442,3882\"]": [
+    [
+      4442,
+      3847
+    ]
+  ],
+  "[\"F-first\",\"junction:F-first:north:4276.5,1269\",\"junction:F-first:north:4630,1269\"]": null,
+  "[\"F-first\",\"junction:F-first:north:4630,1269\",\"junction:F-first:north:5009,1269\"]": null,
+  "[\"F-ground\",\"door:F-ground-toilet-1\",\"door:F-001\"]": null,
+  "[\"F-second\",\"door:F-208\",\"junction:F-second:north:4569,833\"]": null,
+  "[\"F-second\",\"junction:F-second:north:4266,833\",\"junction:F-second:north:4569,833\"]": null,
+  "[\"G-first\",\"door:G-first-toilet-8\",\"door:G-203\"]": null,
+  "[\"G-ground\",\"junction:G-ground:stair:wing:access:81.12,1143.448\",\"junction:G-ground:stair:wing:access:233.306,1343.768\"]": [
+    [
+      129,
+      1253
+    ]
+  ],
+  "[\"G-second\",\"door:G-second-toilet-2\",\"junction:G-second:stair:wing:access:74.5,1192.5\"]": null,
+  "[\"G-second\",\"G-second:stair:wing\",\"junction:G-second:stair:wing:access:227.869,1399.097\"]": null,
+  "[\"G-second\",\"junction:G-second:stair:wing:access:74.5,1192.5\",\"junction:G-second:stair:wing:access:227.869,1399.097\"]": null,
+  "[\"G-second\",\"junction:G-second:stair:wing:access:227.869,1399.097\",\"junction:G-second:stair:wing:access:401.928,1633.565\"]": null,
+  "[\"G-third\",\"G-third:stair:wing\",\"junction:G-third:stair:wing:access:184.093,1388.951\"]": null,
+  "[\"G-third\",\"junction:G-third:stair:wing:access:74,1182.5\",\"junction:G-third:stair:wing:access:184.093,1388.951\"]": null,
+  "[\"G-third\",\"junction:G-third:stair:wing:access:184.093,1388.951\",\"junction:G-third:stair:wing:access:324.667,1652.562\"]": null,
+  "[\"H-ground\",\"junction:H-ground:entry-lobby:1861,2374\",\"junction:H-ground:lower-access:1686,2375\"]": [
+    [
+      1819,
+      2374
+    ]
+  ],
+  "[\"H-ground\",\"junction:H-ground:lower-access:1686,2375\",\"junction:H-ground:stair:west:access:1985,2374\"]": [
+    [
+      1819,
+      2374
+    ]
+  ],
+  "[\"H-ground\",\"junction:H-ground:east-access:7120,1240\",\"junction:H-ground:east-access:7392,1240\"]": [
+    [
+      7120,
+      1279
+    ],
+    [
+      7392,
+      1279
+    ]
+  ]
+}

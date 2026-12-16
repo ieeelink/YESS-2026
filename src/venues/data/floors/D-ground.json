@@ -1,0 +1,442 @@
+{
+  "id": "D-ground",
+  "block": "D",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    7909,
+    1749
+  ],
+  "rooms": [
+    {
+      "id": "D-welding",
+      "label": "Welding",
+      "type": "facility",
+      "box": [
+        61,
+        26,
+        836,
+        1293
+      ],
+      "planBox": [
+        61,
+        26,
+        836,
+        1293
+      ],
+      "source": "plan",
+      "sourceLabel": "WELDING",
+      "printedLabel": "WELDING",
+      "door": [
+        897.0,
+        1319.0
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        684,
+        695
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "D-smithy",
+      "label": "Smithy",
+      "type": "facility",
+      "box": [
+        897,
+        26,
+        858,
+        1293
+      ],
+      "planBox": [
+        897,
+        26,
+        858,
+        1293
+      ],
+      "source": "plan",
+      "sourceLabel": "SMITHY",
+      "printedLabel": "SMITHY",
+      "door": [
+        1755.0,
+        1319.0
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        1095,
+        695
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "D-foundry",
+      "label": "Foundry",
+      "type": "facility",
+      "box": [
+        1755,
+        26,
+        837,
+        1293
+      ],
+      "planBox": [
+        1755,
+        26,
+        837,
+        1293
+      ],
+      "source": "plan",
+      "sourceLabel": "FOUNTRY",
+      "printedLabel": "FOUNTRY",
+      "door": [
+        2592.0,
+        1319.0
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        2392,
+        698
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "D-carpentry",
+      "label": "Carpentry",
+      "type": "facility",
+      "box": [
+        2592,
+        26,
+        835,
+        1293
+      ],
+      "planBox": [
+        2592,
+        26,
+        835,
+        1293
+      ],
+      "source": "plan",
+      "sourceLabel": "CARPENTRY",
+      "printedLabel": "CARPENTRY",
+      "door": [
+        3427.0,
+        1319.0
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        3148,
+        697
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "D-staff",
+      "label": "Staff",
+      "type": "facility",
+      "box": [
+        3427,
+        480,
+        859,
+        839
+      ],
+      "planBox": [
+        3427,
+        480,
+        859,
+        839
+      ],
+      "source": "plan",
+      "sourceLabel": "STAFF",
+      "printedLabel": "STAFF",
+      "door": [
+        4286.0,
+        1319.0
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        3673,
+        713
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "D-superintendent",
+      "label": "Workshop Superintendent",
+      "type": "room",
+      "box": [
+        3427,
+        26,
+        859,
+        454
+      ],
+      "planBox": [
+        3427,
+        26,
+        859,
+        454
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          3427,
+          26
+        ],
+        [
+          4113,
+          26
+        ],
+        [
+          4113,
+          320
+        ],
+        [
+          4286,
+          320
+        ],
+        [
+          4286,
+          480
+        ],
+        [
+          3427,
+          480
+        ]
+      ],
+      "sourceLabel": "Workshop Superintendent",
+      "printedLabel": "Workshop Superintendent",
+      "door": [
+        4286.0,
+        475.2
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        3770,
+        220
+      ],
+      "labelAngle": 0.0,
+      "accessRoom": "D-staff"
+    },
+    {
+      "id": "D-fittings",
+      "label": "Fittings",
+      "type": "facility",
+      "box": [
+        4286,
+        26,
+        839,
+        1293
+      ],
+      "planBox": [
+        4286,
+        26,
+        839,
+        1293
+      ],
+      "source": "plan",
+      "sourceLabel": "FITTINGS",
+      "printedLabel": "FITTINGS",
+      "door": [
+        5125.0,
+        1319.0
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        4922,
+        646
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "D-sheet-metal",
+      "label": "Sheet Metal",
+      "type": "facility",
+      "box": [
+        5125,
+        26,
+        448,
+        1293
+      ],
+      "planBox": [
+        5125,
+        26,
+        448,
+        1293
+      ],
+      "source": "plan",
+      "sourceLabel": "SHEET METAL",
+      "printedLabel": "SHEET METAL",
+      "door": [
+        5573.0,
+        1319.0
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        5368,
+        601
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "D-store",
+      "label": "Store",
+      "type": "facility",
+      "box": [
+        5573,
+        26,
+        407,
+        1293
+      ],
+      "planBox": [
+        5573,
+        26,
+        407,
+        1293
+      ],
+      "source": "plan",
+      "sourceLabel": "STORE",
+      "printedLabel": "STORE",
+      "door": [
+        5980.0,
+        1319.0
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        5779,
+        694
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "D-07",
+      "label": "D-07",
+      "type": "lab",
+      "box": [
+        5980,
+        26,
+        1726,
+        1293
+      ],
+      "planBox": [
+        5980,
+        26,
+        1726,
+        1293
+      ],
+      "source": "plan",
+      "sourceLabel": "D-07",
+      "printedLabel": "D-07",
+      "door": [
+        7706.0,
+        1319.0
+      ],
+      "corridor": "D-ground:passage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Electrical Workshop",
+      "labelPoint": [
+        6808,
+        460
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "D-ground:passage",
+      "label": "Passage",
+      "box": [
+        50,
+        1319,
+        7656,
+        370
+      ],
+      "planBox": [
+        50,
+        1319,
+        7656,
+        370
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          50,
+          1504
+        ],
+        [
+          7706,
+          1504
+        ]
+      ],
+      "hidden": false
+    }
+  ],
+  "stairs": [],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "D-ground:entry:ramp",
+      "point": [
+        3878,
+        1504
+      ],
+      "corridor": "D-ground:passage",
+      "label": "Ramp entry",
+      "confirmed": true
+    }
+  ],
+  "connections": [],
+  "areas": [],
+  "labels": [
+    {
+      "label": "PASSAGE",
+      "point": [
+        4292,
+        1477
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "ELECTRICAL WORKSHOP",
+      "point": [
+        6810,
+        714
+      ],
+      "angle": 0,
+      "source": "plan",
+      "secondary": true
+    }
+  ],
+  "joins": [],
+  "planSource": {
+    "page": 6,
+    "cropPixels": [
+      788,
+      3770,
+      8697,
+      5519
+    ],
+    "dpi": 200
+  }
+}

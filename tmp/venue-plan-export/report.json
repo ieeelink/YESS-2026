@@ -1,0 +1,1165 @@
+{
+  "issues": [
+    "E-ground: E-superintendent is 506px from the nearest walking surface",
+    "D-ground: D-superintendent is 839px from the nearest walking surface",
+    "F-ground: F-kitchen is 1255px from the nearest walking surface",
+    "F-ground: F-pantry is 622px from the nearest walking surface",
+    "F-ground: F-store is 906px from the nearest walking surface",
+    "F-ground: F-work-area is 1832px from the nearest walking surface",
+    "F-ground: F-room is 1510px from the nearest walking surface",
+    "G-ground: G-105 is 339px from the nearest walking surface",
+    "G-second: G-second-toilet-1 is 47px from the nearest walking surface",
+    "G-second: G-302 is 93px from the nearest walking surface"
+  ],
+  "guessedDoors": [
+    [
+      "A-second",
+      "A-second-cooler",
+      "wall midpoint"
+    ],
+    [
+      "A-second",
+      "A-second-toilet-1",
+      "wall midpoint"
+    ],
+    [
+      "A-second",
+      "A-second-toilet-3",
+      "wall midpoint"
+    ],
+    [
+      "A-ground",
+      "A-106",
+      "wall midpoint"
+    ],
+    [
+      "A-ground",
+      "A-104",
+      "wall midpoint"
+    ],
+    [
+      "A-ground",
+      "A-104-2",
+      "wall midpoint"
+    ],
+    [
+      "A-ground",
+      "A-102",
+      "wall midpoint"
+    ],
+    [
+      "A-ground",
+      "A-107",
+      "wall midpoint"
+    ],
+    [
+      "A-ground",
+      "A-109",
+      "wall midpoint"
+    ],
+    [
+      "A-ground",
+      "A-101A",
+      "wall midpoint"
+    ],
+    [
+      "A-ground",
+      "A-106A",
+      "wall midpoint"
+    ],
+    [
+      "A-ground",
+      "A-ground-toilet-1",
+      "wall midpoint"
+    ],
+    [
+      "A-ground",
+      "A-ground-toilet-2",
+      "wall midpoint"
+    ],
+    [
+      "A-ground",
+      "A-ground-toilet-3",
+      "wall midpoint"
+    ],
+    [
+      "A-ground",
+      "A-ground-accessible",
+      "wall midpoint"
+    ],
+    [
+      "A-ground",
+      "A-ground-toilet-4",
+      "wall midpoint"
+    ],
+    [
+      "B-first",
+      "B-213",
+      "wall midpoint"
+    ],
+    [
+      "B-first",
+      "B-211",
+      "wall midpoint"
+    ],
+    [
+      "B-first",
+      "B-217",
+      "wall midpoint"
+    ],
+    [
+      "B-first",
+      "B-210",
+      "wall midpoint"
+    ],
+    [
+      "B-first",
+      "B-208",
+      "wall midpoint"
+    ],
+    [
+      "B-first",
+      "B-first-toilet-1",
+      "wall midpoint"
+    ],
+    [
+      "B-first",
+      "B-first-toilet-2",
+      "wall midpoint"
+    ],
+    [
+      "B-first",
+      "B-first-toilet-3",
+      "wall midpoint"
+    ],
+    [
+      "B-first",
+      "B-first-toilet-4",
+      "wall midpoint"
+    ],
+    [
+      "B-second",
+      "B-311(a)",
+      "wall midpoint"
+    ],
+    [
+      "B-second",
+      "B-311",
+      "wall midpoint"
+    ],
+    [
+      "B-second",
+      "B-315",
+      "wall midpoint"
+    ],
+    [
+      "B-second",
+      "B-315-2",
+      "wall midpoint"
+    ],
+    [
+      "B-second",
+      "B-317",
+      "wall midpoint"
+    ],
+    [
+      "B-second",
+      "B-305",
+      "wall midpoint"
+    ],
+    [
+      "B-second",
+      "B-300",
+      "wall midpoint"
+    ],
+    [
+      "B-second",
+      "B-second-toilet-1",
+      "wall midpoint"
+    ],
+    [
+      "B-second",
+      "B-second-toilet-2",
+      "wall midpoint"
+    ],
+    [
+      "B-second",
+      "B-second-toilet-3",
+      "wall midpoint"
+    ],
+    [
+      "B-second",
+      "B-second-toilet-4",
+      "wall midpoint"
+    ],
+    [
+      "B-ground",
+      "B-113",
+      "wall midpoint"
+    ],
+    [
+      "B-ground",
+      "B-117",
+      "wall midpoint"
+    ],
+    [
+      "B-ground",
+      "B-109",
+      "wall midpoint"
+    ],
+    [
+      "B-ground",
+      "B-112",
+      "wall midpoint"
+    ],
+    [
+      "B-ground",
+      "B-108",
+      "wall midpoint"
+    ],
+    [
+      "B-ground",
+      "B-ground-toilet-1",
+      "wall midpoint"
+    ],
+    [
+      "B-ground",
+      "B-ground-toilet-3",
+      "wall midpoint"
+    ],
+    [
+      "B-basement",
+      "B-A-004",
+      "wall midpoint"
+    ],
+    [
+      "B-basement",
+      "B-basement-iedc",
+      "wall midpoint"
+    ],
+    [
+      "B-basement",
+      "B-basement-male",
+      "wall midpoint"
+    ],
+    [
+      "B-basement",
+      "B-basement-female",
+      "wall midpoint"
+    ],
+    [
+      "C-first",
+      "C-204",
+      "wall midpoint"
+    ],
+    [
+      "C-first",
+      "C-itms",
+      "wall midpoint"
+    ],
+    [
+      "C-first",
+      "C-203",
+      "wall midpoint"
+    ],
+    [
+      "C-first",
+      "C-202",
+      "wall midpoint"
+    ],
+    [
+      "C-first",
+      "C-201",
+      "wall midpoint"
+    ],
+    [
+      "C-first",
+      "C-first-toilet",
+      "wall midpoint"
+    ],
+    [
+      "E-ground",
+      "E-power-systems-lab",
+      "wall midpoint"
+    ],
+    [
+      "E-ground",
+      "E-digital-lab",
+      "wall midpoint"
+    ],
+    [
+      "E-ground",
+      "E-staff",
+      "wall midpoint"
+    ],
+    [
+      "E-ground",
+      "E-superintendent",
+      "wall midpoint"
+    ],
+    [
+      "E-ground",
+      "E-store",
+      "wall midpoint"
+    ],
+    [
+      "E-ground",
+      "E-drives-lab",
+      "wall midpoint"
+    ],
+    [
+      "E-ground",
+      "E-11",
+      "wall midpoint"
+    ],
+    [
+      "E-ground",
+      "E-toilet",
+      "wall midpoint"
+    ],
+    [
+      "D-ground",
+      "D-welding",
+      "wall midpoint"
+    ],
+    [
+      "D-ground",
+      "D-smithy",
+      "wall midpoint"
+    ],
+    [
+      "D-ground",
+      "D-foundry",
+      "wall midpoint"
+    ],
+    [
+      "D-ground",
+      "D-carpentry",
+      "wall midpoint"
+    ],
+    [
+      "D-ground",
+      "D-staff",
+      "wall midpoint"
+    ],
+    [
+      "D-ground",
+      "D-superintendent",
+      "wall midpoint"
+    ],
+    [
+      "D-ground",
+      "D-fittings",
+      "wall midpoint"
+    ],
+    [
+      "D-ground",
+      "D-sheet-metal",
+      "wall midpoint"
+    ],
+    [
+      "D-ground",
+      "D-store",
+      "wall midpoint"
+    ],
+    [
+      "D-ground",
+      "D-07",
+      "wall midpoint"
+    ],
+    [
+      "D-ground",
+      "D-toilet",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-green-room-west",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-green-room-east",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-100",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-109",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-108A",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-108",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-107",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-106",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-105",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-104",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-103",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-102",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-101",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-registration",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-first-toilet-1",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-first-toilet-2",
+      "wall midpoint"
+    ],
+    [
+      "F-first",
+      "F-first-toilet-3",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-211",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-210",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-209",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-208",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-207",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-206",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-205",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-204",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-201",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-202",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-203",
+      "wall midpoint"
+    ],
+    [
+      "F-second",
+      "F-second-toilet",
+      "wall midpoint"
+    ],
+    [
+      "F-ground",
+      "F-003",
+      "wall midpoint"
+    ],
+    [
+      "F-ground",
+      "F-kitchen",
+      "wall midpoint"
+    ],
+    [
+      "F-ground",
+      "F-pantry",
+      "wall midpoint"
+    ],
+    [
+      "F-ground",
+      "F-store",
+      "wall midpoint"
+    ],
+    [
+      "F-ground",
+      "F-work-area",
+      "wall midpoint"
+    ],
+    [
+      "F-ground",
+      "F-room",
+      "wall midpoint"
+    ],
+    [
+      "F-ground",
+      "F-001",
+      "wall midpoint"
+    ],
+    [
+      "F-ground",
+      "F-002",
+      "wall midpoint"
+    ],
+    [
+      "F-ground",
+      "F-dining-hall",
+      "wall midpoint"
+    ],
+    [
+      "F-ground",
+      "F-ground-toilet-1",
+      "wall midpoint"
+    ],
+    [
+      "F-ground",
+      "F-ground-toilet-2",
+      "wall midpoint"
+    ],
+    [
+      "F-ground",
+      "F-ground-toilet-3",
+      "wall midpoint"
+    ],
+    [
+      "F-ground",
+      "F-ground-toilet-4",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-214",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-213",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-212",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-211",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-210",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-206",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-205",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-207",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-208",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-201",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-204(b)",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-204(a)",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-203",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-202",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-first-toilet-1",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-first-toilet-2",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-first-toilet-3",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-first-toilet-4",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-first-toilet-5",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-first-toilet-6",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-first-toilet-7",
+      "wall midpoint"
+    ],
+    [
+      "G-first",
+      "G-first-toilet-8",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-106(a)",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-106",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-107",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-107(a)",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-104(a)",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-104(b)",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-101",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-103(a)",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-103",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-102",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-105",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-ground-toilet-0",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-ground-toilet-2",
+      "wall midpoint"
+    ],
+    [
+      "G-ground",
+      "G-ground-toilet-3",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-314",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-313",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-312",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-311",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-310",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-307",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-306",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-308",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-309",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-301",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-305",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-304",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-second-toilet-1",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-second-toilet-2",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-second-toilet-3",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-second-toilet-4",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-302",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-303",
+      "wall midpoint"
+    ],
+    [
+      "G-second",
+      "G-second-toilet-5",
+      "wall midpoint"
+    ],
+    [
+      "G-third",
+      "G-414",
+      "wall midpoint"
+    ],
+    [
+      "G-third",
+      "G-413",
+      "wall midpoint"
+    ],
+    [
+      "G-third",
+      "G-412",
+      "wall midpoint"
+    ],
+    [
+      "G-third",
+      "G-411",
+      "wall midpoint"
+    ],
+    [
+      "G-third",
+      "G-410",
+      "wall midpoint"
+    ],
+    [
+      "G-third",
+      "G-407",
+      "wall midpoint"
+    ],
+    [
+      "G-third",
+      "G-406",
+      "wall midpoint"
+    ],
+    [
+      "G-third",
+      "G-408",
+      "wall midpoint"
+    ],
+    [
+      "G-third",
+      "G-409",
+      "wall midpoint"
+    ],
+    [
+      "G-third",
+      "G-third-toilet-1",
+      "wall midpoint"
+    ],
+    [
+      "G-third",
+      "G-third-toilet-2",
+      "wall midpoint"
+    ],
+    [
+      "G-third",
+      "G-third-toilet-3",
+      "wall midpoint"
+    ],
+    [
+      "G-third",
+      "G-third-toilet-4",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-001",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-001(d)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-001(c)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-001(b)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-001(a)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-002",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-003",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-basement-toilet",
+      "wall midpoint"
+    ],
+    [
+      "H-basement",
+      "H-basement-wc",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-304",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-302(a)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-302(b)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-303",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-301(b)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-301(a)",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-306",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-307",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-308",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-309",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-310",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-311",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-305",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-toilet-1",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-toilet-2",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-toilet-3",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-wc-1",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-wc-2",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-wc-3",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-wc-4",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-toilet-4",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-toilet-5",
+      "wall midpoint"
+    ],
+    [
+      "H-basement-1",
+      "H-basement-1-toilet-6",
+      "wall midpoint"
+    ],
+    [
+      "H-ground",
+      "H-101",
+      "wall midpoint"
+    ],
+    [
+      "H-ground",
+      "H-102",
+      "wall midpoint"
+    ],
+    [
+      "H-ground",
+      "H-103",
+      "wall midpoint"
+    ],
+    [
+      "H-ground",
+      "H-104",
+      "wall midpoint"
+    ],
+    [
+      "H-ground",
+      "H-105",
+      "wall midpoint"
+    ],
+    [
+      "H-ground",
+      "H-C-003",
+      "wall midpoint"
+    ],
+    [
+      "H-ground",
+      "H-C-004",
+      "wall midpoint"
+    ],
+    [
+      "H-ground",
+      "H-ground-toilet",
+      "wall midpoint"
+    ],
+    [
+      "H-ground",
+      "H-ground-wc-1",
+      "wall midpoint"
+    ],
+    [
+      "H-ground",
+      "H-ground-wc-2",
+      "wall midpoint"
+    ],
+    [
+      "K-ground",
+      "K-02",
+      "wall midpoint"
+    ],
+    [
+      "K-ground",
+      "K-toilet",
+      "wall midpoint"
+    ]
+  ],
+  "geometryChanges": [
+    "A-ground: trimmed A-102 at a shared wall",
+    "B-first: trimmed B-200 at a shared wall",
+    "B-first: trimmed B-200(a) at a shared wall",
+    "B-ground: trimmed B-108 at a shared wall",
+    "B-ground: trimmed B-100 at a shared wall",
+    "F-ground: trimmed F-001 at a shared wall",
+    "G-first: trimmed G-214 at a shared wall",
+    "G-first: trimmed G-210 at a shared wall",
+    "G-first: trimmed G-204(b) at a shared wall",
+    "G-first: trimmed G-204(a) at a shared wall",
+    "G-ground: trimmed G-106(a) at a shared wall",
+    "G-second: trimmed G-314 at a shared wall",
+    "G-third: trimmed G-414 at a shared wall",
+    "H-basement-1: trimmed H-304 at a shared wall",
+    "H-basement-1: trimmed H-303 at a shared wall",
+    "H-basement-1: trimmed H-310 at a shared wall",
+    "H-ground: trimmed H-102 at a shared wall"
+  ]
+}

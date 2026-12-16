@@ -1,0 +1,24 @@
+[
+  {
+    "id": "F-second-toilet",
+    "block": "F",
+    "floor": "F-second",
+    "planBox": [
+      4827,
+      3177,
+      197,
+      234
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      4827.0,
+      3294.0
+    ],
+    "corridor": "F-second:south",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "F-204",
+    "nearestRoom": "F-204"
+  }
+]

@@ -1,0 +1,651 @@
+{
+  "id": "F-ground",
+  "block": "F",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    6554,
+    4040
+  ],
+  "rooms": [
+    {
+      "id": "F-003",
+      "label": "F-003",
+      "type": "room",
+      "box": [
+        59,
+        586,
+        1197,
+        2249
+      ],
+      "planBox": [
+        59,
+        586,
+        1197,
+        2249
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          59,
+          586
+        ],
+        [
+          1256,
+          586
+        ],
+        [
+          1256,
+          2262
+        ],
+        [
+          961,
+          2262
+        ],
+        [
+          961,
+          2835
+        ],
+        [
+          59,
+          2835
+        ]
+      ],
+      "sourceLabel": "F-003",
+      "printedLabel": "F-003",
+      "door": [
+        1108.5,
+        2262.0
+      ],
+      "corridor": "F-ground:west",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        748,
+        1486
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-kitchen",
+      "label": "Kitchen",
+      "type": "room",
+      "box": [
+        4623,
+        61,
+        1234,
+        1105
+      ],
+      "planBox": [
+        4623,
+        61,
+        1234,
+        1105
+      ],
+      "source": "plan",
+      "sourceLabel": "KITCHEN",
+      "printedLabel": "KITCHEN",
+      "door": [
+        4623.0,
+        613.5
+      ],
+      "corridor": "F-ground:west",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        5478,
+        723
+      ],
+      "labelAngle": 0.0,
+      "accessRoom": "F-001"
+    },
+    {
+      "id": "F-pantry",
+      "label": "Pantry",
+      "type": "room",
+      "box": [
+        4623,
+        1166,
+        751,
+        596
+      ],
+      "planBox": [
+        4623,
+        1166,
+        751,
+        596
+      ],
+      "source": "plan",
+      "sourceLabel": "PANTRY",
+      "printedLabel": "PANTRY",
+      "door": [
+        4998.5,
+        1166.0
+      ],
+      "corridor": "F-ground:west",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        5148,
+        1407
+      ],
+      "labelAngle": 0.0,
+      "accessRoom": "F-kitchen"
+    },
+    {
+      "id": "F-store",
+      "label": "Store",
+      "type": "room",
+      "box": [
+        5374,
+        1166,
+        483,
+        1157
+      ],
+      "planBox": [
+        5374,
+        1166,
+        483,
+        1157
+      ],
+      "source": "plan",
+      "sourceLabel": "STORE",
+      "printedLabel": "STORE",
+      "door": [
+        5374.0,
+        1466.82
+      ],
+      "corridor": "F-ground:west",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        5598,
+        1663
+      ],
+      "labelAngle": -90.0,
+      "accessRoom": "F-pantry"
+    },
+    {
+      "id": "F-work-area",
+      "label": "Work Area",
+      "type": "room",
+      "box": [
+        5857,
+        61,
+        484,
+        1105
+      ],
+      "planBox": [
+        5857,
+        61,
+        484,
+        1105
+      ],
+      "source": "plan",
+      "sourceLabel": "WORK AREA",
+      "printedLabel": "WORK AREA",
+      "door": [
+        5857.0,
+        613.5
+      ],
+      "corridor": "F-ground:west",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        6067,
+        692
+      ],
+      "labelAngle": -90.0,
+      "accessRoom": "F-kitchen"
+    },
+    {
+      "id": "F-room",
+      "label": "Room",
+      "type": "room",
+      "box": [
+        5857,
+        1166,
+        240,
+        412
+      ],
+      "planBox": [
+        5857,
+        1166,
+        240,
+        412
+      ],
+      "source": "plan",
+      "sourceLabel": "ROOM",
+      "printedLabel": "ROOM",
+      "door": [
+        5857.0,
+        1372.0
+      ],
+      "corridor": "F-ground:west",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        5994,
+        1335
+      ],
+      "labelAngle": 0.0,
+      "accessRoom": "F-store"
+    },
+    {
+      "id": "F-001",
+      "label": "F-001",
+      "type": "facility",
+      "aliases": [
+        "Canteen"
+      ],
+      "facility": "canteen",
+      "box": [
+        1249.0,
+        61.0,
+        4125.0,
+        2203.0
+      ],
+      "planBox": [
+        1249.0,
+        61.0,
+        4125.0,
+        2203.0
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          5374.0,
+          2264.0
+        ],
+        [
+          5374.0,
+          1762.0
+        ],
+        [
+          4623.0,
+          1762.0
+        ],
+        [
+          4623.0,
+          61.0
+        ],
+        [
+          1249.0,
+          61.0
+        ],
+        [
+          1256.0,
+          586.0
+        ],
+        [
+          1256.0,
+          2262.0
+        ]
+      ],
+      "sourceLabel": "F-001",
+      "printedLabel": "F-001",
+      "door": [
+        1256.0,
+        2262.0
+      ],
+      "corridor": "F-ground:west",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Canteen",
+      "labelPoint": [
+        3127,
+        1385
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-002",
+      "label": "F-002",
+      "type": "room",
+      "box": [
+        1273,
+        2582,
+        1122,
+        1197
+      ],
+      "planBox": [
+        1273,
+        2582,
+        1122,
+        1197
+      ],
+      "source": "plan",
+      "sourceLabel": "F-002",
+      "printedLabel": "F-002",
+      "door": [
+        1273.0,
+        2582.0
+      ],
+      "corridor": "F-ground:west",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        1936,
+        3014
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-dining-hall",
+      "label": "Dining Hall",
+      "type": "hall",
+      "facility": "canteen",
+      "box": [
+        3552,
+        2561,
+        2305,
+        1218
+      ],
+      "planBox": [
+        3552,
+        2561,
+        2305,
+        1218
+      ],
+      "source": "plan",
+      "sourceLabel": "DINING HALL",
+      "printedLabel": "DINING HALL",
+      "door": [
+        4082.15,
+        2561.0
+      ],
+      "corridor": "F-ground:dining",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        4769,
+        3089
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "F-ground:west",
+      "label": "West",
+      "box": [
+        961,
+        2262,
+        312,
+        1517
+      ],
+      "planBox": [
+        961,
+        2262,
+        312,
+        1517
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1117,
+          2262
+        ],
+        [
+          1117,
+          3779
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-ground:canteen",
+      "label": "Canteen",
+      "box": [
+        2908,
+        2266,
+        644,
+        1513
+      ],
+      "planBox": [
+        2908,
+        2266,
+        644,
+        1513
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          3230,
+          2266
+        ],
+        [
+          3230,
+          3779
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-ground:dining",
+      "label": "Dining",
+      "box": [
+        3538,
+        2264,
+        1094,
+        297
+      ],
+      "planBox": [
+        3538,
+        2264,
+        1094,
+        297
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          3538,
+          2412
+        ],
+        [
+          4632,
+          2412
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-ground:entry",
+      "label": "Entry",
+      "box": [
+        2908,
+        3779,
+        630,
+        212
+      ],
+      "planBox": [
+        2908,
+        3779,
+        630,
+        212
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2908,
+          3885
+        ],
+        [
+          3538,
+          3885
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-ground:wash",
+      "label": "Wash",
+      "box": [
+        1282,
+        2264,
+        1626,
+        318
+      ],
+      "planBox": [
+        1282,
+        2264,
+        1626,
+        318
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1282,
+          2423
+        ],
+        [
+          2908,
+          2423
+        ]
+      ],
+      "hidden": true
+    }
+  ],
+  "stairs": [
+    {
+      "id": "F-ground:stair:central",
+      "shaft": "central",
+      "box": [
+        2395,
+        2907,
+        479,
+        542
+      ],
+      "planBox": [
+        2395,
+        2907,
+        479,
+        542
+      ],
+      "source": "plan",
+      "point": [
+        3230,
+        3178
+      ],
+      "corridor": "F-ground:canteen"
+    },
+    {
+      "id": "F-ground:stair:auditorium-entry",
+      "shaft": "auditorium-entry",
+      "box": [
+        3203,
+        3991,
+        1,
+        1
+      ],
+      "point": [
+        3203,
+        3885
+      ],
+      "hidden": true,
+      "corridor": "F-ground:entry"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "F-ground:entry:main",
+      "point": [
+        3223,
+        3885
+      ],
+      "corridor": "F-ground:entry",
+      "label": "Canteen entry",
+      "confirmed": true
+    },
+    {
+      "id": "F-ground:entry:dining",
+      "point": [
+        4085,
+        2412
+      ],
+      "corridor": "F-ground:dining",
+      "label": "Dining Hall entry",
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "F-ground:stair:auditorium-entry",
+      "to": "F-first:stair:auditorium-entry",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "F-ground:stair:central",
+      "to": "F-first:stair:north",
+      "type": "stair",
+      "confirmed": false
+    }
+  ],
+  "areas": [],
+  "labels": [
+    {
+      "label": "CANTEEN",
+      "point": [
+        3143,
+        1126
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "F-ground:canteen",
+      "b": "F-ground:dining",
+      "point": [
+        3545,
+        2414
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-ground:canteen",
+      "b": "F-ground:entry",
+      "point": [
+        3066,
+        3779
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-ground:canteen",
+      "b": "F-ground:wash",
+      "point": [
+        2908,
+        2477
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-ground:wash",
+      "b": "F-ground:west",
+      "point": [
+        1278,
+        2264
+      ],
+      "confirmed": true
+    }
+  ],
+  "planSource": {
+    "page": 9,
+    "cropPixels": [
+      1330,
+      1873,
+      7884,
+      5913
+    ],
+    "dpi": 200
+  }
+}

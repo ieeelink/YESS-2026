@@ -1,0 +1,274 @@
+{
+  "id": "B-basement",
+  "block": "B",
+  "label": "Basement",
+  "level": -1,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    300
+  ],
+  "rooms": [
+    {
+      "id": "B-A-004",
+      "label": "A-004",
+      "type": "room",
+      "box": [
+        460,
+        145,
+        55,
+        85
+      ],
+      "door": [
+        501.25,
+        145
+      ],
+      "corridor": "B-basement:lobby",
+      "confirmed": true
+    },
+    {
+      "id": "B-A-005",
+      "label": "A-005",
+      "type": "room",
+      "box": [
+        515,
+        145,
+        65,
+        85
+      ],
+      "door": [
+        563.75,
+        145
+      ],
+      "corridor": "B-basement:lobby",
+      "confirmed": true
+    },
+    {
+      "id": "B-A-002",
+      "label": "A-002",
+      "type": "room",
+      "box": [
+        580,
+        145,
+        120,
+        85
+      ],
+      "door": [
+        670.0,
+        145
+      ],
+      "corridor": "B-basement:lobby",
+      "confirmed": true
+    },
+    {
+      "id": "B-A-003",
+      "label": "A-003",
+      "type": "room",
+      "box": [
+        580,
+        60,
+        120,
+        45
+      ],
+      "door": [
+        670.0,
+        105
+      ],
+      "corridor": "B-basement:lobby",
+      "confirmed": true
+    },
+    {
+      "id": "B-basement-parking",
+      "label": "Parking",
+      "type": "facility",
+      "box": [
+        220,
+        145,
+        240,
+        135
+      ],
+      "door": [
+        400.0,
+        145
+      ],
+      "corridor": "B-basement:parking",
+      "confirmed": true
+    },
+    {
+      "id": "B-basement-iedc",
+      "label": "Innovation and Entrepreneurship Development Centre",
+      "type": "facility",
+      "box": [
+        800,
+        145,
+        150,
+        135
+      ],
+      "door": [
+        912.5,
+        145
+      ],
+      "corridor": "B-basement:iedc",
+      "confirmed": true,
+      "aliases": [
+        "IEDC"
+      ]
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "B-basement:parking",
+      "box": [
+        130,
+        105,
+        330,
+        40
+      ],
+      "spine": [
+        [
+          130,
+          125
+        ],
+        [
+          460,
+          125
+        ]
+      ],
+      "label": "Parking access"
+    },
+    {
+      "id": "B-basement:lobby",
+      "box": [
+        460,
+        105,
+        240,
+        40
+      ],
+      "spine": [
+        [
+          460,
+          125
+        ],
+        [
+          700,
+          125
+        ]
+      ],
+      "label": "Lobby"
+    },
+    {
+      "id": "B-basement:iedc",
+      "box": [
+        700,
+        105,
+        320,
+        40
+      ],
+      "spine": [
+        [
+          700,
+          125
+        ],
+        [
+          1020,
+          125
+        ]
+      ],
+      "label": "IEDC access"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "B-basement:stair:south-west",
+      "shaft": "south-west",
+      "box": [
+        175,
+        145,
+        45,
+        85
+      ],
+      "point": [
+        197,
+        145
+      ],
+      "corridor": "B-basement:parking"
+    },
+    {
+      "id": "B-basement:stair:centre",
+      "shaft": "centre",
+      "box": [
+        515,
+        60,
+        45,
+        45
+      ],
+      "point": [
+        537,
+        105
+      ],
+      "corridor": "B-basement:lobby"
+    },
+    {
+      "id": "B-basement:stair:south-east",
+      "shaft": "south-east",
+      "box": [
+        975,
+        145,
+        45,
+        85
+      ],
+      "point": [
+        997,
+        145
+      ],
+      "corridor": "B-basement:iedc"
+    }
+  ],
+  "lifts": [],
+  "entries": [],
+  "joins": [
+    {
+      "a": "B-basement:parking",
+      "b": "B-basement:lobby",
+      "point": [
+        460,
+        125
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "B-basement:lobby",
+      "b": "B-basement:iedc",
+      "point": [
+        700,
+        125
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "to": "B-ground:stair:south-west",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-basement:stair:south-west"
+    },
+    {
+      "to": "B-ground:stair:centre",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-basement:stair:centre"
+    },
+    {
+      "to": "B-ground:stair:south-east",
+      "type": "stair",
+      "confirmed": true,
+      "from": "B-basement:stair:south-east"
+    }
+  ],
+  "areas": [],
+  "labels": []
+}

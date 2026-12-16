@@ -1,5 +1,6 @@
 import { defineConfig, type Plugin } from "vite";
 import { CONFIG } from "./src/content/config";
+import { watchEvents } from "./scripts/watch-events";
 import { cta, directions, esc, faq, highlights, highlightsCount, marquee, notifyDialog, programme, socials, sponsors } from "./src/render/sections";
 
 /**
@@ -78,6 +79,22 @@ function contentTokens(): Plugin {
 
 export default defineConfig({
   base: "./", // works from any sub-path or subdomain; the domain is never hard-coded
-  plugins: [contentTokens()],
-  build: { target: "es2019", assetsInlineLimit: 0, chunkSizeWarningLimit: 200 }, // the logo and marks always ship as files, never inlined
+  plugins: [contentTokens(), watchEvents()],
+  server: {
+    fs: { deny: [".env", ".env.*", "*.{crt,pem}", "**/.git/**", "**/*.xlsx", "**/src/data/sync-report.*"] }
+  },
+  build: {
+    target: "es2019",
+    assetsInlineLimit: 0,
+    chunkSizeWarningLimit: 200,
+    rollupOptions: {
+      input: {
+        main: "index.html",
+        events: "events/index.html",
+        eventDetails: "events/detail.html",
+        venues: "venues/index.html",
+        beyondThePrompt: "events/beyond-the-prompt/index.html",
+      },
+    },
+  }, // the logo and marks always ship as files, never inlined
 });

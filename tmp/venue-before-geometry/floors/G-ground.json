@@ -1,0 +1,418 @@
+{
+  "id": "G-ground",
+  "block": "G",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    840
+  ],
+  "rooms": [
+    {
+      "id": "G-106(a)",
+      "label": "G-106(a)",
+      "type": "room",
+      "box": [
+        25,
+        105,
+        55,
+        45
+      ],
+      "door": [
+        66.25,
+        150
+      ],
+      "corridor": "G-ground:wing",
+      "confirmed": true
+    },
+    {
+      "id": "G-106",
+      "label": "G-106",
+      "type": "room",
+      "box": [
+        80,
+        40,
+        180,
+        110
+      ],
+      "door": [
+        215.0,
+        150
+      ],
+      "corridor": "G-ground:wing",
+      "confirmed": true
+    },
+    {
+      "id": "G-107",
+      "label": "G-107",
+      "type": "room",
+      "box": [
+        260,
+        40,
+        300,
+        110
+      ],
+      "door": [
+        485.0,
+        150
+      ],
+      "corridor": "G-ground:wing",
+      "confirmed": true
+    },
+    {
+      "id": "G-104(a)",
+      "label": "G-104(a)",
+      "type": "lab",
+      "box": [
+        430,
+        300,
+        130,
+        260
+      ],
+      "door": [
+        560,
+        495.0
+      ],
+      "corridor": "G-ground:neck",
+      "confirmed": true,
+      "hallName": "Material Testing Lab-1"
+    },
+    {
+      "id": "G-104(b)",
+      "label": "G-104(b)",
+      "type": "room",
+      "box": [
+        615,
+        300,
+        130,
+        260
+      ],
+      "door": [
+        615,
+        495.0
+      ],
+      "corridor": "G-ground:neck",
+      "confirmed": true
+    },
+    {
+      "id": "G-101",
+      "label": "G-101",
+      "type": "room",
+      "box": [
+        800,
+        420,
+        130,
+        140
+      ],
+      "door": [
+        897.5,
+        560
+      ],
+      "corridor": "G-ground:main",
+      "confirmed": true
+    },
+    {
+      "id": "G-103(a)",
+      "label": "G-103(a)",
+      "type": "room",
+      "box": [
+        560,
+        610,
+        90,
+        180
+      ],
+      "door": [
+        627.5,
+        610
+      ],
+      "corridor": "G-ground:main",
+      "confirmed": true
+    },
+    {
+      "id": "G-103",
+      "label": "G-103",
+      "type": "room",
+      "box": [
+        650,
+        610,
+        130,
+        180
+      ],
+      "door": [
+        747.5,
+        610
+      ],
+      "corridor": "G-ground:main",
+      "confirmed": true
+    },
+    {
+      "id": "G-102",
+      "label": "G-102",
+      "type": "lab",
+      "box": [
+        850,
+        610,
+        285,
+        180
+      ],
+      "door": [
+        1063.75,
+        610
+      ],
+      "corridor": "G-ground:main",
+      "confirmed": true,
+      "hallName": "Geotechnical Engineering Laboratory"
+    },
+    {
+      "id": "G-105",
+      "label": "G-105",
+      "type": "room",
+      "box": [
+        300,
+        350,
+        130,
+        190
+      ],
+      "door": [
+        300,
+        492.5
+      ],
+      "corridor": "G-ground:exit-access",
+      "confirmed": true
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "G-ground:wing",
+      "box": [
+        25,
+        150,
+        570,
+        45
+      ],
+      "spine": [
+        [
+          25,
+          172.5
+        ],
+        [
+          595,
+          172.5
+        ]
+      ],
+      "label": "Verandah"
+    },
+    {
+      "id": "G-ground:neck",
+      "box": [
+        560,
+        195,
+        55,
+        365
+      ],
+      "spine": [
+        [
+          587.5,
+          195
+        ],
+        [
+          587.5,
+          560
+        ]
+      ],
+      "label": "Passage"
+    },
+    {
+      "id": "G-ground:main",
+      "box": [
+        300,
+        560,
+        835,
+        50
+      ],
+      "spine": [
+        [
+          300,
+          585.0
+        ],
+        [
+          1135,
+          585.0
+        ]
+      ],
+      "label": "Passage"
+    },
+    {
+      "id": "G-ground:exit-access",
+      "box": [
+        265,
+        300,
+        35,
+        310
+      ],
+      "spine": [
+        [
+          282.5,
+          300
+        ],
+        [
+          282.5,
+          610
+        ]
+      ],
+      "label": "Exit access"
+    },
+    {
+      "id": "G-ground:lobby",
+      "box": [
+        780,
+        610,
+        70,
+        210
+      ],
+      "spine": [
+        [
+          815.0,
+          610
+        ],
+        [
+          815.0,
+          820
+        ]
+      ],
+      "label": "Entrance lobby"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "G-ground:stair:wing",
+      "shaft": "wing",
+      "box": [
+        25,
+        40,
+        55,
+        65
+      ],
+      "point": [
+        50,
+        150
+      ],
+      "corridor": "G-ground:wing"
+    },
+    {
+      "id": "G-ground:stair:central",
+      "shaft": "central",
+      "box": [
+        745,
+        420,
+        35,
+        140
+      ],
+      "point": [
+        762,
+        560
+      ],
+      "corridor": "G-ground:main"
+    },
+    {
+      "id": "G-ground:stair:east",
+      "shaft": "east",
+      "box": [
+        1070,
+        480,
+        65,
+        80
+      ],
+      "point": [
+        1100,
+        560
+      ],
+      "corridor": "G-ground:main"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "G-ground:entry:main",
+      "point": [
+        815,
+        820
+      ],
+      "corridor": "G-ground:lobby",
+      "label": "Main entry / porch",
+      "confirmed": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "G-ground:wing",
+      "b": "G-ground:neck",
+      "point": [
+        587.5,
+        195
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-ground:neck",
+      "b": "G-ground:main",
+      "point": [
+        587.5,
+        560
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-ground:exit-access",
+      "b": "G-ground:main",
+      "point": [
+        300,
+        585
+      ],
+      "confirmed": false
+    },
+    {
+      "a": "G-ground:main",
+      "b": "G-ground:lobby",
+      "point": [
+        815,
+        610
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "G-ground:stair:wing",
+      "to": "G-first:stair:wing",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "G-ground:stair:central",
+      "to": "G-first:stair:central",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "G-ground:stair:east",
+      "to": "G-first:stair:east",
+      "type": "stair",
+      "confirmed": true
+    }
+  ],
+  "areas": [],
+  "labels": [
+    {
+      "label": "G-104",
+      "point": [
+        587.5,
+        545
+      ]
+    }
+  ]
+}

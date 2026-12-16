@@ -1,0 +1,358 @@
+{
+  "id": "C-second",
+  "block": "C",
+  "label": "Second Floor",
+  "level": 2,
+  "viewBox": [
+    0,
+    0,
+    5174,
+    2415
+  ],
+  "rooms": [
+    {
+      "id": "C-301",
+      "label": "C-301",
+      "type": "room",
+      "box": [
+        1255,
+        822,
+        969,
+        1536
+      ],
+      "planBox": [
+        1255,
+        822,
+        969,
+        1536
+      ],
+      "source": "plan",
+      "sourceLabel": "C-301",
+      "printedLabel": "C-301",
+      "door": [
+        2168,
+        822
+      ],
+      "corridor": "C-second:hallway",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        1774,
+        1527
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "C-302",
+      "label": "C-302",
+      "type": "room",
+      "box": [
+        2224,
+        820,
+        959,
+        1538
+      ],
+      "planBox": [
+        2224,
+        820,
+        959,
+        1538
+      ],
+      "source": "plan",
+      "sourceLabel": "C-302",
+      "printedLabel": "C-302",
+      "door": [
+        3116,
+        820
+      ],
+      "corridor": "C-second:hallway",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        2698,
+        1527
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "C-303",
+      "label": "C-303",
+      "type": "room",
+      "box": [
+        3183,
+        822,
+        984,
+        1536
+      ],
+      "planBox": [
+        3183,
+        822,
+        984,
+        1536
+      ],
+      "source": "plan",
+      "sourceLabel": "C-303",
+      "printedLabel": "C-303",
+      "door": [
+        4100,
+        822
+      ],
+      "corridor": "C-second:hallway",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        3732,
+        1527
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "C-304",
+      "label": "C-304",
+      "type": "room",
+      "box": [
+        4167,
+        822,
+        898,
+        1536
+      ],
+      "planBox": [
+        4167,
+        822,
+        898,
+        1536
+      ],
+      "source": "plan",
+      "sourceLabel": "C-304",
+      "printedLabel": "C-304",
+      "door": [
+        4220,
+        822
+      ],
+      "corridor": "C-second:hallway",
+      "confirmed": true,
+      "doorSource": "plan-opening",
+      "labelPoint": [
+        4585,
+        1566
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "C-second:hallway",
+      "label": "Hallway",
+      "box": [
+        1262,
+        492,
+        3013,
+        330
+      ],
+      "planBox": [
+        1262,
+        492,
+        3013,
+        330
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1262,
+          657
+        ],
+        [
+          4275,
+          657
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "C-second:passage",
+      "label": "Passage",
+      "box": [
+        764,
+        234,
+        828,
+        588
+      ],
+      "planBox": [
+        764,
+        234,
+        828,
+        588
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          764,
+          528
+        ],
+        [
+          1592,
+          528
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "C-second:stair:west:access",
+      "label": "Stair landing",
+      "box": [
+        87,
+        222,
+        677,
+        616
+      ],
+      "planBox": [
+        87,
+        222,
+        677,
+        616
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          87,
+          530.0
+        ],
+        [
+          764,
+          530.0
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "C-second:stair:east:access",
+      "label": "Stair landing",
+      "box": [
+        4275,
+        49,
+        790,
+        773
+      ],
+      "planBox": [
+        4275,
+        49,
+        790,
+        773
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          4275,
+          435.5
+        ],
+        [
+          5065,
+          435.5
+        ]
+      ],
+      "hidden": true
+    }
+  ],
+  "stairs": [
+    {
+      "id": "C-second:stair:west",
+      "shaft": "west",
+      "box": [
+        87,
+        222,
+        677,
+        616
+      ],
+      "planBox": [
+        87,
+        222,
+        677,
+        616
+      ],
+      "source": "plan",
+      "point": [
+        425,
+        530
+      ],
+      "corridor": "C-second:stair:west:access"
+    },
+    {
+      "id": "C-second:stair:east",
+      "shaft": "east",
+      "box": [
+        4275,
+        49,
+        790,
+        773
+      ],
+      "planBox": [
+        4275,
+        49,
+        790,
+        773
+      ],
+      "source": "plan",
+      "point": [
+        4670,
+        436
+      ],
+      "corridor": "C-second:stair:east:access"
+    }
+  ],
+  "lifts": [],
+  "entries": [],
+  "connections": [],
+  "areas": [],
+  "labels": [
+    {
+      "label": "PASSAGE",
+      "point": [
+        1319,
+        400
+      ],
+      "angle": -90.0,
+      "source": "plan"
+    }
+  ],
+  "joins": [
+    {
+      "a": "C-second:hallway",
+      "b": "C-second:passage",
+      "point": [
+        1427,
+        657
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "C-second:hallway",
+      "b": "C-second:stair:east:access",
+      "point": [
+        4275,
+        657
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "C-second:passage",
+      "b": "C-second:stair:west:access",
+      "point": [
+        764,
+        528
+      ],
+      "confirmed": true
+    }
+  ],
+  "planSource": {
+    "page": 5,
+    "cropPixels": [
+      1946,
+      1158,
+      7120,
+      3573
+    ],
+    "dpi": 200
+  }
+}

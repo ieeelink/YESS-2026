@@ -1,0 +1,333 @@
+{
+  "id": "G-third",
+  "block": "G",
+  "label": "Third Floor",
+  "level": 3,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    840
+  ],
+  "rooms": [
+    {
+      "id": "G-414",
+      "label": "G-414",
+      "type": "room",
+      "box": [
+        25,
+        40,
+        135,
+        110
+      ],
+      "door": [
+        126.25,
+        150
+      ],
+      "corridor": "G-third:wing",
+      "confirmed": true,
+      "hallName": "Staff Room"
+    },
+    {
+      "id": "G-413",
+      "label": "G-413",
+      "type": "hall",
+      "box": [
+        160,
+        40,
+        135,
+        110
+      ],
+      "door": [
+        261.25,
+        150
+      ],
+      "corridor": "G-third:wing",
+      "confirmed": true,
+      "hallName": "PG Lecture Hall"
+    },
+    {
+      "id": "G-412",
+      "label": "G-412",
+      "type": "hall",
+      "box": [
+        295,
+        40,
+        135,
+        110
+      ],
+      "door": [
+        396.25,
+        150
+      ],
+      "corridor": "G-third:wing",
+      "confirmed": true,
+      "hallName": "PG Lecture Hall"
+    },
+    {
+      "id": "G-411",
+      "label": "G-411",
+      "type": "hall",
+      "box": [
+        430,
+        40,
+        130,
+        110
+      ],
+      "door": [
+        527.5,
+        150
+      ],
+      "corridor": "G-third:wing",
+      "confirmed": true,
+      "hallName": "UG Lecture Hall"
+    },
+    {
+      "id": "G-410",
+      "label": "G-410",
+      "type": "room",
+      "box": [
+        615,
+        195,
+        65,
+        55
+      ],
+      "door": [
+        615,
+        236.25
+      ],
+      "corridor": "G-third:neck",
+      "confirmed": true
+    },
+    {
+      "id": "G-407",
+      "label": "G-407",
+      "type": "hall",
+      "box": [
+        430,
+        300,
+        130,
+        125
+      ],
+      "door": [
+        560,
+        393.75
+      ],
+      "corridor": "G-third:neck",
+      "confirmed": true,
+      "hallName": "Lecture Hall"
+    },
+    {
+      "id": "G-406",
+      "label": "G-406",
+      "type": "hall",
+      "box": [
+        430,
+        425,
+        130,
+        135
+      ],
+      "door": [
+        560,
+        526.25
+      ],
+      "corridor": "G-third:neck",
+      "confirmed": true,
+      "hallName": "Lecture Hall"
+    },
+    {
+      "id": "G-408",
+      "label": "G-408",
+      "type": "hall",
+      "box": [
+        615,
+        300,
+        130,
+        125
+      ],
+      "door": [
+        615,
+        393.75
+      ],
+      "corridor": "G-third:neck",
+      "confirmed": true,
+      "hallName": "Lecture Hall"
+    },
+    {
+      "id": "G-409",
+      "label": "G-409",
+      "type": "hall",
+      "box": [
+        615,
+        425,
+        130,
+        135
+      ],
+      "door": [
+        615,
+        526.25
+      ],
+      "corridor": "G-third:neck",
+      "confirmed": true,
+      "hallName": "Lecture Hall"
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "G-third:wing",
+      "box": [
+        25,
+        150,
+        570,
+        45
+      ],
+      "spine": [
+        [
+          25,
+          172.5
+        ],
+        [
+          595,
+          172.5
+        ]
+      ],
+      "label": "Verandah"
+    },
+    {
+      "id": "G-third:neck",
+      "box": [
+        560,
+        195,
+        55,
+        365
+      ],
+      "spine": [
+        [
+          587.5,
+          195
+        ],
+        [
+          587.5,
+          560
+        ]
+      ],
+      "label": "Passage"
+    },
+    {
+      "id": "G-third:main",
+      "box": [
+        300,
+        560,
+        835,
+        50
+      ],
+      "spine": [
+        [
+          300,
+          585.0
+        ],
+        [
+          1135,
+          585.0
+        ]
+      ],
+      "label": "Passage"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "G-third:stair:wing",
+      "shaft": "wing",
+      "box": [
+        560,
+        95,
+        55,
+        100
+      ],
+      "point": [
+        560,
+        172.5
+      ],
+      "corridor": "G-third:wing"
+    },
+    {
+      "id": "G-third:stair:central",
+      "shaft": "central",
+      "box": [
+        745,
+        490,
+        55,
+        70
+      ],
+      "point": [
+        770,
+        560
+      ],
+      "corridor": "G-third:main"
+    },
+    {
+      "id": "G-third:stair:east",
+      "shaft": "east",
+      "box": [
+        1070,
+        480,
+        65,
+        80
+      ],
+      "point": [
+        1100,
+        560
+      ],
+      "corridor": "G-third:main"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "G-third:entry:mech-passage",
+      "point": [
+        1135,
+        585
+      ],
+      "corridor": "G-third:main",
+      "label": "Passage to Mechanical Block",
+      "confirmed": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "G-third:wing",
+      "b": "G-third:neck",
+      "point": [
+        587.5,
+        195
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-third:neck",
+      "b": "G-third:main",
+      "point": [
+        587.5,
+        560
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [],
+  "areas": [
+    {
+      "label": "Roof terrace",
+      "box": [
+        800,
+        610,
+        335,
+        170
+      ],
+      "kind": "open"
+    }
+  ],
+  "labels": []
+}

@@ -1,0 +1,622 @@
+{
+  "id": "B-second",
+  "block": "B",
+  "label": "Second Floor",
+  "level": 2,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    650
+  ],
+  "rooms": [
+    {
+      "id": "B-313",
+      "label": "B-313",
+      "type": "room",
+      "box": [
+        125,
+        96,
+        105,
+        112
+      ],
+      "door": [
+        230,
+        180.0
+      ],
+      "corridor": "B-second:west",
+      "confirmed": true
+    },
+    {
+      "id": "B-311(a)",
+      "label": "B-311(a)",
+      "type": "room",
+      "box": [
+        125,
+        208,
+        105,
+        47
+      ],
+      "door": [
+        230,
+        243.25
+      ],
+      "corridor": "B-second:west",
+      "confirmed": true
+    },
+    {
+      "id": "B-311(b)",
+      "label": "B-311(b)",
+      "type": "room",
+      "box": [
+        125,
+        255,
+        105,
+        23
+      ],
+      "door": [
+        230,
+        272.25
+      ],
+      "corridor": "B-second:west",
+      "confirmed": true
+    },
+    {
+      "id": "B-311",
+      "label": "B-311",
+      "type": "room",
+      "box": [
+        125,
+        278,
+        105,
+        30
+      ],
+      "door": [
+        230,
+        300.5
+      ],
+      "corridor": "B-second:west",
+      "confirmed": true
+    },
+    {
+      "id": "B-309",
+      "label": "B-309",
+      "type": "room",
+      "box": [
+        125,
+        308,
+        105,
+        122
+      ],
+      "door": [
+        230,
+        399.5
+      ],
+      "corridor": "B-second:west",
+      "confirmed": true
+    },
+    {
+      "id": "B-315",
+      "label": "B-315",
+      "type": "room",
+      "box": [
+        272,
+        208,
+        85,
+        50
+      ],
+      "door": [
+        272,
+        245.5
+      ],
+      "corridor": "B-second:west",
+      "confirmed": true
+    },
+    {
+      "id": "B-315-2",
+      "label": "B-315",
+      "type": "room",
+      "box": [
+        272,
+        258,
+        85,
+        50
+      ],
+      "door": [
+        272,
+        295.5
+      ],
+      "corridor": "B-second:west",
+      "confirmed": true,
+      "note": "B-315 is printed twice in the west wing."
+    },
+    {
+      "id": "B-317",
+      "label": "B-317",
+      "type": "room",
+      "box": [
+        272,
+        308,
+        85,
+        122
+      ],
+      "door": [
+        272,
+        399.5
+      ],
+      "corridor": "B-second:west",
+      "confirmed": true
+    },
+    {
+      "id": "B-312",
+      "label": "B-312",
+      "type": "room",
+      "box": [
+        970,
+        96,
+        105,
+        112
+      ],
+      "door": [
+        970,
+        180.0
+      ],
+      "corridor": "B-second:east",
+      "confirmed": true
+    },
+    {
+      "id": "B-310(a)",
+      "label": "B-310(a)",
+      "type": "room",
+      "box": [
+        970,
+        208,
+        105,
+        50
+      ],
+      "door": [
+        970,
+        245.5
+      ],
+      "corridor": "B-second:east",
+      "confirmed": true
+    },
+    {
+      "id": "B-310",
+      "label": "B-310",
+      "type": "room",
+      "box": [
+        970,
+        258,
+        105,
+        50
+      ],
+      "door": [
+        970,
+        295.5
+      ],
+      "corridor": "B-second:east",
+      "confirmed": true
+    },
+    {
+      "id": "B-308",
+      "label": "B-308",
+      "type": "room",
+      "box": [
+        970,
+        308,
+        105,
+        122
+      ],
+      "door": [
+        970,
+        399.5
+      ],
+      "corridor": "B-second:east",
+      "confirmed": true
+    },
+    {
+      "id": "B-314",
+      "label": "B-314",
+      "type": "room",
+      "box": [
+        845,
+        208,
+        83,
+        100
+      ],
+      "door": [
+        928,
+        283.0
+      ],
+      "corridor": "B-second:east",
+      "confirmed": true
+    },
+    {
+      "id": "B-316",
+      "label": "B-316",
+      "type": "room",
+      "box": [
+        845,
+        308,
+        83,
+        122
+      ],
+      "door": [
+        928,
+        399.5
+      ],
+      "corridor": "B-second:east",
+      "confirmed": true
+    },
+    {
+      "id": "B-305(a)",
+      "label": "B-305(a)",
+      "type": "room",
+      "box": [
+        230,
+        468,
+        85,
+        125
+      ],
+      "door": [
+        293.75,
+        468
+      ],
+      "corridor": "B-second:south",
+      "confirmed": true
+    },
+    {
+      "id": "B-305",
+      "label": "B-305",
+      "type": "room",
+      "box": [
+        315,
+        468,
+        85,
+        125
+      ],
+      "door": [
+        378.75,
+        468
+      ],
+      "corridor": "B-second:south",
+      "confirmed": true
+    },
+    {
+      "id": "B-303",
+      "label": "B-303",
+      "type": "hall",
+      "box": [
+        400,
+        468,
+        85,
+        125
+      ],
+      "door": [
+        463.75,
+        468
+      ],
+      "corridor": "B-second:south",
+      "confirmed": true,
+      "hallName": "Aryabhata Hall",
+      "aliases": [
+        "Aryabhatta Hall"
+      ]
+    },
+    {
+      "id": "B-301",
+      "label": "B-301",
+      "type": "room",
+      "box": [
+        485,
+        468,
+        65,
+        125
+      ],
+      "door": [
+        533.75,
+        468
+      ],
+      "corridor": "B-second:south",
+      "confirmed": true
+    },
+    {
+      "id": "B-300",
+      "label": "B-300",
+      "type": "room",
+      "box": [
+        590,
+        468,
+        50,
+        125
+      ],
+      "door": [
+        627.5,
+        468
+      ],
+      "corridor": "B-second:south",
+      "confirmed": true
+    },
+    {
+      "id": "B-300(a)",
+      "label": "B-300(a)",
+      "type": "room",
+      "box": [
+        640,
+        468,
+        45,
+        125
+      ],
+      "door": [
+        673.75,
+        468
+      ],
+      "corridor": "B-second:south",
+      "confirmed": true
+    },
+    {
+      "id": "B-302",
+      "label": "B-302",
+      "type": "room",
+      "box": [
+        685,
+        468,
+        85,
+        125
+      ],
+      "door": [
+        748.75,
+        468
+      ],
+      "corridor": "B-second:south",
+      "confirmed": true
+    },
+    {
+      "id": "B-304(a)",
+      "label": "B-304(a)",
+      "type": "hall",
+      "box": [
+        770,
+        468,
+        200,
+        125
+      ],
+      "door": [
+        920.0,
+        468
+      ],
+      "corridor": "B-second:south",
+      "confirmed": true,
+      "hallName": "Pascal Hall",
+      "aliases": [
+        "Pascal Hall"
+      ]
+    }
+  ],
+  "toilets": [
+    {
+      "id": "B-307",
+      "label": "B-307",
+      "type": "facility",
+      "box": [
+        125,
+        468,
+        65,
+        65
+      ],
+      "door": [
+        173.75,
+        468
+      ],
+      "corridor": "B-second:south",
+      "confirmed": true,
+      "aliases": [
+        "Toilet"
+      ],
+      "facility": "toilet"
+    },
+    {
+      "id": "B-306",
+      "label": "B-306",
+      "type": "facility",
+      "box": [
+        1010,
+        468,
+        65,
+        65
+      ],
+      "door": [
+        1058.75,
+        468
+      ],
+      "corridor": "B-second:south",
+      "confirmed": true,
+      "aliases": [
+        "Toilet"
+      ],
+      "facility": "toilet"
+    }
+  ],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "B-second:west",
+      "box": [
+        230,
+        96,
+        42,
+        372
+      ],
+      "spine": [
+        [
+          251,
+          96
+        ],
+        [
+          251,
+          468
+        ]
+      ],
+      "label": "West verandah"
+    },
+    {
+      "id": "B-second:east",
+      "box": [
+        928,
+        96,
+        42,
+        372
+      ],
+      "spine": [
+        [
+          949,
+          96
+        ],
+        [
+          949,
+          468
+        ]
+      ],
+      "label": "East verandah"
+    },
+    {
+      "id": "B-second:south",
+      "box": [
+        125,
+        430,
+        950,
+        38
+      ],
+      "spine": [
+        [
+          125,
+          449
+        ],
+        [
+          1075,
+          449
+        ]
+      ],
+      "label": "South verandah"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "B-second:stair:north-west",
+      "shaft": "north-west",
+      "box": [
+        180,
+        50,
+        92,
+        46
+      ],
+      "point": [
+        251,
+        96
+      ],
+      "corridor": "B-second:west"
+    },
+    {
+      "id": "B-second:stair:north-east",
+      "shaft": "north-east",
+      "box": [
+        928,
+        50,
+        92,
+        46
+      ],
+      "point": [
+        949,
+        96
+      ],
+      "corridor": "B-second:east"
+    },
+    {
+      "id": "B-second:stair:south-west",
+      "shaft": "south-west",
+      "box": [
+        190,
+        468,
+        40,
+        82
+      ],
+      "point": [
+        210,
+        468
+      ],
+      "corridor": "B-second:south"
+    },
+    {
+      "id": "B-second:stair:centre",
+      "shaft": "centre",
+      "box": [
+        550,
+        468,
+        40,
+        82
+      ],
+      "point": [
+        570,
+        468
+      ],
+      "corridor": "B-second:south"
+    },
+    {
+      "id": "B-second:stair:south-east",
+      "shaft": "south-east",
+      "box": [
+        970,
+        468,
+        40,
+        82
+      ],
+      "point": [
+        990,
+        468
+      ],
+      "corridor": "B-second:south"
+    }
+  ],
+  "lifts": [
+    {
+      "id": "B-second:lift:north-east-lift",
+      "shaft": "north-east-lift",
+      "box": [
+        885,
+        50,
+        43,
+        46
+      ],
+      "point": [
+        928,
+        96
+      ],
+      "corridor": "B-second:east"
+    }
+  ],
+  "entries": [],
+  "joins": [
+    {
+      "a": "B-second:west",
+      "b": "B-second:south",
+      "point": [
+        251,
+        449
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "B-second:east",
+      "b": "B-second:south",
+      "point": [
+        949,
+        449
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [],
+  "areas": [],
+  "labels": []
+}

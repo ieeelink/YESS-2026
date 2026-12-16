@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 460" role="img" aria-labelledby="title desc">
+  <title id="title">A Block second floor map</title>
+  <desc id="desc">Simplified landscape redraw of the A Block Second Floor Plan. Room positions and the verandah corridor follow the supplied floor plan.</desc>
+  <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#24303b" stroke-width="1"/></pattern></defs>
+  <rect width="2400" height="460" fill="#101720"/><rect width="2400" height="460" fill="url(#grid)"/>
+  <text x="44" y="38" fill="#06ff67" font-family="system-ui,sans-serif" font-size="20" font-weight="700" letter-spacing="3">A BLOCK · SECOND FLOOR</text>
+  <g fill="#1e2837" stroke="#718096" stroke-width="5" font-family="system-ui,sans-serif" text-anchor="middle" dominant-baseline="middle">
+    <g id="room-A-308"><rect x="80" y="75" width="230" height="170"/><text x="195" y="155" fill="#e6edf7" stroke="none" font-size="30">A-308</text></g>
+    <g id="room-A-306"><rect x="310" y="75" width="230" height="170"/><text x="425" y="155" fill="#e6edf7" stroke="none" font-size="30">A-306</text></g>
+    <g id="room-A-304-b"><rect x="540" y="75" width="230" height="170"/><text x="655" y="155" fill="#e6edf7" stroke="none" font-size="30">A-304(b)</text></g>
+    <g id="room-A-304-a"><rect x="770" y="75" width="230" height="170"/><text x="885" y="155" fill="#e6edf7" stroke="none" font-size="30">A-304(a)</text></g>
+    <g id="room-A-302"><rect x="1000" y="75" width="160" height="170"/><text x="1080" y="155" fill="#e6edf7" stroke="none" font-size="28">A-302</text></g>
+    <g id="room-A-301"><rect x="1400" y="75" width="160" height="170"/><text x="1480" y="155" fill="#e6edf7" stroke="none" font-size="28">A-301</text></g>
+    <g id="room-A-303"><rect x="1560" y="75" width="340" height="170"/><text x="1730" y="137" fill="#e6edf7" stroke="none" font-size="30">A-303</text><text x="1730" y="178" fill="#aab8ca" stroke="none" font-size="22">Physics Lab &amp; Chemistry Lab</text></g>
+    <g id="room-A-305"><rect x="1900" y="75" width="230" height="170"/><text x="2015" y="155" fill="#e6edf7" stroke="none" font-size="30">A-305</text></g>
+    <g><rect x="2130" y="75" width="210" height="170" fill="#192230"/><text x="2235" y="155" fill="#8997aa" stroke="none" font-size="25">A0307*</text></g>
+    <g><rect x="2340" y="75" width="60" height="170" fill="#192230"/><text x="2370" y="155" fill="#8997aa" stroke="none" font-size="18" transform="rotate(-90 2370 155)">TOILET</text></g>
+    <g><rect x="1160" y="75" width="240" height="170" fill="#263444"/><text x="1280" y="104" fill="#aab8ca" stroke="none" font-size="22">LOBBY</text><path d="M1190 135H1370M1190 157H1370M1190 179H1370M1190 201H1370M1190 223H1370" fill="none" stroke="#9aa9bb" stroke-width="5"/><text x="1280" y="235" fill="#fbbf24" stroke="none" font-size="16">STAIRS</text></g>
+  </g>
+  <path d="M80 245H2400V355H80Z" fill="#293545" stroke="#718096" stroke-width="5"/>
+  <g fill="#1e2837" stroke="#718096" stroke-width="5"><rect x="80" y="355" width="150" height="70"/><rect x="2170" y="355" width="170" height="70"/></g>
+  <text x="1240" y="318" fill="#b1bdcc" font-family="system-ui,sans-serif" font-size="27" text-anchor="middle" letter-spacing="2">VERANDAH · WALKING PATH</text>
+  <g fill="#fbbf24" font-family="system-ui,sans-serif" font-size="18" text-anchor="middle"><text x="155" y="399">STAIRS</text><text x="2255" y="399">STAIRS</text></g>
+  <text x="44" y="448" fill="#8e9caf" font-family="system-ui,sans-serif" font-size="15">* A0307 is shown as printed on the source plan; its room ID is unresolved and cannot be searched yet.</text>
+</svg>

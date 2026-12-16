@@ -1,0 +1,185 @@
+{
+  "id": "C-second",
+  "block": "C",
+  "label": "Second Floor",
+  "level": 2,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    480
+  ],
+  "rooms": [
+    {
+      "id": "C-301",
+      "label": "C-301",
+      "type": "room",
+      "box": [
+        295,
+        175,
+        205,
+        265
+      ],
+      "door": [
+        448.75,
+        175
+      ],
+      "corridor": "C-second:hallway",
+      "confirmed": true
+    },
+    {
+      "id": "C-302",
+      "label": "C-302",
+      "type": "room",
+      "box": [
+        500,
+        175,
+        205,
+        265
+      ],
+      "door": [
+        653.75,
+        175
+      ],
+      "corridor": "C-second:hallway",
+      "confirmed": true
+    },
+    {
+      "id": "C-303",
+      "label": "C-303",
+      "type": "room",
+      "box": [
+        705,
+        175,
+        205,
+        265
+      ],
+      "door": [
+        858.75,
+        175
+      ],
+      "corridor": "C-second:hallway",
+      "confirmed": true
+    },
+    {
+      "id": "C-304",
+      "label": "C-304",
+      "type": "room",
+      "box": [
+        910,
+        175,
+        210,
+        265
+      ],
+      "door": [
+        1067.5,
+        175
+      ],
+      "corridor": "C-second:hallway",
+      "confirmed": true
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "C-second:hallway",
+      "box": [
+        80,
+        115,
+        1040,
+        60
+      ],
+      "spine": [
+        [
+          80,
+          145.0
+        ],
+        [
+          1120,
+          145.0
+        ]
+      ],
+      "label": "Hallway"
+    },
+    {
+      "id": "C-second:passage",
+      "box": [
+        230,
+        40,
+        65,
+        75
+      ],
+      "spine": [
+        [
+          262.5,
+          40
+        ],
+        [
+          262.5,
+          115
+        ]
+      ],
+      "label": "Passage"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "C-second:stair:west",
+      "shaft": "west",
+      "box": [
+        20,
+        55,
+        60,
+        120
+      ],
+      "point": [
+        80,
+        145
+      ],
+      "corridor": "C-second:hallway"
+    },
+    {
+      "id": "C-second:stair:east",
+      "shaft": "east",
+      "box": [
+        1120,
+        55,
+        60,
+        120
+      ],
+      "point": [
+        1120,
+        145
+      ],
+      "corridor": "C-second:hallway"
+    }
+  ],
+  "lifts": [],
+  "entries": [],
+  "joins": [
+    {
+      "a": "C-second:hallway",
+      "b": "C-second:passage",
+      "point": [
+        262,
+        115
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [],
+  "areas": [
+    {
+      "label": "",
+      "box": [
+        80,
+        175,
+        215,
+        265
+      ],
+      "kind": "open"
+    }
+  ],
+  "labels": []
+}

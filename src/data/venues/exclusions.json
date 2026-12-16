@@ -1,0 +1,10 @@
+{
+  "source": "A-BLOCK-combined_merged.pdf",
+  "excludedRoomLabels": [
+    { "label": "A-50 (page 1)", "reason": "Area annotation: Area-50.95 m², not a room number." },
+    { "label": "A-21 (page 2)", "reason": "Area annotation: Area-21.2 m², not a room number." },
+    { "label": "D-50 and E-150 (page 8)", "reason": "Stair dimensions: TREAD-50 and RISE-150, not room numbers." },
+    { "label": "C-201 through C-204 (page 15 duplicate inset)", "reason": "The same C-block first-floor rooms are represented on the dedicated C-block sheet (page 5); this inset is a duplicate reference, not a second set of rooms." }
+  ],
+  "note": "Doors, stairs, furniture, utility symbols and non-room plan annotations are not room destinations. Duplicate room labels remain separate only where the source plan shows distinct rooms. C-003 and C-004 are indexed on the H Block Ground Floor sheet where those labels are drawn."
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "A",
+    "name": "Chaithanya",
+    "shortCode": "A",
+    "campusPosition": null,
+    "entryNodeIds": [
+      "A-campus-entry"
+    ],
+    "exitNodeIds": [
+      "A-ground-exit"
+    ]
+  },
+  {
+    "id": "B",
+    "name": "Thejus",
+    "shortCode": "B",
+    "campusPosition": null,
+    "entryNodeIds": [
+      "B-campus-entry"
+    ],
+    "exitNodeIds": [
+      "B-ground-exit"
+    ]
+  },
+  {
+    "id": "C",
+    "name": "Nalanda",
+    "shortCode": "C",
+    "campusPosition": null,
+    "entryNodeIds": [
+      "C-campus-entry"
+    ],
+    "exitNodeIds": [
+      "C-ground-exit"
+    ]
+  },
+  {
+    "id": "D",
+    "name": "Engineering Workshop",
+    "shortCode": "D",
+    "campusPosition": null,
+    "entryNodeIds": [
+      "D-campus-entry"
+    ],
+    "exitNodeIds": [
+      "D-ground-exit"
+    ]
+  },
+  {
+    "id": "E",
+    "name": "Electrical Engineering",
+    "shortCode": "E",
+    "campusPosition": null,
+    "entryNodeIds": [
+      "E-campus-entry"
+    ],
+    "exitNodeIds": [
+      "E-ground-exit"
+    ]
+  },
+  {
+    "id": "F",
+    "name": "Olympia",
+    "shortCode": "F",
+    "campusPosition": null,
+    "entryNodeIds": [
+      "F-campus-entry"
+    ],
+    "exitNodeIds": [
+      "F-ground-exit"
+    ]
+  },
+  {
+    "id": "G",
+    "name": "Nirmithi",
+    "shortCode": "G",
+    "campusPosition": null,
+    "entryNodeIds": [
+      "G-campus-entry"
+    ],
+    "exitNodeIds": [
+      "G-ground-exit"
+    ]
+  },
+  {
+    "id": "H",
+    "name": "Yantra",
+    "shortCode": "H",
+    "campusPosition": null,
+    "entryNodeIds": [
+      "H-campus-entry"
+    ],
+    "exitNodeIds": [
+      "H-ground-exit"
+    ]
+  },
+  {
+    "id": "K",
+    "name": "Takshashila",
+    "shortCode": "K",
+    "campusPosition": null,
+    "entryNodeIds": [
+      "K-campus-entry"
+    ],
+    "exitNodeIds": [
+      "K-ground-exit"
+    ]
+  }
+]

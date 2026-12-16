@@ -1,0 +1,778 @@
+{
+  "A-ground": [
+    {
+      "label": "DN",
+      "point": [
+        7452.8,
+        1014.0
+      ],
+      "stair": "A-ground:stair:east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        3929.57,
+        544.73
+      ],
+      "stair": "A-ground:stair:centre"
+    },
+    {
+      "label": "DN",
+      "point": [
+        373.23,
+        986.81
+      ],
+      "stair": "A-ground:stair:west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        131.54,
+        986.81
+      ],
+      "stair": "A-ground:stair:west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        7681.09,
+        1014.0
+      ],
+      "stair": "A-ground:stair:east"
+    }
+  ],
+  "A-second": [
+    {
+      "label": "DN",
+      "point": [
+        7453.13,
+        1020.92
+      ],
+      "stair": "A-second:stair:east"
+    },
+    {
+      "label": "DN",
+      "point": [
+        373.23,
+        994.06
+      ],
+      "stair": "A-second:stair:west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        131.54,
+        994.06
+      ],
+      "stair": "A-second:stair:west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        7681.09,
+        1021.25
+      ],
+      "stair": "A-second:stair:east"
+    },
+    {
+      "label": "DN",
+      "point": [
+        4175.26,
+        538.98
+      ],
+      "stair": "A-second:stair:centre"
+    },
+    {
+      "label": "UP",
+      "point": [
+        3929.57,
+        551.65
+      ],
+      "stair": "A-second:stair:centre"
+    },
+    {
+      "label": "DN",
+      "point": [
+        3658.21,
+        538.98
+      ],
+      "stair": "A-second:stair:centre"
+    }
+  ],
+  "B-basement": [
+    {
+      "label": "UP",
+      "point": [
+        6640.04,
+        433.44
+      ],
+      "stair": "B-basement:stair:south-east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        3331.72,
+        359.43
+      ],
+      "stair": "B-basement:stair:centre"
+    },
+    {
+      "label": "UP",
+      "point": [
+        591.46,
+        430.78
+      ],
+      "stair": "B-basement:stair:south-west"
+    }
+  ],
+  "B-first": [
+    {
+      "label": "DN",
+      "point": [
+        6408.02,
+        809.21
+      ],
+      "stair": "B-first:stair:north-east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        6406.61,
+        923.57
+      ],
+      "stair": "B-first:stair:north-east"
+    },
+    {
+      "label": "DN",
+      "point": [
+        715.48,
+        815.21
+      ],
+      "stair": "B-first:stair:north-west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        708.41,
+        923.23
+      ],
+      "stair": "B-first:stair:north-west"
+    },
+    {
+      "label": "DN",
+      "point": [
+        6580.04,
+        3307.02
+      ],
+      "stair": "B-first:stair:south-east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        6413.62,
+        3307.02
+      ],
+      "stair": "B-first:stair:south-east"
+    },
+    {
+      "label": "DN",
+      "point": [
+        3409.74,
+        3312.02
+      ],
+      "stair": "B-first:stair:centre"
+    },
+    {
+      "label": "UP",
+      "point": [
+        3243.65,
+        3320.68
+      ],
+      "stair": "B-first:stair:centre"
+    },
+    {
+      "label": "DN",
+      "point": [
+        707.48,
+        3309.35
+      ],
+      "stair": "B-first:stair:south-west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        541.39,
+        3309.35
+      ],
+      "stair": "B-first:stair:south-west"
+    }
+  ],
+  "B-ground": [
+    {
+      "label": "DN",
+      "point": [
+        6410.05,
+        323.44
+      ],
+      "stair": "B-ground:stair:north-east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        6408.64,
+        432.79
+      ],
+      "stair": "B-ground:stair:north-east"
+    },
+    {
+      "label": "DN",
+      "point": [
+        707.84,
+        319.77
+      ],
+      "stair": "B-ground:stair:north-west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        706.43,
+        432.46
+      ],
+      "stair": "B-ground:stair:north-west"
+    },
+    {
+      "label": "DN",
+      "point": [
+        6575.73,
+        2814.9
+      ],
+      "stair": "B-ground:stair:south-east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        6409.64,
+        2814.9
+      ],
+      "stair": "B-ground:stair:south-east"
+    },
+    {
+      "label": "DN",
+      "point": [
+        3405.76,
+        2820.24
+      ],
+      "stair": "B-ground:stair:centre"
+    },
+    {
+      "label": "UP",
+      "point": [
+        3239.34,
+        2828.57
+      ],
+      "stair": "B-ground:stair:centre"
+    },
+    {
+      "label": "DN",
+      "point": [
+        703.51,
+        2817.24
+      ],
+      "stair": "B-ground:stair:south-west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        537.09,
+        2817.24
+      ],
+      "stair": "B-ground:stair:south-west"
+    }
+  ],
+  "B-second": [
+    {
+      "label": "DN",
+      "point": [
+        6424.37,
+        813.29
+      ],
+      "stair": "B-second:stair:north-east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        6422.97,
+        927.98
+      ],
+      "stair": "B-second:stair:north-east"
+    },
+    {
+      "label": "DN",
+      "point": [
+        731.83,
+        819.29
+      ],
+      "stair": "B-second:stair:north-west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        724.43,
+        927.31
+      ],
+      "stair": "B-second:stair:north-west"
+    },
+    {
+      "label": "DN",
+      "point": [
+        6596.06,
+        3311.09
+      ],
+      "stair": "B-second:stair:south-east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        6429.64,
+        3311.09
+      ],
+      "stair": "B-second:stair:south-east"
+    },
+    {
+      "label": "DN",
+      "point": [
+        3425.76,
+        3316.09
+      ],
+      "stair": "B-second:stair:centre"
+    },
+    {
+      "label": "UP",
+      "point": [
+        3259.67,
+        3324.76
+      ],
+      "stair": "B-second:stair:centre"
+    },
+    {
+      "label": "DN",
+      "point": [
+        723.5,
+        3313.42
+      ],
+      "stair": "B-second:stair:south-west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        557.41,
+        3313.42
+      ],
+      "stair": "B-second:stair:south-west"
+    }
+  ],
+  "C-first": [
+    {
+      "label": "DN",
+      "point": [
+        738.5,
+        718.62
+      ],
+      "stair": "C-first:stair:west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        764.59,
+        350.55
+      ],
+      "stair": "C-first:stair:west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        4383.28,
+        220.19
+      ],
+      "stair": "C-first:stair:east"
+    }
+  ],
+  "C-second": [
+    {
+      "label": "DN",
+      "point": [
+        731.17,
+        722.47
+      ],
+      "stair": "C-second:stair:west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        730.26,
+        349.74
+      ],
+      "stair": "C-second:stair:west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        4416.61,
+        226.38
+      ],
+      "stair": "C-second:stair:east"
+    }
+  ],
+  "D-ground": [],
+  "E-ground": [],
+  "F-first": [
+    {
+      "label": "UP",
+      "point": [
+        4426.31,
+        2797.84
+      ],
+      "stair": "F-first:stair:east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        3229.53,
+        1188.87
+      ],
+      "stair": "F-first:stair:north"
+    },
+    {
+      "label": "DN",
+      "point": [
+        4427.08,
+        2588.8
+      ],
+      "stair": "F-first:stair:east"
+    }
+  ],
+  "F-ground": [
+    {
+      "label": "UP",
+      "point": [
+        2491.93,
+        2807.8
+      ],
+      "stair": "F-ground:stair:central"
+    }
+  ],
+  "F-second": [
+    {
+      "label": "UP",
+      "point": [
+        4441.98,
+        2361.83
+      ],
+      "stair": "F-second:stair:east"
+    },
+    {
+      "label": "DN",
+      "point": [
+        4442.75,
+        2152.79
+      ],
+      "stair": "F-second:stair:east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        3244.86,
+        761.86
+      ],
+      "stair": "F-second:stair:north"
+    },
+    {
+      "label": "DN",
+      "point": [
+        3047.29,
+        764.53
+      ],
+      "stair": "F-second:stair:north"
+    }
+  ],
+  "G-first": [
+    {
+      "label": "UP",
+      "point": [
+        456.5,
+        1614.48
+      ],
+      "stair": "G-first:stair:wing"
+    },
+    {
+      "label": "UP",
+      "point": [
+        5277.25,
+        2941.26
+      ],
+      "stair": "G-first:stair:east"
+    },
+    {
+      "label": "DN",
+      "point": [
+        5394.5,
+        2943.92
+      ],
+      "stair": "G-first:stair:east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        3254.39,
+        2904.91
+      ],
+      "stair": "G-first:stair:central"
+    },
+    {
+      "label": "DN",
+      "point": [
+        3485.32,
+        2912.25
+      ],
+      "stair": "G-first:stair:central"
+    },
+    {
+      "label": "DN",
+      "point": [
+        388.01,
+        1648.15
+      ],
+      "stair": "G-first:stair:wing"
+    }
+  ],
+  "G-ground": [
+    {
+      "label": "UP",
+      "point": [
+        411.99,
+        1539.24
+      ],
+      "stair": "G-ground:stair:wing"
+    },
+    {
+      "label": "UP",
+      "point": [
+        3092.37,
+        2767.55
+      ],
+      "stair": "G-ground:stair:central"
+    },
+    {
+      "label": "UP",
+      "point": [
+        5334.58,
+        4589.22
+      ],
+      "stair": "G-ground:stair:east"
+    }
+  ],
+  "G-second": [
+    {
+      "label": "UP",
+      "point": [
+        442.67,
+        1626.1
+      ],
+      "stair": "G-second:stair:wing"
+    },
+    {
+      "label": "UP",
+      "point": [
+        5263.56,
+        2952.97
+      ],
+      "stair": "G-second:stair:east"
+    },
+    {
+      "label": "DN",
+      "point": [
+        5380.81,
+        2955.3
+      ],
+      "stair": "G-second:stair:east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        3240.7,
+        2916.3
+      ],
+      "stair": "G-second:stair:central"
+    },
+    {
+      "label": "DN",
+      "point": [
+        3471.63,
+        2923.63
+      ],
+      "stair": "G-second:stair:central"
+    },
+    {
+      "label": "DN",
+      "point": [
+        371.32,
+        1665.53
+      ],
+      "stair": "G-second:stair:wing"
+    }
+  ],
+  "G-third": [
+    {
+      "label": "UP",
+      "point": [
+        437.53,
+        1632.21
+      ],
+      "stair": "G-third:stair:wing"
+    },
+    {
+      "label": "DN",
+      "point": [
+        3452.53,
+        2920.7
+      ],
+      "stair": "G-third:stair:central"
+    },
+    {
+      "label": "DN",
+      "point": [
+        360.54,
+        1669.96
+      ],
+      "stair": "G-third:stair:wing"
+    },
+    {
+      "label": "DN",
+      "point": [
+        5352.38,
+        2933.77
+      ],
+      "stair": "G-third:stair:east"
+    }
+  ],
+  "H-basement-1": [
+    {
+      "label": "UP",
+      "point": [
+        1582.51,
+        465.17
+      ],
+      "stair": "H-basement-1:stair:west"
+    },
+    {
+      "label": "DN",
+      "point": [
+        1481.08,
+        465.17
+      ],
+      "stair": "H-basement-1:stair:west"
+    },
+    {
+      "label": "DN",
+      "point": [
+        6416.54,
+        625.87
+      ],
+      "stair": "H-basement-1:stair:east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        6160.95,
+        623.87
+      ],
+      "stair": "H-basement-1:stair:east"
+    }
+  ],
+  "H-basement": [
+    {
+      "label": "UP",
+      "point": [
+        2584.73,
+        2372.98
+      ],
+      "stair": "H-basement:stair:entry"
+    },
+    {
+      "label": "UP",
+      "point": [
+        2312.7,
+        2770.72
+      ],
+      "stair": "H-basement:stair:entry"
+    }
+  ],
+  "H-ground": [
+    {
+      "label": "DN",
+      "point": [
+        7068.94,
+        858.03
+      ],
+      "stair": "H-ground:stair:east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        6786.28,
+        856.03
+      ],
+      "stair": "H-ground:stair:east"
+    },
+    {
+      "label": "UP",
+      "point": [
+        1873.29,
+        1933.95
+      ],
+      "stair": "H-ground:stair:west"
+    },
+    {
+      "label": "DN",
+      "point": [
+        2116.61,
+        1933.95
+      ],
+      "stair": "H-ground:stair:west"
+    }
+  ],
+  "K-ground": [
+    {
+      "label": "UP",
+      "point": [
+        187.62,
+        1932.53
+      ],
+      "stair": "K-ground:stair:west"
+    },
+    {
+      "label": "UP",
+      "point": [
+        8323.72,
+        1932.53
+      ],
+      "stair": "K-ground:stair:east"
+    },
+    {
+      "label": "DN",
+      "point": [
+        422.48,
+        1729.83
+      ],
+      "stair": "K-ground:stair:west"
+    },
+    {
+      "label": "DN",
+      "point": [
+        8073.54,
+        1729.83
+      ],
+      "stair": "K-ground:stair:east"
+    }
+  ]
+}

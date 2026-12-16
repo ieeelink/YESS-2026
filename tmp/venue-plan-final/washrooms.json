@@ -1,0 +1,453 @@
+[
+  {
+    "id": "F-first-toilet-1",
+    "block": "F",
+    "floor": "F-first",
+    "planBox": [
+      770,
+      45,
+      176,
+      187
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      858.0,
+      232.0
+    ],
+    "corridor": "F-first:backstage",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "F-green-room-west",
+    "nearestRoom": "Green Room"
+  },
+  {
+    "id": "F-first-toilet-2",
+    "block": "F",
+    "floor": "F-first",
+    "planBox": [
+      1454,
+      45,
+      153,
+      187
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      1530.5,
+      232.0
+    ],
+    "corridor": "F-first:backstage",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "F-green-room-east",
+    "nearestRoom": "Green Room"
+  },
+  {
+    "id": "F-first-toilet-3",
+    "block": "F",
+    "floor": "F-first",
+    "planBox": [
+      4825,
+      3636,
+      184,
+      234
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      4917.0,
+      3870.0
+    ],
+    "corridor": "F-first:south-east",
+    "doorSource": "wall-midpoint",
+    "nearestRoom": "F-103"
+  },
+  {
+    "id": "G-ground-toilet-0",
+    "block": "G",
+    "floor": "G-ground",
+    "planBox": [
+      197,
+      1138,
+      162,
+      217
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "Toilet",
+    "door": [
+      279.32,
+      1351.44
+    ],
+    "corridor": "G-ground:stair:wing:access",
+    "doorSource": "wall-midpoint",
+    "planPoints": [
+      [
+        197,
+        1177
+      ],
+      [
+        276,
+        1138
+      ],
+      [
+        359,
+        1315
+      ],
+      [
+        281,
+        1355
+      ]
+    ],
+    "nearestRoom": "G-106(a)"
+  },
+  {
+    "id": "G-ground-toilet-2",
+    "block": "G",
+    "floor": "G-ground",
+    "planBox": [
+      4506,
+      2372,
+      213,
+      436
+    ],
+    "kind": "boys",
+    "source": "plan-label",
+    "sourceLabel": "GENTS TOILET",
+    "door": [
+      4612.5,
+      2808.0
+    ],
+    "corridor": "G-ground:main",
+    "doorSource": "wall-midpoint",
+    "nearestRoom": "G-101"
+  },
+  {
+    "id": "G-ground-toilet-3",
+    "block": "G",
+    "floor": "G-ground",
+    "planBox": [
+      4719,
+      2372,
+      213,
+      436
+    ],
+    "kind": "boys",
+    "source": "plan-label",
+    "sourceLabel": "GENTS TOILET",
+    "door": [
+      4825.5,
+      2808.0
+    ],
+    "corridor": "G-ground:main",
+    "doorSource": "wall-midpoint",
+    "nearestRoom": "G-101"
+  },
+  {
+    "id": "G-second-toilet-1",
+    "block": "G",
+    "floor": "G-second",
+    "planBox": [
+      2528,
+      567,
+      242,
+      266
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "toilet",
+    "door": [
+      2577.5,
+      729.5
+    ],
+    "corridor": "G-second:wing",
+    "doorSource": "wall-midpoint",
+    "confirmed": false,
+    "planPoints": [
+      [
+        2528,
+        626
+      ],
+      [
+        2671,
+        567
+      ],
+      [
+        2770,
+        759
+      ],
+      [
+        2627,
+        833
+      ]
+    ],
+    "nearestRoom": "G-310"
+  },
+  {
+    "id": "G-second-toilet-2",
+    "block": "G",
+    "floor": "G-second",
+    "planBox": [
+      35,
+      1015,
+      207,
+      237
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      82.4,
+      1184.8
+    ],
+    "corridor": "G-second:stair:wing:access",
+    "doorSource": "wall-midpoint",
+    "planPoints": [
+      [
+        35,
+        1084
+      ],
+      [
+        163,
+        1015
+      ],
+      [
+        242,
+        1183
+      ],
+      [
+        114,
+        1252
+      ]
+    ],
+    "nearestRoom": "G-314"
+  },
+  {
+    "id": "G-second-toilet-3",
+    "block": "G",
+    "floor": "G-second",
+    "planBox": [
+      2055,
+      1377,
+      244,
+      225
+    ],
+    "kind": "girls",
+    "source": "plan-label",
+    "sourceLabel": "Ladies",
+    "door": [
+      2299.0,
+      1489.5
+    ],
+    "corridor": "G-second:neck",
+    "doorSource": "wall-midpoint",
+    "nearestRoom": "G-307"
+  },
+  {
+    "id": "G-second-toilet-4",
+    "block": "G",
+    "floor": "G-second",
+    "planBox": [
+      2504,
+      1392,
+      229,
+      210
+    ],
+    "kind": "girls",
+    "source": "plan-label",
+    "sourceLabel": "Ladies",
+    "door": [
+      2504.0,
+      1497.0
+    ],
+    "corridor": "G-second:neck",
+    "doorSource": "wall-midpoint",
+    "nearestRoom": "G-310"
+  },
+  {
+    "id": "G-302",
+    "block": "G",
+    "floor": "G-second",
+    "planBox": [
+      4867,
+      2500,
+      167,
+      356
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      4950.5,
+      2856.0
+    ],
+    "corridor": "G-second:main",
+    "doorSource": "wall-midpoint",
+    "confirmed": false,
+    "label": "G-302",
+    "nearestRoom": "G-301",
+    "labelPoint": [
+      4958,
+      2714
+    ]
+  },
+  {
+    "id": "G-303",
+    "block": "G",
+    "floor": "G-second",
+    "planBox": [
+      5034,
+      2500,
+      165,
+      356
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      5199.0,
+      2678.0
+    ],
+    "corridor": "G-second:stair:east:access",
+    "doorSource": "wall-midpoint",
+    "label": "G-303",
+    "nearestRoom": "G-301",
+    "labelPoint": [
+      5119,
+      2711
+    ]
+  },
+  {
+    "id": "G-second-toilet-5",
+    "block": "G",
+    "floor": "G-second",
+    "planBox": [
+      4771,
+      2500,
+      96,
+      205
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      4774.84,
+      2705.0
+    ],
+    "corridor": "G-second:main",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "G-301",
+    "nearestRoom": "G-301"
+  },
+  {
+    "id": "H-basement-toilet",
+    "block": "H",
+    "floor": "H-basement",
+    "planBox": [
+      827,
+      2803,
+      182,
+      252
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      832.46,
+      2803.0
+    ],
+    "corridor": "H-basement:hall-walking",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "H-001(c)",
+    "nearestRoom": "H-001(c)"
+  },
+  {
+    "id": "H-basement-wc",
+    "block": "H",
+    "floor": "H-basement",
+    "planBox": [
+      2820,
+      3695,
+      170,
+      141
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "W/C",
+    "door": [
+      2820.0,
+      3765.5
+    ],
+    "corridor": "H-basement:wash-access",
+    "doorSource": "wall-midpoint",
+    "nearestRoom": "H-003"
+  },
+  {
+    "id": "H-ground-toilet",
+    "block": "H",
+    "floor": "H-ground",
+    "planBox": [
+      4730,
+      524,
+      151,
+      289
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "TOILET",
+    "door": [
+      4874.96,
+      813.0
+    ],
+    "corridor": "H-ground:passage",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "H-102",
+    "nearestRoom": "H-102"
+  },
+  {
+    "id": "H-ground-wc-1",
+    "block": "H",
+    "floor": "H-ground",
+    "planBox": [
+      2046,
+      2640,
+      124,
+      108
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "W/C",
+    "door": [
+      2108.0,
+      2640.0
+    ],
+    "corridor": "H-ground:stair:west:access",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "H-104",
+    "nearestRoom": "H-104"
+  },
+  {
+    "id": "H-ground-wc-2",
+    "block": "H",
+    "floor": "H-ground",
+    "planBox": [
+      2046,
+      2761,
+      124,
+      111
+    ],
+    "kind": "unspecified",
+    "source": "plan-label",
+    "sourceLabel": "W/C",
+    "door": [
+      2046.0,
+      2816.5
+    ],
+    "corridor": "H-ground:lower-access",
+    "doorSource": "wall-midpoint",
+    "accessRoom": "H-105",
+    "nearestRoom": "H-105"
+  }
+]

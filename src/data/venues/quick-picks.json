@@ -1,0 +1,26 @@
+[
+  {
+    "id": "campus-main-gate",
+    "label": "MBCET Main Gate"
+  },
+  {
+    "id": "F-registration",
+    "label": "Registration Desk (F Block)"
+  },
+  {
+    "id": "F-100-entrance",
+    "label": "Main Auditorium entrance (F-100)"
+  },
+  {
+    "id": "F-001",
+    "label": "Canteen (F-001)"
+  },
+  {
+    "id": "C-library",
+    "label": "Library (C Block)"
+  },
+  {
+    "id": "campus-oat",
+    "label": "Basketball court / OAT"
+  }
+]

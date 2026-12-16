@@ -1,0 +1,4967 @@
+[
+  {
+    "from": "A-308",
+    "to": "A2-verandah-308",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A-306",
+    "to": "A2-verandah-306",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A-304(b)",
+    "to": "A2-verandah-304b",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A-304(a)",
+    "to": "A2-verandah-304a",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A-302",
+    "to": "A2-verandah-302",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A-301",
+    "to": "A2-verandah-301",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A-303",
+    "to": "A2-verandah-303",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A-305",
+    "to": "A2-verandah-305",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A2-verandah-308",
+    "to": "A2-verandah-306",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A2-verandah-306",
+    "to": "A2-verandah-304b",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A2-verandah-304b",
+    "to": "A2-verandah-304a",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A2-verandah-304a",
+    "to": "A2-verandah-302",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A2-verandah-302",
+    "to": "A2-verandah-stair",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A2-verandah-stair",
+    "to": "A2-verandah-301",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A2-verandah-301",
+    "to": "A2-verandah-303",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A2-verandah-303",
+    "to": "A2-verandah-305",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A2-verandah-stair",
+    "to": "A2-stair-lobby",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "A-109",
+    "to": "A-ground-verandah-109",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A-ground-verandah-109",
+    "to": "A-ground-lobby",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "A-ground-lobby",
+    "to": "A-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "A-ground-stairs",
+    "to": "A2-stair-lobby",
+    "type": "stair",
+    "bidirectional": true
+  },
+  {
+    "from": "A-ground-lobby",
+    "to": "A-ground-exit",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "A-ground-exit",
+    "to": "A-campus-entry",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-104(a)",
+    "to": "B-ground-corridor",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "B-ground-corridor",
+    "to": "B-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "B-ground-corridor",
+    "to": "B-ground-exit",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "B-ground-stairs",
+    "to": "B-first-stairs",
+    "type": "stair",
+    "bidirectional": true
+  },
+  {
+    "from": "B-first-stairs",
+    "to": "B-second-stairs",
+    "type": "stair",
+    "bidirectional": true
+  },
+  {
+    "from": "B-second-stairs",
+    "to": "B-second-corridor",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "B-second-corridor",
+    "to": "B2-corridor-303",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "B2-corridor-303",
+    "to": "B-303",
+    "type": "verandah",
+    "bidirectional": true
+  },
+  {
+    "from": "B-second-corridor",
+    "to": "B-second-passage",
+    "type": "passage",
+    "bidirectional": true
+  },
+  {
+    "from": "B-ground-exit",
+    "to": "B-campus-entry",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-201",
+    "to": "C-first-hallway",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "C-first-hallway",
+    "to": "C-first-stairs",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "C-first-stairs",
+    "to": "C-ground-exit",
+    "type": "stair",
+    "bidirectional": true
+  },
+  {
+    "from": "C-ground-exit",
+    "to": "C-campus-entry",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-library",
+    "to": "C-campus-entry",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-100",
+    "to": "F-100-entrance",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "F-100-entrance",
+    "to": "F-first-corridor",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "F-registration",
+    "to": "F-first-corridor",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "F-first-corridor",
+    "to": "F-first-stairs",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "F-first-stairs",
+    "to": "F-ground-stairs",
+    "type": "stair",
+    "bidirectional": true
+  },
+  {
+    "from": "F-ground-stairs",
+    "to": "F-ground-corridor",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "F-001",
+    "to": "F-ground-corridor",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "F-ground-corridor",
+    "to": "F-ground-exit",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "F-ground-exit",
+    "to": "F-campus-entry",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-304",
+    "to": "G-second-passage",
+    "type": "passage",
+    "bidirectional": true
+  },
+  {
+    "from": "G-second-passage",
+    "to": "G-second-stairs",
+    "type": "passage",
+    "bidirectional": true
+  },
+  {
+    "from": "G-second-stairs",
+    "to": "G-first-stairs",
+    "type": "stair",
+    "bidirectional": true
+  },
+  {
+    "from": "G-first-stairs",
+    "to": "G-ground-stairs",
+    "type": "stair",
+    "bidirectional": true
+  },
+  {
+    "from": "G-ground-stairs",
+    "to": "G-ground-exit",
+    "type": "corridor",
+    "bidirectional": true
+  },
+  {
+    "from": "G-ground-exit",
+    "to": "G-campus-entry",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "D-07",
+    "to": "D-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "D-ground-stairs",
+    "to": "D-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "D-ground-exit",
+    "to": "D-campus-entry",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "E-11",
+    "to": "E-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "E-ground-stairs",
+    "to": "E-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "E-ground-exit",
+    "to": "E-campus-entry",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-101",
+    "to": "H-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-102",
+    "to": "H-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-103",
+    "to": "H-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-104",
+    "to": "H-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-105",
+    "to": "H-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-ground-stairs",
+    "to": "H-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-ground-exit",
+    "to": "H-campus-entry",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "K-02",
+    "to": "K-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "K-ground-stairs",
+    "to": "K-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "K-ground-exit",
+    "to": "K-campus-entry",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-campus-entry",
+    "to": "campus-road-H-G",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "D-campus-entry",
+    "to": "campus-road-D-C",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "E-campus-entry",
+    "to": "campus-road-G-D",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "K-campus-entry",
+    "to": "campus-road-K-C",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-second-passage",
+    "to": "campus-B-A-passage-b",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": false
+  },
+  {
+    "from": "campus-B-A-passage-b",
+    "to": "campus-B-A-passage-a",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-B-A-passage-a",
+    "to": "A2-stair-lobby",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": false
+  },
+  {
+    "from": "H-002",
+    "to": "H-basement-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-003",
+    "to": "H-basement-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-basement-stairs",
+    "to": "H-ground-stairs",
+    "type": "stair",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-campus-entry",
+    "to": "campus-C-H-passage",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-C-H-passage",
+    "to": "H-campus-entry",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-104@A-ground-copy-2",
+    "to": "A-ground-lobby",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-310(A)@B-second-copy-2",
+    "to": "B-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315@B-second-copy-2",
+    "to": "B-second-passage",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-305(A)@B-second-copy-2",
+    "to": "B2-corridor-303",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-310(a)@B-second-copy-2",
+    "to": "B-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-305(a)@B-second-copy-2",
+    "to": "B2-corridor-303",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-basement-source-stairs",
+    "to": "B-ground-stairs",
+    "type": "stair",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-first-stairs",
+    "to": "C-second-source-stairs",
+    "type": "stair",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-first-stairs",
+    "to": "F-second-source-stairs",
+    "type": "stair",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-basement-stairs",
+    "to": "H-basement-1-source-stairs",
+    "type": "stair",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-basement-1-source-stairs",
+    "to": "H-ground-stairs",
+    "type": "stair",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-101",
+    "to": "A-ground-lobby",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-101A",
+    "to": "A-ground-verandah-109",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-102",
+    "to": "A-ground-lobby",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-103",
+    "to": "A-ground-verandah-109",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-104",
+    "to": "A-ground-lobby",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-105",
+    "to": "A-ground-verandah-109",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-106",
+    "to": "A-ground-lobby",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-106A",
+    "to": "A-ground-verandah-109",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-107",
+    "to": "A-ground-verandah-109",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-108",
+    "to": "A-ground-lobby",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-110",
+    "to": "A-ground-lobby",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-307",
+    "to": "A2-verandah-305",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-309",
+    "to": "A2-verandah-305",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-310",
+    "to": "A2-verandah-308",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-002",
+    "to": "B-basement-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-003",
+    "to": "B-basement-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-004",
+    "to": "B-basement-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-005",
+    "to": "B-basement-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-200",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-200(A)",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-201",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-202",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-203",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-204",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-205",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-205(A)",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-206",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-207",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-208",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-209",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-210",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-211",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-212",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-213",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-214",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-214(A)",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-215",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-215(A)",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-216",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-217",
+    "to": "B-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-100",
+    "to": "B-ground-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-103",
+    "to": "B-ground-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-104",
+    "to": "B-ground-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-105(A)",
+    "to": "B-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-107",
+    "to": "B-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-108",
+    "to": "B-ground-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-109",
+    "to": "B-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-110",
+    "to": "B-ground-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-110A",
+    "to": "B-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-111",
+    "to": "B-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-112",
+    "to": "B-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-113",
+    "to": "B-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-114",
+    "to": "B-ground-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-114(A)",
+    "to": "B-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-115",
+    "to": "B-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-116",
+    "to": "B-ground-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-117",
+    "to": "B-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-300",
+    "to": "B2-corridor-303",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-300(A)",
+    "to": "B2-corridor-303",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-301",
+    "to": "B2-corridor-303",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-302",
+    "to": "B2-corridor-303",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-304(A)",
+    "to": "B-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-304(B)",
+    "to": "B-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-305",
+    "to": "B2-corridor-303",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-305(A)",
+    "to": "B2-corridor-303",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-306",
+    "to": "B-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-307",
+    "to": "B-second-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-308",
+    "to": "B-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-309",
+    "to": "B-second-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-310",
+    "to": "B-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-310(A)",
+    "to": "B-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-311",
+    "to": "B-second-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-311(A)",
+    "to": "B-second-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-311(B)",
+    "to": "B-second-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-312",
+    "to": "B-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-313",
+    "to": "B-second-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-314",
+    "to": "B-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315",
+    "to": "B-second-passage",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315(A)",
+    "to": "B2-corridor-303",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315(B)",
+    "to": "B2-corridor-303",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315(D)",
+    "to": "B2-corridor-303",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-316",
+    "to": "B-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-317",
+    "to": "B2-corridor-303",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-202",
+    "to": "C-first-hallway",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-203",
+    "to": "C-first-hallway",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-204",
+    "to": "C-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-301",
+    "to": "C-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-302",
+    "to": "C-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-303",
+    "to": "C-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-304",
+    "to": "C-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-101",
+    "to": "F-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-102",
+    "to": "F-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-103",
+    "to": "F-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-104",
+    "to": "F-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-105",
+    "to": "F-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-106",
+    "to": "F-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-107",
+    "to": "F-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-108",
+    "to": "F-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-108A",
+    "to": "F-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-109",
+    "to": "F-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-002",
+    "to": "F-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-003",
+    "to": "F-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-201",
+    "to": "F-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-202",
+    "to": "F-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-203",
+    "to": "F-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-204",
+    "to": "F-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-205",
+    "to": "F-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-206",
+    "to": "F-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-207",
+    "to": "F-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-208",
+    "to": "F-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-209",
+    "to": "F-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-210",
+    "to": "F-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "F-211",
+    "to": "F-second-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-201",
+    "to": "G-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-202",
+    "to": "G-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-203",
+    "to": "G-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-204(A)",
+    "to": "G-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-204(B)",
+    "to": "G-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-210",
+    "to": "G-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-212",
+    "to": "G-first-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-101",
+    "to": "G-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-102",
+    "to": "G-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-103",
+    "to": "G-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-103(A)",
+    "to": "G-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-104",
+    "to": "G-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-104(A)",
+    "to": "G-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-104(B)",
+    "to": "G-ground-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-105",
+    "to": "G-ground-exit",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-301",
+    "to": "G-second-passage",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-302",
+    "to": "G-second-passage",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-303",
+    "to": "G-second-passage",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-305",
+    "to": "G-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-306",
+    "to": "G-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-307",
+    "to": "G-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-308",
+    "to": "G-second-passage",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-309",
+    "to": "G-second-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-310",
+    "to": "G-second-passage",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-001",
+    "to": "H-basement-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-001(A)",
+    "to": "H-basement-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-001(B)",
+    "to": "H-basement-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-001(C)",
+    "to": "H-basement-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-001(D)",
+    "to": "H-basement-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-301(A)",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-301(B)",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-302(A)",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-302(B)",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-303",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-304",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-305",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-306",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-307",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-308",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-309",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-309@H-basement-1-copy-2",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-310",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-311",
+    "to": "H-basement-1-source-stairs",
+    "type": "corridor",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-101",
+    "to": "A-101-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-101A",
+    "to": "A-101A-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-102",
+    "to": "A-102-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-103",
+    "to": "A-103-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-104",
+    "to": "A-104-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-104@A-ground-copy-2",
+    "to": "A-104@A-ground-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-105",
+    "to": "A-105-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-105A1",
+    "to": "A-105A1-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-105A2",
+    "to": "A-105A2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-106",
+    "to": "A-106-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-106A",
+    "to": "A-106A-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-107",
+    "to": "A-107-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-108",
+    "to": "A-108-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-109",
+    "to": "A-109-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-110",
+    "to": "A-110-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-Lobby",
+    "to": "A-Lobby-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-Porch",
+    "to": "A-Porch-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-Reception",
+    "to": "A-Reception-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-Staff-Toilet",
+    "to": "A-Staff-Toilet-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-Store",
+    "to": "A-Store-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-110-walking-path",
+    "to": "A-108-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-108-walking-path",
+    "to": "A-106-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-106-walking-path",
+    "to": "A-104-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-104-walking-path",
+    "to": "A-104@A-ground-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-104@A-ground-copy-2-walking-path",
+    "to": "A-102-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-102-walking-path",
+    "to": "A-Porch-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-Porch-walking-path",
+    "to": "A-Lobby-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-Lobby-walking-path",
+    "to": "A-Store-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-Store-walking-path",
+    "to": "A-Reception-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-Reception-walking-path",
+    "to": "A-101-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-101-walking-path",
+    "to": "A-103-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-103-walking-path",
+    "to": "A-105-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-105-walking-path",
+    "to": "A-107-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-107-walking-path",
+    "to": "A-109-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-109-walking-path",
+    "to": "A-Staff-Toilet-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-Staff-Toilet-walking-path",
+    "to": "A-101A-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-101A-walking-path",
+    "to": "A-105A1-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-105A1-walking-path",
+    "to": "A-105A2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-105A2-walking-path",
+    "to": "A-106A-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-301",
+    "to": "A-301-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-302",
+    "to": "A-302-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-303",
+    "to": "A-303-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-304(a)",
+    "to": "A-304(a)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-304(b)",
+    "to": "A-304(b)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-305",
+    "to": "A-305-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-306",
+    "to": "A-306-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-307",
+    "to": "A-307-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-308",
+    "to": "A-308-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-309",
+    "to": "A-309-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-310",
+    "to": "A-310-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-310-walking-path",
+    "to": "A-308-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-308-walking-path",
+    "to": "A-306-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-306-walking-path",
+    "to": "A-304(b)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-304(b)-walking-path",
+    "to": "A-304(a)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-304(a)-walking-path",
+    "to": "A-302-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-302-walking-path",
+    "to": "A-301-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-301-walking-path",
+    "to": "A-303-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-303-walking-path",
+    "to": "A-305-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-305-walking-path",
+    "to": "A-307-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-307-walking-path",
+    "to": "A-309-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-002",
+    "to": "A-002-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-003",
+    "to": "A-003-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-004",
+    "to": "A-004-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-005",
+    "to": "A-005-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-004-walking-path",
+    "to": "A-005-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-005-walking-path",
+    "to": "A-003-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-003-walking-path",
+    "to": "A-002-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-100",
+    "to": "B-100-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-101",
+    "to": "B-101-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-102",
+    "to": "B-102-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-103",
+    "to": "B-103-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-104",
+    "to": "B-104-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-104(a)",
+    "to": "B-104(a)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-105(A)",
+    "to": "B-105(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-105(B)",
+    "to": "B-105(B)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-107",
+    "to": "B-107-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-108",
+    "to": "B-108-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-109",
+    "to": "B-109-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-110",
+    "to": "B-110-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-110A",
+    "to": "B-110A-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-111",
+    "to": "B-111-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-112",
+    "to": "B-112-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-113",
+    "to": "B-113-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-114",
+    "to": "B-114-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-114(A)",
+    "to": "B-114(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-115",
+    "to": "B-115-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-116",
+    "to": "B-116-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-117",
+    "to": "B-117-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-107-walking-path",
+    "to": "B-109-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-109-walking-path",
+    "to": "B-105(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-105(A)-walking-path",
+    "to": "B-117-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-117-walking-path",
+    "to": "B-105(B)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-105(B)-walking-path",
+    "to": "B-102-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-102-walking-path",
+    "to": "B-101-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-101-walking-path",
+    "to": "B-100-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-100-walking-path",
+    "to": "B-103-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-103-walking-path",
+    "to": "B-104-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-104-walking-path",
+    "to": "B-116-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-116-walking-path",
+    "to": "B-104(a)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-111-walking-path",
+    "to": "B-113-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-113-walking-path",
+    "to": "B-115-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-115-walking-path",
+    "to": "B-114-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-114-walking-path",
+    "to": "B-114(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-114(A)-walking-path",
+    "to": "B-110A-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-110A-walking-path",
+    "to": "B-112-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-112-walking-path",
+    "to": "B-108-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-108-walking-path",
+    "to": "B-110-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-200",
+    "to": "B-200-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-200(A)",
+    "to": "B-200(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-201",
+    "to": "B-201-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-202",
+    "to": "B-202-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-203",
+    "to": "B-203-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-204",
+    "to": "B-204-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-205",
+    "to": "B-205-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-205(A)",
+    "to": "B-205(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-206",
+    "to": "B-206-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-207",
+    "to": "B-207-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-208",
+    "to": "B-208-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-209",
+    "to": "B-209-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-210",
+    "to": "B-210-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-211",
+    "to": "B-211-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-212",
+    "to": "B-212-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-213",
+    "to": "B-213-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-214",
+    "to": "B-214-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-214(A)",
+    "to": "B-214(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-215",
+    "to": "B-215-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-215(A)",
+    "to": "B-215(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-216",
+    "to": "B-216-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-217",
+    "to": "B-217-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-209-walking-path",
+    "to": "B-207-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-207-walking-path",
+    "to": "B-205(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-205(A)-walking-path",
+    "to": "B-217-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-217-walking-path",
+    "to": "B-205-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-205-walking-path",
+    "to": "B-203-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-203-walking-path",
+    "to": "B-201-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-201-walking-path",
+    "to": "B-200-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-200-walking-path",
+    "to": "B-200(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-200(A)-walking-path",
+    "to": "B-202-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-202-walking-path",
+    "to": "B-216-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-216-walking-path",
+    "to": "B-204-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-204-walking-path",
+    "to": "B-206-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-211-walking-path",
+    "to": "B-213-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-213-walking-path",
+    "to": "B-215(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-215(A)-walking-path",
+    "to": "B-215-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-215-walking-path",
+    "to": "B-214-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-214-walking-path",
+    "to": "B-214(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-214(A)-walking-path",
+    "to": "B-208-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-208-walking-path",
+    "to": "B-212-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-212-walking-path",
+    "to": "B-210-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-300",
+    "to": "B-300-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-300(A)",
+    "to": "B-300(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-301",
+    "to": "B-301-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-302",
+    "to": "B-302-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-303",
+    "to": "B-303-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-304(A)",
+    "to": "B-304(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-304(B)",
+    "to": "B-304(B)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-305",
+    "to": "B-305-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-305(A)@B-second-copy-2",
+    "to": "B-305(A)@B-second-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-305(A)",
+    "to": "B-305(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-305(a)@B-second-copy-2",
+    "to": "B-305(a)@B-second-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-306",
+    "to": "B-306-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-307",
+    "to": "B-307-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-308",
+    "to": "B-308-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-309",
+    "to": "B-309-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-310",
+    "to": "B-310-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-310(A)@B-second-copy-2",
+    "to": "B-310(A)@B-second-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-310(A)",
+    "to": "B-310(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-310(a)@B-second-copy-2",
+    "to": "B-310(a)@B-second-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-311",
+    "to": "B-311-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-311(A)",
+    "to": "B-311(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-311(B)",
+    "to": "B-311(B)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-312",
+    "to": "B-312-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-313",
+    "to": "B-313-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-314",
+    "to": "B-314-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315",
+    "to": "B-315-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315@B-second-copy-2",
+    "to": "B-315@B-second-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315(A)",
+    "to": "B-315(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315(B)",
+    "to": "B-315(B)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315(D)",
+    "to": "B-315(D)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-316",
+    "to": "B-316-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-317",
+    "to": "B-317-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-307-walking-path",
+    "to": "B-309-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-309-walking-path",
+    "to": "B-305(A)@B-second-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-305(A)@B-second-copy-2-walking-path",
+    "to": "B-305(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-305(A)-walking-path",
+    "to": "B-305(a)@B-second-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-305(a)@B-second-copy-2-walking-path",
+    "to": "B-315(D)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315(D)-walking-path",
+    "to": "B-317-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-317-walking-path",
+    "to": "B-315(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315(A)-walking-path",
+    "to": "B-315(B)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315(B)-walking-path",
+    "to": "B-305-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-305-walking-path",
+    "to": "B-303-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-303-walking-path",
+    "to": "B-301-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-301-walking-path",
+    "to": "B-300-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-300-walking-path",
+    "to": "B-300(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-300(A)-walking-path",
+    "to": "B-302-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-302-walking-path",
+    "to": "B-304(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-304(A)-walking-path",
+    "to": "B-316-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-316-walking-path",
+    "to": "B-304(B)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-304(B)-walking-path",
+    "to": "B-306-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-314-walking-path",
+    "to": "B-310(A)@B-second-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-310(A)@B-second-copy-2-walking-path",
+    "to": "B-310(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-310(A)-walking-path",
+    "to": "B-310(a)@B-second-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-310(a)@B-second-copy-2-walking-path",
+    "to": "B-312-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-312-walking-path",
+    "to": "B-308-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-308-walking-path",
+    "to": "B-310-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-311-walking-path",
+    "to": "B-311(A)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-311(A)-walking-path",
+    "to": "B-313-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-313-walking-path",
+    "to": "B-311(B)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-311(B)-walking-path",
+    "to": "B-315-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315-walking-path",
+    "to": "B-315@B-second-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-201",
+    "to": "C-201-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-202",
+    "to": "C-202-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-203",
+    "to": "C-203-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-204",
+    "to": "C-204-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-204-walking-path",
+    "to": "C-203-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-203-walking-path",
+    "to": "C-202-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-202-walking-path",
+    "to": "C-201-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-301",
+    "to": "C-301-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-302",
+    "to": "C-302-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-303",
+    "to": "C-303-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-304",
+    "to": "C-304-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-301-walking-path",
+    "to": "C-302-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-302-walking-path",
+    "to": "C-303-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-303-walking-path",
+    "to": "C-304-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "D-07",
+    "to": "D-07-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "E-11",
+    "to": "E-11-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-101",
+    "to": "G-101-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-102",
+    "to": "G-102-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-103",
+    "to": "G-103-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-103(A)",
+    "to": "G-103(A)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-104",
+    "to": "G-104-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-104(A)",
+    "to": "G-104(A)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-104(B)",
+    "to": "G-104(B)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-105",
+    "to": "G-105-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-104-walking-path",
+    "to": "G-103(A)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-103(A)-walking-path",
+    "to": "G-103-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-103-walking-path",
+    "to": "G-101-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-101-walking-path",
+    "to": "G-102-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-104(A)-walking-path",
+    "to": "G-104(B)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-201",
+    "to": "G-201-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-202",
+    "to": "G-202-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-203",
+    "to": "G-203-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-204(A)",
+    "to": "G-204(A)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-204(B)",
+    "to": "G-204(B)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-210",
+    "to": "G-210-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-212",
+    "to": "G-212-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-204(B)-walking-path",
+    "to": "G-204(A)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-204(A)-walking-path",
+    "to": "G-203-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-203-walking-path",
+    "to": "G-201-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-201-walking-path",
+    "to": "G-202-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-212-walking-path",
+    "to": "G-210-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-301",
+    "to": "G-301-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-302",
+    "to": "G-302-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-303",
+    "to": "G-303-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-304",
+    "to": "G-304-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-305",
+    "to": "G-305-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-306",
+    "to": "G-306-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-307",
+    "to": "G-307-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-308",
+    "to": "G-308-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-309",
+    "to": "G-309-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-310",
+    "to": "G-310-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-309-walking-path",
+    "to": "G-305-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-305-walking-path",
+    "to": "G-301-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-301-walking-path",
+    "to": "G-304-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-302-walking-path",
+    "to": "G-303-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-307-walking-path",
+    "to": "G-306-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-306-walking-path",
+    "to": "G-308-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-301(A)",
+    "to": "H-301(A)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-301(B)",
+    "to": "H-301(B)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-302(A)",
+    "to": "H-302(A)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-302(B)",
+    "to": "H-302(B)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-303",
+    "to": "H-303-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-304",
+    "to": "H-304-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-305",
+    "to": "H-305-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-306",
+    "to": "H-306-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-307",
+    "to": "H-307-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-308",
+    "to": "H-308-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-309",
+    "to": "H-309-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-309@H-basement-1-copy-2",
+    "to": "H-309@H-basement-1-copy-2-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-310",
+    "to": "H-310-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-311",
+    "to": "H-311-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-304-walking-path",
+    "to": "H-303-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-303-walking-path",
+    "to": "H-302(B)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-302(B)-walking-path",
+    "to": "H-301(B)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-301(B)-walking-path",
+    "to": "H-302(A)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-302(A)-walking-path",
+    "to": "H-301(A)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-301(A)-walking-path",
+    "to": "H-305-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-305-walking-path",
+    "to": "H-306-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-306-walking-path",
+    "to": "H-307-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-307-walking-path",
+    "to": "H-308-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-308-walking-path",
+    "to": "H-309-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-309-walking-path",
+    "to": "H-309@H-basement-1-copy-2-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-309@H-basement-1-copy-2-walking-path",
+    "to": "H-310-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-310-walking-path",
+    "to": "H-311-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-101",
+    "to": "H-101-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-102",
+    "to": "H-102-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-103",
+    "to": "H-103-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-104",
+    "to": "H-104-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-105",
+    "to": "H-105-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-103-walking-path",
+    "to": "H-105-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-105-walking-path",
+    "to": "H-104-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-104-walking-path",
+    "to": "H-101-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-101-walking-path",
+    "to": "H-102-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "K-02",
+    "to": "K-02-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-109-walking-path",
+    "to": "A-ground-verandah-109",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-Staff-Toilet-walking-path",
+    "to": "A-ground-verandah-109",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-301-walking-path",
+    "to": "A2-verandah-301",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-302-walking-path",
+    "to": "A2-verandah-302",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-303-walking-path",
+    "to": "A2-verandah-303",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-304(a)-walking-path",
+    "to": "A2-verandah-304a",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-304(b)-walking-path",
+    "to": "A2-verandah-304b",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-305-walking-path",
+    "to": "A2-verandah-305",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-306-walking-path",
+    "to": "A2-verandah-306",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-308-walking-path",
+    "to": "A2-verandah-308",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "A-310-walking-path",
+    "to": "A2-verandah-308",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-200-walking-path",
+    "to": "B-first-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-104(a)-walking-path",
+    "to": "B-ground-corridor",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-105(A)-walking-path",
+    "to": "B-ground-exit",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-110A-walking-path",
+    "to": "B-ground-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-301-walking-path",
+    "to": "B2-corridor-303",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-303-walking-path",
+    "to": "B2-corridor-303",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-304(B)-walking-path",
+    "to": "B-second-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-305(a)@B-second-copy-2-walking-path",
+    "to": "B-305(A)@B-second-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-306-walking-path",
+    "to": "B-second-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-310(a)@B-second-copy-2-walking-path",
+    "to": "B-310(A)@B-second-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315-walking-path",
+    "to": "B-second-passage",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315@B-second-copy-2-walking-path",
+    "to": "B-second-passage",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "B-315(D)-walking-path",
+    "to": "B-305(A)@B-second-copy-2-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "D-07-walking-path",
+    "to": "D-ground-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "E-11-walking-path",
+    "to": "E-ground-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-201-walking-path",
+    "to": "G-first-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-101-walking-path",
+    "to": "G-ground-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-105-walking-path",
+    "to": "G-ground-exit",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-305-walking-path",
+    "to": "G-second-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-308-walking-path",
+    "to": "G-second-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-310-walking-path",
+    "to": "G-second-passage",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "K-02-walking-path",
+    "to": "K-ground-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-second-stairs",
+    "to": "G-third-source-stairs",
+    "type": "stair",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-106",
+    "to": "G-106-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-106(a)",
+    "to": "G-106(a)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-107",
+    "to": "G-107-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-107(a)",
+    "to": "G-107(a)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-106(a)-walking-path",
+    "to": "G-106-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-106-walking-path",
+    "to": "G-105-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-105-walking-path",
+    "to": "G-107-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-107-walking-path",
+    "to": "G-107(a)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-205",
+    "to": "G-205-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-206",
+    "to": "G-206-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-207",
+    "to": "G-207-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-208",
+    "to": "G-208-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-211",
+    "to": "G-211-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-213",
+    "to": "G-213-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-214",
+    "to": "G-214-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-205-walking-path",
+    "to": "G-204(B)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-204(B)-walking-path",
+    "to": "G-208-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-208-walking-path",
+    "to": "G-207-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-207-walking-path",
+    "to": "G-204(A)-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-212-walking-path",
+    "to": "G-206-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-206-walking-path",
+    "to": "G-211-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-211-walking-path",
+    "to": "G-210-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-214-walking-path",
+    "to": "G-213-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-311",
+    "to": "G-311-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-312",
+    "to": "G-312-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-313",
+    "to": "G-313-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-314",
+    "to": "G-314-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-312-walking-path",
+    "to": "G-311-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-311-walking-path",
+    "to": "G-310-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-314-walking-path",
+    "to": "G-313-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-406",
+    "to": "G-406-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-407",
+    "to": "G-407-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-408",
+    "to": "G-408-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-409",
+    "to": "G-409-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-410",
+    "to": "G-410-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-411",
+    "to": "G-411-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-412",
+    "to": "G-412-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-413",
+    "to": "G-413-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-414",
+    "to": "G-414-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-407-walking-path",
+    "to": "G-406-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-406-walking-path",
+    "to": "G-408-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-408-walking-path",
+    "to": "G-409-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-412-walking-path",
+    "to": "G-411-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-411-walking-path",
+    "to": "G-410-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-414-walking-path",
+    "to": "G-413-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-213-walking-path",
+    "to": "G-212-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-214-walking-path",
+    "to": "G-212-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-103-walking-path",
+    "to": "G-104(B)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-103(A)-walking-path",
+    "to": "G-107(a)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-104(A)-walking-path",
+    "to": "G-107-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-104(B)-walking-path",
+    "to": "G-107(a)-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-313-walking-path",
+    "to": "G-312-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-314-walking-path",
+    "to": "G-312-walking-path",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-406-walking-path",
+    "to": "G-third-source-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-407-walking-path",
+    "to": "G-third-source-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-408-walking-path",
+    "to": "G-third-source-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-409-walking-path",
+    "to": "G-third-source-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-410-walking-path",
+    "to": "G-third-source-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-411-walking-path",
+    "to": "G-third-source-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-412-walking-path",
+    "to": "G-third-source-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-413-walking-path",
+    "to": "G-third-source-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "G-414-walking-path",
+    "to": "G-third-source-stairs",
+    "type": "verandah",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-003",
+    "to": "C-003-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-004",
+    "to": "C-004-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "H-102-walking-path",
+    "to": "C-003-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "C-003-walking-path",
+    "to": "C-004-walking-path",
+    "type": "passage",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-main-gate",
+    "to": "campus-main-road-gate",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-main-road-gate",
+    "to": "campus-road-south-west",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-south-west",
+    "to": "campus-road-center",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-center",
+    "to": "campus-main-road-north",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-main-road-gate",
+    "to": "campus-main-road-west",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-ground-gate",
+    "to": "campus-road-south-west",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-ground-gate",
+    "to": "campus-parking",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-ground-gate",
+    "to": "campus-boys-parking",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-ground-gate",
+    "to": "campus-girls-parking",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-main-road-west",
+    "to": "campus-road-G-D",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-H-G",
+    "to": "campus-road-G-D",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-G-D",
+    "to": "campus-road-D-C",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-G-D",
+    "to": "G-campus-entry",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-D-C",
+    "to": "D-campus-entry",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-K-C",
+    "to": "campus-road-K-access",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-K-access",
+    "to": "K-campus-entry",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-C-B",
+    "to": "E-campus-entry",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-center",
+    "to": "campus-road-A-approach",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-main-road-north",
+    "to": "campus-road-A-approach",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-A-approach",
+    "to": "campus-road-A-entry",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-A-entry",
+    "to": "A-campus-entry",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-center",
+    "to": "campus-road-BF-approach",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-BF-approach",
+    "to": "B-campus-entry",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-BF-approach",
+    "to": "campus-road-B-F",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-B-F",
+    "to": "campus-road-F-ground",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-F-ground",
+    "to": "campus-road-F-entry",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-F-entry",
+    "to": "F-campus-entry",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-C-entry",
+    "to": "C-campus-entry",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-H-G",
+    "to": "campus-road-H-access",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-H-access",
+    "to": "H-campus-entry",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-A-approach",
+    "to": "campus-road-east-upper",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-east-upper",
+    "to": "campus-road-east-north",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-east-north",
+    "to": "campus-road-botanical",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-botanical",
+    "to": "campus-road-east-bend",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-east-bend",
+    "to": "campus-main-road-east",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-main-road-east",
+    "to": "campus-road-east-south",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-east-south",
+    "to": "campus-road-south-east",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-botanical",
+    "to": "campus-botanical-garden",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-east-north",
+    "to": "campus-j-block-chapel",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-east-upper",
+    "to": "campus-management-office",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-BF-approach",
+    "to": "campus-rain-water-harvesting",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-main-road-gate",
+    "to": "campus-security-cabin-main",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-east-north",
+    "to": "campus-security-cabin-north",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-powerhouse-access",
+    "to": "campus-power-house",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-powerhouse-access",
+    "to": "campus-powerhouse-road",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-powerhouse-road",
+    "to": "campus-powerhouse-north",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-powerhouse-north",
+    "to": "campus-k-north-access",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-k-north-access",
+    "to": "K-campus-entry",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-main-road-gate",
+    "to": "campus-mother-mary-grotto",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-main-road-north",
+    "to": "campus-road-west-upper",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-west-upper",
+    "to": "campus-road-K-C",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-K-C",
+    "to": "campus-road-C-west",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-C-west",
+    "to": "campus-road-C-south",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-C-south",
+    "to": "campus-road-C-B",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-center",
+    "to": "campus-oat",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-F-ground",
+    "to": "campus-cafeteria",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-east-south",
+    "to": "campus-mar-ground-entry",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-mar-ground-entry",
+    "to": "campus-mar-ivanios-ground",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-C-B",
+    "to": "campus-road-B-west-south",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-B-west-south",
+    "to": "campus-road-B-south-east",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-B-south-east",
+    "to": "campus-road-center",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-D-C",
+    "to": "campus-road-B-west-south",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-C-entry",
+    "to": "campus-road-K-C",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  },
+  {
+    "from": "campus-road-C-B",
+    "to": "campus-road-C-south",
+    "type": "road",
+    "bidirectional": true,
+    "approximate": true
+  }
+]

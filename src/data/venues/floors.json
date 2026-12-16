@@ -1,0 +1,149 @@
+[
+  {
+    "id": "A-ground",
+    "buildingId": "A",
+    "label": "Ground Floor",
+    "order": 0,
+    "svgFile": "venue-maps/A-ground.svg"
+  },
+  {
+    "id": "A-second",
+    "buildingId": "A",
+    "label": "Second Floor",
+    "order": 2,
+    "svgFile": "venue-maps/A-second.svg"
+  },
+  {
+    "id": "B-basement",
+    "buildingId": "B",
+    "label": "Basement",
+    "order": -1,
+    "svgFile": "venue-maps/B-ground.svg"
+  },
+  {
+    "id": "B-ground",
+    "buildingId": "B",
+    "label": "Ground Floor",
+    "order": 0,
+    "svgFile": "venue-maps/B-ground.svg"
+  },
+  {
+    "id": "B-first",
+    "buildingId": "B",
+    "label": "First Floor",
+    "order": 1,
+    "svgFile": "venue-maps/B-first.svg"
+  },
+  {
+    "id": "B-second",
+    "buildingId": "B",
+    "label": "Second Floor",
+    "order": 2,
+    "svgFile": "venue-maps/B-second.svg"
+  },
+  {
+    "id": "C-first",
+    "buildingId": "C",
+    "label": "First Floor",
+    "order": 1,
+    "svgFile": "venue-maps/C-first.svg"
+  },
+  {
+    "id": "C-second",
+    "buildingId": "C",
+    "label": "Second Floor",
+    "order": 2,
+    "svgFile": "venue-maps/C-first.svg"
+  },
+  {
+    "id": "D-ground",
+    "buildingId": "D",
+    "label": "Workshop level",
+    "order": 0,
+    "svgFile": "venue-maps/D-ground.svg"
+  },
+  {
+    "id": "E-ground",
+    "buildingId": "E",
+    "label": "Electrical level",
+    "order": 0,
+    "svgFile": "venue-maps/E-ground.svg"
+  },
+  {
+    "id": "F-ground",
+    "buildingId": "F",
+    "label": "Ground Floor",
+    "order": 0,
+    "svgFile": "venue-maps/F-ground.svg"
+  },
+  {
+    "id": "F-first",
+    "buildingId": "F",
+    "label": "First Floor",
+    "order": 1,
+    "svgFile": "venue-maps/F-first.svg"
+  },
+  {
+    "id": "F-second",
+    "buildingId": "F",
+    "label": "Second Floor",
+    "order": 2,
+    "svgFile": "venue-maps/F-first.svg"
+  },
+  {
+    "id": "G-ground",
+    "buildingId": "G",
+    "label": "Ground Floor",
+    "order": 0,
+    "svgFile": "venue-maps/G-ground.svg"
+  },
+  {
+    "id": "G-first",
+    "buildingId": "G",
+    "label": "First Floor",
+    "order": 1,
+    "svgFile": "venue-maps/G-first.svg"
+  },
+  {
+    "id": "G-second",
+    "buildingId": "G",
+    "label": "Second Floor",
+    "order": 2,
+    "svgFile": "venue-maps/G-second.svg"
+  },
+  {
+    "id": "G-third",
+    "buildingId": "G",
+    "label": "Third Floor",
+    "order": 3,
+    "svgFile": "venue-maps/G-second.svg"
+  },
+  {
+    "id": "H-basement",
+    "buildingId": "H",
+    "label": "Basement",
+    "order": -1,
+    "svgFile": "venue-maps/H-basement.svg"
+  },
+  {
+    "id": "H-basement-1",
+    "buildingId": "H",
+    "label": "Basement-1",
+    "order": null,
+    "svgFile": "venue-maps/H-basement-1.svg"
+  },
+  {
+    "id": "H-ground",
+    "buildingId": "H",
+    "label": "Ground Floor",
+    "order": 0,
+    "svgFile": "venue-maps/H-ground.svg"
+  },
+  {
+    "id": "K-ground",
+    "buildingId": "K",
+    "label": "Ground Floor",
+    "order": 0,
+    "svgFile": "venue-maps/K-ground.svg"
+  }
+]

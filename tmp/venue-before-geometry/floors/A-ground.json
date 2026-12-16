@@ -1,0 +1,536 @@
+{
+  "id": "A-ground",
+  "block": "A",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    1240,
+    260
+  ],
+  "rooms": [
+    {
+      "id": "A-108",
+      "label": "A-108",
+      "type": "room",
+      "box": [
+        95,
+        30,
+        87,
+        88
+      ],
+      "door": [
+        160.25,
+        118
+      ],
+      "corridor": "A-ground:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-106",
+      "label": "A-106",
+      "type": "room",
+      "box": [
+        182,
+        30,
+        87,
+        88
+      ],
+      "door": [
+        247.25,
+        118
+      ],
+      "corridor": "A-ground:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-104",
+      "label": "A-104",
+      "type": "room",
+      "box": [
+        269,
+        30,
+        85,
+        88
+      ],
+      "door": [
+        332.75,
+        118
+      ],
+      "corridor": "A-ground:verandah",
+      "confirmed": true,
+      "note": "A-104 appears twice on the plan."
+    },
+    {
+      "id": "A-104-2",
+      "label": "A-104",
+      "type": "room",
+      "box": [
+        354,
+        30,
+        86,
+        88
+      ],
+      "door": [
+        418.5,
+        118
+      ],
+      "corridor": "A-ground:verandah",
+      "confirmed": true,
+      "note": "A-104 appears twice on the plan."
+    },
+    {
+      "id": "A-102",
+      "label": "A-102",
+      "type": "room",
+      "box": [
+        440,
+        30,
+        55,
+        88
+      ],
+      "door": [
+        481.25,
+        118
+      ],
+      "corridor": "A-ground:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-101",
+      "label": "A-101",
+      "type": "room",
+      "box": [
+        585,
+        30,
+        57,
+        88
+      ],
+      "door": [
+        627.75,
+        118
+      ],
+      "corridor": "A-ground:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-103",
+      "label": "A-103",
+      "type": "room",
+      "box": [
+        642,
+        30,
+        85,
+        88
+      ],
+      "door": [
+        705.75,
+        118
+      ],
+      "corridor": "A-ground:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-105",
+      "label": "A-105",
+      "type": "room",
+      "box": [
+        727,
+        30,
+        86,
+        88
+      ],
+      "door": [
+        791.5,
+        118
+      ],
+      "corridor": "A-ground:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-107",
+      "label": "A-107",
+      "type": "room",
+      "box": [
+        813,
+        30,
+        86,
+        88
+      ],
+      "door": [
+        877.5,
+        118
+      ],
+      "corridor": "A-ground:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-109",
+      "label": "A-109",
+      "type": "room",
+      "box": [
+        899,
+        30,
+        86,
+        88
+      ],
+      "door": [
+        963.5,
+        118
+      ],
+      "corridor": "A-ground:verandah",
+      "confirmed": true
+    },
+    {
+      "id": "A-101A",
+      "label": "A-101A",
+      "type": "room",
+      "box": [
+        1045,
+        156,
+        49,
+        62
+      ],
+      "door": [
+        1081.75,
+        156
+      ],
+      "corridor": "A-ground:annex",
+      "confirmed": true
+    },
+    {
+      "id": "A-105A1",
+      "label": "A-105A1",
+      "type": "room",
+      "box": [
+        1094,
+        82,
+        60,
+        36
+      ],
+      "door": [
+        1139.0,
+        118
+      ],
+      "corridor": "A-ground:annex-east",
+      "confirmed": true
+    },
+    {
+      "id": "A-106A",
+      "label": "A-106A",
+      "type": "room",
+      "box": [
+        1154,
+        82,
+        60,
+        36
+      ],
+      "door": [
+        1199.0,
+        118
+      ],
+      "corridor": "A-ground:annex-east",
+      "confirmed": true
+    },
+    {
+      "id": "A-105A2",
+      "label": "A-105A2",
+      "type": "room",
+      "box": [
+        1094,
+        148,
+        120,
+        70
+      ],
+      "door": [
+        1184.0,
+        148
+      ],
+      "corridor": "A-ground:annex-east",
+      "confirmed": true
+    }
+  ],
+  "toilets": [
+    {
+      "id": "A-110",
+      "label": "A-110",
+      "type": "facility",
+      "box": [
+        45,
+        89,
+        50,
+        29
+      ],
+      "door": [
+        82.5,
+        118
+      ],
+      "corridor": "A-ground:verandah",
+      "confirmed": true,
+      "aliases": [
+        "Toilet"
+      ],
+      "facility": "toilet"
+    },
+    {
+      "id": "A-staff-toilet",
+      "label": "Staff Toilet",
+      "type": "facility",
+      "box": [
+        985,
+        89,
+        40,
+        29
+      ],
+      "door": [
+        1015.0,
+        118
+      ],
+      "corridor": "A-ground:verandah",
+      "confirmed": true,
+      "facility": "toilet"
+    }
+  ],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "A-ground:verandah",
+      "box": [
+        45,
+        118,
+        980,
+        38
+      ],
+      "spine": [
+        [
+          45,
+          137
+        ],
+        [
+          1025,
+          137
+        ]
+      ],
+      "label": "Verandah"
+    },
+    {
+      "id": "A-ground:lobby",
+      "box": [
+        495,
+        100,
+        90,
+        18
+      ],
+      "spine": [
+        [
+          540,
+          100
+        ],
+        [
+          540,
+          118
+        ]
+      ],
+      "label": "Lobby"
+    },
+    {
+      "id": "A-ground:porch",
+      "box": [
+        495,
+        156,
+        90,
+        62
+      ],
+      "spine": [
+        [
+          540,
+          156
+        ],
+        [
+          540,
+          218
+        ]
+      ],
+      "label": "Porch"
+    },
+    {
+      "id": "A-ground:annex",
+      "box": [
+        1025,
+        118,
+        69,
+        38
+      ],
+      "spine": [
+        [
+          1025,
+          137
+        ],
+        [
+          1094,
+          137
+        ]
+      ],
+      "label": "Annex passage"
+    },
+    {
+      "id": "A-ground:annex-east",
+      "box": [
+        1094,
+        118,
+        120,
+        30
+      ],
+      "spine": [
+        [
+          1094,
+          133
+        ],
+        [
+          1214,
+          133
+        ]
+      ],
+      "label": "Annex passage"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "A-ground:stair:west",
+      "shaft": "west",
+      "box": [
+        45,
+        156,
+        50,
+        62
+      ],
+      "point": [
+        70,
+        156
+      ],
+      "corridor": "A-ground:verandah"
+    },
+    {
+      "id": "A-ground:stair:centre",
+      "shaft": "centre",
+      "box": [
+        515,
+        30,
+        50,
+        70
+      ],
+      "point": [
+        540,
+        100
+      ],
+      "corridor": "A-ground:lobby"
+    },
+    {
+      "id": "A-ground:stair:east",
+      "shaft": "east",
+      "box": [
+        985,
+        156,
+        40,
+        62
+      ],
+      "point": [
+        1005,
+        156
+      ],
+      "corridor": "A-ground:verandah"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "A-ground:entry:porch",
+      "point": [
+        540,
+        218
+      ],
+      "corridor": "A-ground:porch",
+      "label": "Porch / main entry",
+      "confirmed": true
+    },
+    {
+      "id": "A-ground:entry:west",
+      "point": [
+        70,
+        156
+      ],
+      "corridor": "A-ground:verandah",
+      "label": "West stair exit",
+      "confirmed": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "A-ground:verandah",
+      "b": "A-ground:lobby",
+      "point": [
+        540,
+        118
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "A-ground:verandah",
+      "b": "A-ground:porch",
+      "point": [
+        540,
+        156
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "A-ground:verandah",
+      "b": "A-ground:annex",
+      "point": [
+        1025,
+        137
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "A-ground:annex",
+      "b": "A-ground:annex-east",
+      "point": [
+        1094,
+        133
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "to": "A-first:stair:west",
+      "type": "stair",
+      "confirmed": true,
+      "from": "A-ground:stair:west"
+    },
+    {
+      "to": "A-first:stair:centre",
+      "type": "stair",
+      "confirmed": true,
+      "from": "A-ground:stair:centre"
+    },
+    {
+      "to": "A-first:stair:east",
+      "type": "stair",
+      "confirmed": true,
+      "from": "A-ground:stair:east"
+    }
+  ],
+  "areas": [],
+  "labels": [
+    {
+      "label": "Reception",
+      "point": [
+        572,
+        109
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1231 @@
+{
+  "id": "G-second",
+  "block": "G",
+  "label": "Second Floor",
+  "level": 2,
+  "viewBox": [
+    0,
+    0,
+    6480,
+    4262
+  ],
+  "rooms": [
+    {
+      "id": "G-314",
+      "label": "G-314",
+      "type": "room",
+      "box": [
+        25.0,
+        892.0,
+        705.0,
+        793.0
+      ],
+      "planBox": [
+        25.0,
+        892.0,
+        705.0,
+        793.0
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          25.0,
+          1104.0
+        ],
+        [
+          291.0,
+          1685.0
+        ],
+        [
+          730.0,
+          1478.0
+        ],
+        [
+          468.0,
+          892.0
+        ],
+        [
+          171.81311148159523,
+          1033.741806695038
+        ],
+        [
+          242.0,
+          1183.0
+        ],
+        [
+          114.0,
+          1252.0
+        ],
+        [
+          40.840170227701485,
+          1096.4196025095423
+        ]
+      ],
+      "sourceLabel": "G-314",
+      "printedLabel": "G - 314",
+      "door": [
+        405.14,
+        1631.18
+      ],
+      "corridor": "G-second:stair:wing:access",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Staff Room",
+      "labelPoint": [
+        477,
+        1071
+      ],
+      "labelAngle": -25.35
+    },
+    {
+      "id": "G-313",
+      "label": "G-313",
+      "type": "hall",
+      "box": [
+        468,
+        685,
+        705,
+        793
+      ],
+      "planBox": [
+        468,
+        685,
+        705,
+        793
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          468,
+          892
+        ],
+        [
+          912,
+          685
+        ],
+        [
+          1173,
+          1266
+        ],
+        [
+          730,
+          1478
+        ]
+      ],
+      "sourceLabel": "G-313",
+      "printedLabel": "G - 313",
+      "door": [
+        951.5,
+        1372.0
+      ],
+      "corridor": "G-second:wing",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "PG Lecture Hall",
+      "labelPoint": [
+        938,
+        856
+      ],
+      "labelAngle": -25.34
+    },
+    {
+      "id": "G-312",
+      "label": "G-312",
+      "type": "hall",
+      "box": [
+        912,
+        478,
+        705,
+        788
+      ],
+      "planBox": [
+        912,
+        478,
+        705,
+        788
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          912,
+          685
+        ],
+        [
+          1355,
+          478
+        ],
+        [
+          1617,
+          1059
+        ],
+        [
+          1173,
+          1266
+        ]
+      ],
+      "sourceLabel": "G-312",
+      "printedLabel": "G - 312",
+      "door": [
+        1395.0,
+        1162.5
+      ],
+      "corridor": "G-second:wing",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "PG Lecture Hall",
+      "labelPoint": [
+        1377,
+        654
+      ],
+      "labelAngle": -25.34
+    },
+    {
+      "id": "G-311",
+      "label": "G-311",
+      "type": "hall",
+      "box": [
+        1355,
+        49,
+        1124,
+        1010
+      ],
+      "planBox": [
+        1355,
+        49,
+        1124,
+        1010
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          1355,
+          478
+        ],
+        [
+          2213,
+          49
+        ],
+        [
+          2479,
+          631
+        ],
+        [
+          1617,
+          1059
+        ]
+      ],
+      "sourceLabel": "G-311",
+      "printedLabel": "G - 311",
+      "door": [
+        1614.38,
+        1053.19
+      ],
+      "corridor": "G-second:wing",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "UG Lecture Hall",
+      "labelPoint": [
+        1916,
+        387
+      ],
+      "labelAngle": -25.34
+    },
+    {
+      "id": "G-310",
+      "label": "G-310",
+      "type": "room",
+      "box": [
+        2508,
+        907,
+        291,
+        369
+      ],
+      "planBox": [
+        2508,
+        907,
+        291,
+        369
+      ],
+      "source": "plan",
+      "sourceLabel": "G-310",
+      "printedLabel": "G-310",
+      "door": [
+        2508.0,
+        1257.55
+      ],
+      "corridor": "G-second:lobby",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        2621,
+        1088
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-307",
+      "label": "G-307",
+      "type": "hall",
+      "box": [
+        1607,
+        1602,
+        692,
+        691
+      ],
+      "planBox": [
+        1607,
+        1602,
+        692,
+        691
+      ],
+      "source": "plan",
+      "sourceLabel": "G-307",
+      "printedLabel": "G-307",
+      "door": [
+        2299.0,
+        1947.5
+      ],
+      "corridor": "G-second:spine",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Lecture Hall",
+      "labelPoint": [
+        1911,
+        1972
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-306",
+      "label": "G-306",
+      "type": "hall",
+      "box": [
+        1607,
+        2293,
+        692,
+        673
+      ],
+      "planBox": [
+        1607,
+        2293,
+        692,
+        673
+      ],
+      "source": "plan",
+      "sourceLabel": "G-306",
+      "printedLabel": "G-306",
+      "door": [
+        1953.0,
+        2966.0
+      ],
+      "corridor": "G-second:main",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Lecture Hall",
+      "labelPoint": [
+        1956,
+        2622
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-308",
+      "label": "G-308",
+      "type": "hall",
+      "box": [
+        2506,
+        1602,
+        692,
+        691
+      ],
+      "planBox": [
+        2506,
+        1602,
+        692,
+        691
+      ],
+      "source": "plan",
+      "sourceLabel": "G-308",
+      "printedLabel": "G-308",
+      "door": [
+        2506.0,
+        2293.0
+      ],
+      "corridor": "G-second:spine",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Lecture Hall",
+      "labelPoint": [
+        2861,
+        1899
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-309",
+      "label": "G-309",
+      "type": "hall",
+      "box": [
+        2506,
+        2293,
+        691,
+        673
+      ],
+      "planBox": [
+        2506,
+        2293,
+        691,
+        673
+      ],
+      "source": "plan",
+      "sourceLabel": "G-309",
+      "printedLabel": "G-309",
+      "door": [
+        2851.5,
+        2966.0
+      ],
+      "corridor": "G-second:main",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Elective / Tutorial",
+      "labelPoint": [
+        2849,
+        2598
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-301",
+      "label": "G-301",
+      "type": "room",
+      "box": [
+        4314,
+        2500,
+        454,
+        449
+      ],
+      "planBox": [
+        4314,
+        2500,
+        454,
+        449
+      ],
+      "source": "plan",
+      "sourceLabel": "G-301",
+      "printedLabel": "G-301",
+      "door": [
+        4541.0,
+        2949.0
+      ],
+      "corridor": "G-second:main",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Reception",
+      "labelPoint": [
+        4509,
+        2721
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-305",
+      "label": "G-305",
+      "type": "hall",
+      "box": [
+        2299,
+        3173,
+        1329,
+        915
+      ],
+      "planBox": [
+        2299,
+        3173,
+        1329,
+        915
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          2299,
+          3173
+        ],
+        [
+          3628,
+          3173
+        ],
+        [
+          3628,
+          4088
+        ],
+        [
+          2735,
+          4088
+        ],
+        [
+          2299,
+          3878
+        ]
+      ],
+      "sourceLabel": "G-305",
+      "printedLabel": "G-305",
+      "door": [
+        2963.5,
+        3173.0
+      ],
+      "corridor": "G-second:main",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Drawing Hall",
+      "labelPoint": [
+        3010,
+        3634
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-304",
+      "label": "G-304",
+      "type": "hall",
+      "aliases": [
+        "Visveswaraya Hall"
+      ],
+      "box": [
+        4086,
+        3173,
+        1352,
+        915
+      ],
+      "planBox": [
+        4086,
+        3173,
+        1352,
+        915
+      ],
+      "source": "plan",
+      "sourceLabel": "G-304",
+      "printedLabel": "G-304",
+      "door": [
+        4762.0,
+        3173.0
+      ],
+      "corridor": "G-second:main",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Visvesvaraya Hall",
+      "labelPoint": [
+        4752,
+        3658
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "G-second:wing",
+      "label": "Wing",
+      "box": [
+        291,
+        631,
+        2262,
+        1202
+      ],
+      "planBox": [
+        291,
+        631,
+        2262,
+        1202
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          328,
+          1759
+        ],
+        [
+          2516,
+          710
+        ]
+      ],
+      "planPoints": [
+        [
+          291,
+          1685
+        ],
+        [
+          2479,
+          631
+        ],
+        [
+          2553,
+          788
+        ],
+        [
+          365,
+          1833
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "G-second:lobby",
+      "label": "Lobby",
+      "box": [
+        365,
+        902,
+        2148,
+        931
+      ],
+      "planBox": [
+        365,
+        902,
+        2148,
+        931
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          986,
+          1720
+        ],
+        [
+          2405,
+          1086
+        ]
+      ],
+      "planPoints": [
+        [
+          365,
+          1833
+        ],
+        [
+          2297,
+          902
+        ],
+        [
+          2513,
+          1271
+        ],
+        [
+          1607,
+          1606
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "G-second:neck",
+      "label": "Neck",
+      "box": [
+        2297,
+        1271,
+        207,
+        335
+      ],
+      "planBox": [
+        2297,
+        1271,
+        207,
+        335
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2400,
+          1271
+        ],
+        [
+          2400,
+          1606
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "G-second:spine",
+      "label": "Spine",
+      "box": [
+        2299,
+        1606,
+        207,
+        1351
+      ],
+      "planBox": [
+        2299,
+        1606,
+        207,
+        1351
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2402,
+          1606
+        ],
+        [
+          2402,
+          2957
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "G-second:main",
+      "label": "Main",
+      "box": [
+        1607,
+        2949,
+        3828,
+        224
+      ],
+      "planBox": [
+        1607,
+        2949,
+        3828,
+        224
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          1607,
+          3061
+        ],
+        [
+          5435,
+          3061
+        ]
+      ],
+      "hidden": false
+    },
+    {
+      "id": "G-second:stair:wing:access",
+      "label": "Stair landing",
+      "box": [
+        25,
+        1104,
+        434,
+        571
+      ],
+      "planBox": [
+        25,
+        1104,
+        434,
+        571
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          74.5,
+          1192.5
+        ],
+        [
+          414.5,
+          1650.5
+        ]
+      ],
+      "hidden": true,
+      "planPoints": [
+        [
+          25,
+          1104
+        ],
+        [
+          124,
+          1281
+        ],
+        [
+          370,
+          1675
+        ],
+        [
+          459,
+          1626
+        ]
+      ]
+    },
+    {
+      "id": "G-second:stair:central:access",
+      "label": "Stair landing",
+      "box": [
+        3197,
+        2500,
+        319,
+        466
+      ],
+      "planBox": [
+        3197,
+        2500,
+        319,
+        466
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          3356.5,
+          2500
+        ],
+        [
+          3356.5,
+          2966
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "G-second:stair:east:access",
+      "label": "Stair landing",
+      "box": [
+        5199,
+        2500,
+        239,
+        466
+      ],
+      "planBox": [
+        5199,
+        2500,
+        239,
+        466
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          5318.5,
+          2500
+        ],
+        [
+          5318.5,
+          2966
+        ]
+      ],
+      "hidden": true
+    }
+  ],
+  "stairs": [
+    {
+      "id": "G-second:stair:wing",
+      "shaft": "wing",
+      "box": [
+        25,
+        1104,
+        434,
+        571
+      ],
+      "planBox": [
+        25,
+        1104,
+        434,
+        571
+      ],
+      "source": "plan",
+      "point": [
+        228,
+        1399
+      ],
+      "planPoints": [
+        [
+          25,
+          1104
+        ],
+        [
+          124,
+          1281
+        ],
+        [
+          370,
+          1675
+        ],
+        [
+          459,
+          1626
+        ]
+      ],
+      "corridor": "G-second:stair:wing:access"
+    },
+    {
+      "id": "G-second:stair:central",
+      "shaft": "central",
+      "box": [
+        3197,
+        2500,
+        319,
+        466
+      ],
+      "planBox": [
+        3197,
+        2500,
+        319,
+        466
+      ],
+      "source": "plan",
+      "point": [
+        3356,
+        2733
+      ],
+      "corridor": "G-second:stair:central:access"
+    },
+    {
+      "id": "G-second:stair:east",
+      "shaft": "east",
+      "box": [
+        5199,
+        2500,
+        239,
+        466
+      ],
+      "planBox": [
+        5199,
+        2500,
+        239,
+        466
+      ],
+      "source": "plan",
+      "point": [
+        5318,
+        2733
+      ],
+      "corridor": "G-second:stair:east:access"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "G-second:entry:mech-passage",
+      "point": [
+        3521,
+        3061
+      ],
+      "corridor": "G-second:main",
+      "label": "Passage to Mechanical Block",
+      "confirmed": true
+    },
+    {
+      "id": "G-second:entry:main-passage",
+      "point": [
+        3521,
+        3061
+      ],
+      "corridor": "G-second:main",
+      "label": "Passage to Main Block",
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "G-second:stair:wing",
+      "to": "G-third:stair:wing",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "G-second:stair:central",
+      "to": "G-third:stair:central",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "G-second:stair:east",
+      "to": "G-third:stair:east",
+      "type": "stair",
+      "confirmed": true
+    }
+  ],
+  "areas": [
+    {
+      "id": "G-second:area:stage",
+      "label": "STAGE",
+      "box": [
+        3628,
+        3173,
+        458,
+        915
+      ],
+      "planBox": [
+        3628,
+        3173,
+        458,
+        915
+      ],
+      "source": "plan",
+      "kind": "open",
+      "labelPoint": [
+        3882,
+        3638
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "G-second:area:asst-bursar",
+      "label": "ASST. BURSAR",
+      "box": [
+        3870,
+        2500,
+        444,
+        449
+      ],
+      "planBox": [
+        3870,
+        2500,
+        444,
+        449
+      ],
+      "source": "plan",
+      "kind": "room",
+      "labelPoint": [
+        4070,
+        2725
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "labels": [
+    {
+      "label": "PASSAGE",
+      "point": [
+        863,
+        1508
+      ],
+      "angle": -25.4,
+      "source": "plan"
+    },
+    {
+      "label": "PASSAGE",
+      "point": [
+        1768,
+        1062
+      ],
+      "angle": -25.4,
+      "source": "plan"
+    },
+    {
+      "label": "Lobby",
+      "point": [
+        2238,
+        1091
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "PASSAGE",
+      "point": [
+        2415,
+        2353
+      ],
+      "angle": -90.0,
+      "source": "plan"
+    },
+    {
+      "label": "PASSAGE",
+      "point": [
+        4485,
+        3068
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "PASSAGE",
+      "point": [
+        2881,
+        3095
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    },
+    {
+      "label": "STAFF ROOM",
+      "point": [
+        554,
+        1157
+      ],
+      "angle": -25.35,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "PG LECTURE HALL",
+      "point": [
+        1050,
+        936
+      ],
+      "angle": -25.46,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "PG LECTURE HALL",
+      "point": [
+        1050,
+        936
+      ],
+      "angle": -25.46,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "UG LECTURE HALL",
+      "point": [
+        2018,
+        507
+      ],
+      "angle": -25.4,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "ELECTIVE/ TUTORIAL",
+      "point": [
+        1924,
+        1830
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "LECTURE HALL",
+      "point": [
+        1998,
+        2541
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "LECTURE HALL",
+      "point": [
+        2908,
+        1821
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "ELECTIVE/ TUTORIAL",
+      "point": [
+        2840,
+        2467
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "RECEPTION",
+      "point": [
+        4529,
+        2652
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "DRAWING HALL",
+      "point": [
+        3046,
+        3545
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "VISVESVARAYA HALL",
+      "point": [
+        4846,
+        3564
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "PROFESSOR",
+      "point": [
+        5051,
+        3023
+      ],
+      "angle": 0.0,
+      "source": "plan"
+    }
+  ],
+  "joins": [
+    {
+      "a": "G-second:lobby",
+      "b": "G-second:wing",
+      "point": [
+        1010,
+        1524
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-second:lobby",
+      "b": "G-second:neck",
+      "point": [
+        2400,
+        1292
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-second:neck",
+      "b": "G-second:spine",
+      "point": [
+        2436,
+        1606
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-second:main",
+      "b": "G-second:spine",
+      "point": [
+        2402,
+        2953
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-second:main",
+      "b": "G-second:stair:central:access",
+      "point": [
+        3356,
+        2958
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-second:main",
+      "b": "G-second:stair:east:access",
+      "point": [
+        5317,
+        2958
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "G-second:stair:wing:access",
+      "b": "G-second:wing",
+      "point": [
+        408,
+        1641
+      ],
+      "confirmed": true
+    }
+  ],
+  "planSource": {
+    "page": 12,
+    "cropPixels": [
+      1059,
+      1577,
+      7539,
+      5839
+    ],
+    "dpi": 200
+  }
+}

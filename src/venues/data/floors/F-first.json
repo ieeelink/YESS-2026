@@ -1,0 +1,1271 @@
+{
+  "id": "F-first",
+  "block": "F",
+  "label": "First Floor",
+  "level": 1,
+  "viewBox": [
+    0,
+    0,
+    5125,
+    4755
+  ],
+  "rooms": [
+    {
+      "id": "F-green-room-west",
+      "label": "Green Room",
+      "type": "facility",
+      "box": [
+        264,
+        45,
+        682,
+        482
+      ],
+      "planBox": [
+        264,
+        45,
+        682,
+        482
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          264,
+          45
+        ],
+        [
+          770,
+          45
+        ],
+        [
+          770,
+          232
+        ],
+        [
+          946,
+          232
+        ],
+        [
+          946,
+          527
+        ],
+        [
+          264,
+          527
+        ]
+      ],
+      "sourceLabel": "GREEN ROOM",
+      "printedLabel": "GREEN ROOM",
+      "door": [
+        605.0,
+        527.0
+      ],
+      "corridor": "F-first:backstage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        596,
+        292
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-green-room-east",
+      "label": "Green Room",
+      "type": "facility",
+      "box": [
+        1454,
+        45,
+        637,
+        482
+      ],
+      "planBox": [
+        1454,
+        45,
+        637,
+        482
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          1607,
+          45
+        ],
+        [
+          2091,
+          45
+        ],
+        [
+          2091,
+          527
+        ],
+        [
+          1454,
+          527
+        ],
+        [
+          1454,
+          232
+        ],
+        [
+          1607,
+          232
+        ]
+      ],
+      "sourceLabel": "GREEN ROOM",
+      "printedLabel": "GREEN ROOM",
+      "door": [
+        1772.5,
+        527.0
+      ],
+      "corridor": "F-first:backstage",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        1794,
+        292
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-100",
+      "label": "F-100",
+      "type": "hall",
+      "aliases": [
+        "Olympia",
+        "Main Auditorium"
+      ],
+      "box": [
+        96,
+        574,
+        2195,
+        3919
+      ],
+      "planBox": [
+        96,
+        574,
+        2195,
+        3919
+      ],
+      "source": "plan",
+      "sourceLabel": "F-100",
+      "printedLabel": "F-100",
+      "door": [
+        2291.0,
+        1279.42
+      ],
+      "corridor": "F-first:north",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "hallName": "Olympia Main Auditorium",
+      "labelPoint": [
+        1168,
+        2374
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-109",
+      "label": "F-109",
+      "type": "room",
+      "box": [
+        2561,
+        588,
+        379,
+        599
+      ],
+      "planBox": [
+        2561,
+        588,
+        379,
+        599
+      ],
+      "source": "plan",
+      "sourceLabel": "F-109",
+      "printedLabel": "F-109",
+      "door": [
+        2750.5,
+        1187.0
+      ],
+      "corridor": "F-first:north",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        2770,
+        908
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-108A",
+      "label": "F-108A",
+      "type": "room",
+      "box": [
+        3318,
+        588,
+        402,
+        599
+      ],
+      "planBox": [
+        3318,
+        588,
+        402,
+        599
+      ],
+      "source": "plan",
+      "planPoints": [
+        [
+          3453,
+          588
+        ],
+        [
+          3720,
+          588
+        ],
+        [
+          3720,
+          1187
+        ],
+        [
+          3318,
+          1187
+        ],
+        [
+          3318,
+          934
+        ],
+        [
+          3453,
+          934
+        ]
+      ],
+      "sourceLabel": "F-108A",
+      "printedLabel": "F-108A",
+      "door": [
+        3519.0,
+        1187.0
+      ],
+      "corridor": "F-first:north",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        3573,
+        974
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-108",
+      "label": "F-108",
+      "type": "room",
+      "box": [
+        3720,
+        588,
+        379,
+        599
+      ],
+      "planBox": [
+        3720,
+        588,
+        379,
+        599
+      ],
+      "source": "plan",
+      "sourceLabel": "F-108",
+      "printedLabel": "F-108",
+      "door": [
+        3909.5,
+        1187.0
+      ],
+      "corridor": "F-first:north",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        3892,
+        928
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-107",
+      "label": "F-107",
+      "type": "room",
+      "box": [
+        4099,
+        588,
+        355,
+        599
+      ],
+      "planBox": [
+        4099,
+        588,
+        355,
+        599
+      ],
+      "source": "plan",
+      "sourceLabel": "F-107",
+      "printedLabel": "F-107",
+      "door": [
+        4276.5,
+        1187.0
+      ],
+      "corridor": "F-first:north",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        4279,
+        882
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-106",
+      "label": "F-106",
+      "type": "room",
+      "box": [
+        4454,
+        588,
+        555,
+        764
+      ],
+      "planBox": [
+        4454,
+        588,
+        555,
+        764
+      ],
+      "source": "plan",
+      "sourceLabel": "F-106",
+      "printedLabel": "F-106",
+      "door": [
+        5009.0,
+        1267.96
+      ],
+      "corridor": "F-first:north",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        4693,
+        991
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-105",
+      "label": "F-105",
+      "type": "room",
+      "box": [
+        4251,
+        1352,
+        758,
+        1160
+      ],
+      "planBox": [
+        4251,
+        1352,
+        758,
+        1160
+      ],
+      "source": "plan",
+      "sourceLabel": "F-105",
+      "printedLabel": "F-105",
+      "door": [
+        4630.0,
+        1352.0
+      ],
+      "corridor": "F-first:north",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        4618,
+        1880
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-104",
+      "label": "F-104",
+      "type": "room",
+      "box": [
+        4252,
+        2878,
+        757,
+        758
+      ],
+      "planBox": [
+        4252,
+        2878,
+        757,
+        758
+      ],
+      "source": "plan",
+      "sourceLabel": "F-104",
+      "printedLabel": "F-104",
+      "door": [
+        4252.0,
+        2878.0
+      ],
+      "corridor": "F-first:east",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        4576,
+        3232
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-103",
+      "label": "F-103",
+      "type": "room",
+      "box": [
+        4459,
+        3636,
+        366,
+        234
+      ],
+      "planBox": [
+        4459,
+        3636,
+        366,
+        234
+      ],
+      "source": "plan",
+      "sourceLabel": "F-103",
+      "printedLabel": "F-103",
+      "door": [
+        4642.0,
+        3870.0
+      ],
+      "corridor": "F-first:south-east",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        4730,
+        3742
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-102",
+      "label": "F-102",
+      "type": "room",
+      "box": [
+        4058,
+        3847,
+        384,
+        647
+      ],
+      "planBox": [
+        4058,
+        3847,
+        384,
+        647
+      ],
+      "source": "plan",
+      "sourceLabel": "F-102",
+      "printedLabel": "F-102",
+      "door": [
+        4157.84,
+        3847.0
+      ],
+      "corridor": "F-first:east",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        4240,
+        4231
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-101",
+      "label": "F-101",
+      "type": "room",
+      "box": [
+        3300,
+        3847,
+        758,
+        647
+      ],
+      "planBox": [
+        3300,
+        3847,
+        758,
+        647
+      ],
+      "source": "plan",
+      "sourceLabel": "F-101",
+      "printedLabel": "F-101",
+      "door": [
+        3679.0,
+        3847.0
+      ],
+      "corridor": "F-first:south",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        3707,
+        4192
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-registration",
+      "label": "Registration Desk",
+      "type": "facility",
+      "aliases": [
+        "Registration"
+      ],
+      "facility": "registration",
+      "box": [
+        2559,
+        3856,
+        741,
+        638
+      ],
+      "planBox": [
+        2559,
+        3856,
+        741,
+        638
+      ],
+      "source": "plan",
+      "sourceLabel": "REGISTRATION DESK",
+      "printedLabel": "REGISTRATION DESK",
+      "door": [
+        2559.0,
+        3856.0
+      ],
+      "corridor": "F-first:west",
+      "confirmed": true,
+      "doorSource": "wall-midpoint",
+      "labelPoint": [
+        2940,
+        4193
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "F-first:north",
+      "label": "North",
+      "box": [
+        2291,
+        1187,
+        2720,
+        165
+      ],
+      "planBox": [
+        2291,
+        1187,
+        2720,
+        165
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2291,
+          1269
+        ],
+        [
+          5011,
+          1269
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-first:west",
+      "label": "West",
+      "box": [
+        2291,
+        1355,
+        581,
+        2501
+      ],
+      "planBox": [
+        2291,
+        1355,
+        581,
+        2501
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2581,
+          1355
+        ],
+        [
+          2581,
+          3856
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-first:east",
+      "label": "East",
+      "box": [
+        4061,
+        1363,
+        191,
+        2484
+      ],
+      "planBox": [
+        4061,
+        1363,
+        191,
+        2484
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          4156,
+          1363
+        ],
+        [
+          4156,
+          3847
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-first:south",
+      "label": "South",
+      "box": [
+        2547,
+        3686,
+        1888,
+        170
+      ],
+      "planBox": [
+        2547,
+        3686,
+        1888,
+        170
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2547,
+          3771
+        ],
+        [
+          4435,
+          3771
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-first:backstage",
+      "label": "Backstage",
+      "box": [
+        264,
+        525,
+        2027,
+        49
+      ],
+      "planBox": [
+        264,
+        525,
+        2027,
+        49
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          264,
+          549
+        ],
+        [
+          2291,
+          549
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-first:north-west",
+      "label": "North west",
+      "box": [
+        2291,
+        527,
+        270,
+        828
+      ],
+      "planBox": [
+        2291,
+        527,
+        270,
+        828
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2426,
+          527
+        ],
+        [
+          2426,
+          1355
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-first:entrance-access",
+      "label": "Entrance access",
+      "box": [
+        929,
+        4493,
+        1618,
+        152
+      ],
+      "planBox": [
+        929,
+        4493,
+        1618,
+        152
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          929,
+          4569
+        ],
+        [
+          2547,
+          4569
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-first:west-lower",
+      "label": "West lower",
+      "box": [
+        2291,
+        3854,
+        268,
+        640
+      ],
+      "planBox": [
+        2291,
+        3854,
+        268,
+        640
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          2425,
+          3854
+        ],
+        [
+          2425,
+          4494
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-first:south-east",
+      "label": "South east",
+      "box": [
+        4442,
+        3847,
+        569,
+        71
+      ],
+      "planBox": [
+        4442,
+        3847,
+        569,
+        71
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          4442,
+          3882
+        ],
+        [
+          5011,
+          3882
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-first:stair:auditorium-entry:access",
+      "label": "Stair landing",
+      "box": [
+        929,
+        4493,
+        505,
+        152
+      ],
+      "planBox": [
+        929,
+        4493,
+        505,
+        152
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          929,
+          4569.0
+        ],
+        [
+          1434,
+          4569.0
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-first:stair:north:access",
+      "label": "Stair landing",
+      "box": [
+        2940,
+        588,
+        378,
+        595
+      ],
+      "planBox": [
+        2940,
+        588,
+        378,
+        595
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          3129.0,
+          588
+        ],
+        [
+          3129.0,
+          1183
+        ]
+      ],
+      "hidden": true
+    },
+    {
+      "id": "F-first:stair:east:access",
+      "label": "Stair landing",
+      "box": [
+        4262,
+        2512,
+        747,
+        366
+      ],
+      "planBox": [
+        4262,
+        2512,
+        747,
+        366
+      ],
+      "source": "plan",
+      "spine": [
+        [
+          4262,
+          2695.0
+        ],
+        [
+          5009,
+          2695.0
+        ]
+      ],
+      "hidden": true
+    }
+  ],
+  "stairs": [
+    {
+      "id": "F-first:stair:auditorium-entry",
+      "shaft": "auditorium-entry",
+      "box": [
+        929,
+        4493,
+        505,
+        152
+      ],
+      "planBox": [
+        929,
+        4493,
+        505,
+        152
+      ],
+      "source": "plan",
+      "point": [
+        1181,
+        4569
+      ],
+      "corridor": "F-first:entrance-access"
+    },
+    {
+      "id": "F-first:stair:north",
+      "shaft": "north",
+      "box": [
+        2940,
+        588,
+        378,
+        595
+      ],
+      "planBox": [
+        2940,
+        588,
+        378,
+        595
+      ],
+      "source": "plan",
+      "point": [
+        3129,
+        885
+      ],
+      "corridor": "F-first:stair:north:access"
+    },
+    {
+      "id": "F-first:stair:east",
+      "shaft": "east",
+      "box": [
+        4262,
+        2512,
+        747,
+        366
+      ],
+      "planBox": [
+        4262,
+        2512,
+        747,
+        366
+      ],
+      "source": "plan",
+      "point": [
+        4635,
+        2695
+      ],
+      "corridor": "F-first:stair:east:access"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "F-first:entry:main",
+      "point": [
+        3491,
+        3771
+      ],
+      "corridor": "F-first:south",
+      "label": "Main Auditorium entrance",
+      "confirmed": true
+    },
+    {
+      "id": "F-first:entry:registration",
+      "point": [
+        3491,
+        3771
+      ],
+      "corridor": "F-first:south",
+      "label": "Registration entry",
+      "confirmed": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "F-first:stair:north",
+      "to": "F-second:stair:north",
+      "type": "stair",
+      "confirmed": true
+    },
+    {
+      "from": "F-first:stair:east",
+      "to": "F-second:stair:east",
+      "type": "stair",
+      "confirmed": true
+    }
+  ],
+  "areas": [
+    {
+      "id": "F-first:area:stage",
+      "label": "STAGE",
+      "box": [
+        438,
+        574,
+        1565,
+        605
+      ],
+      "planBox": [
+        438,
+        574,
+        1565,
+        605
+      ],
+      "source": "plan",
+      "kind": "open",
+      "labelPoint": [
+        1254,
+        903
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-first:area:lower-terrace",
+      "label": "LOWER TERRACE",
+      "box": [
+        2573,
+        225,
+        1023,
+        363
+      ],
+      "planBox": [
+        2573,
+        225,
+        1023,
+        363
+      ],
+      "source": "plan",
+      "kind": "open",
+      "labelPoint": [
+        3069,
+        393
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-first:area:canteen-below",
+      "label": "CANTEEN BELOW",
+      "box": [
+        2872,
+        1352,
+        1189,
+        2334
+      ],
+      "planBox": [
+        2872,
+        1352,
+        1189,
+        2334
+      ],
+      "source": "plan",
+      "kind": "open",
+      "labelPoint": [
+        3484,
+        1948
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-first:area:room-north",
+      "label": "ROOM",
+      "box": [
+        3318,
+        588,
+        135,
+        175
+      ],
+      "planBox": [
+        3318,
+        588,
+        135,
+        175
+      ],
+      "source": "plan",
+      "kind": "room",
+      "labelPoint": [
+        3402,
+        667
+      ],
+      "labelAngle": 0.0
+    },
+    {
+      "id": "F-first:area:room-south",
+      "label": "ROOM",
+      "box": [
+        3318,
+        763,
+        135,
+        171
+      ],
+      "planBox": [
+        3318,
+        763,
+        135,
+        171
+      ],
+      "source": "plan",
+      "kind": "room",
+      "labelPoint": [
+        3414,
+        837
+      ],
+      "labelAngle": 0.0
+    }
+  ],
+  "labels": [
+    {
+      "label": "OLYMPIA",
+      "point": [
+        1167,
+        2578
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    },
+    {
+      "label": "(MAIN AUDITORIUM)",
+      "point": [
+        1008,
+        2782
+      ],
+      "angle": 0.0,
+      "source": "plan",
+      "secondary": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "F-first:north",
+      "b": "F-first:west",
+      "point": [
+        2291,
+        1354
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:north",
+      "b": "F-first:north-west",
+      "point": [
+        2381,
+        1270
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:north",
+      "b": "F-first:stair:north:access",
+      "point": [
+        3318,
+        1185
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:west",
+      "b": "F-first:west-lower",
+      "point": [
+        2380,
+        3855
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:east",
+      "b": "F-first:north",
+      "point": [
+        4061,
+        1358
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:east",
+      "b": "F-first:south",
+      "point": [
+        4156,
+        3766
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:east",
+      "b": "F-first:stair:east:access",
+      "point": [
+        4257,
+        2512
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:south",
+      "b": "F-first:west",
+      "point": [
+        2710,
+        3771
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:south",
+      "b": "F-first:west-lower",
+      "point": [
+        2553,
+        3855
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:south",
+      "b": "F-first:south-east",
+      "point": [
+        4438,
+        3847
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:backstage",
+      "b": "F-first:north-west",
+      "point": [
+        2291,
+        558
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:north-west",
+      "b": "F-first:west",
+      "point": [
+        2399,
+        1355
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:entrance-access",
+      "b": "F-first:west-lower",
+      "point": [
+        2419,
+        4494
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-first:entrance-access",
+      "b": "F-first:stair:auditorium-entry:access",
+      "point": [
+        1097,
+        4544
+      ],
+      "confirmed": true
+    }
+  ],
+  "planSource": {
+    "page": 7,
+    "cropPixels": [
+      1897,
+      1158,
+      7022,
+      5913
+    ],
+    "dpi": 200
+  }
+}

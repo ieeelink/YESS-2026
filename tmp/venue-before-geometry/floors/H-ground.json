@@ -1,0 +1,259 @@
+{
+  "id": "H-ground",
+  "block": "H",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    1300,
+    540
+  ],
+  "rooms": [
+    {
+      "id": "H-101",
+      "label": "H-101",
+      "type": "lab",
+      "box": [
+        340,
+        120,
+        270,
+        180
+      ],
+      "door": [
+        542.5,
+        300
+      ],
+      "corridor": "H-ground:passage",
+      "confirmed": true,
+      "hallName": "Heat Engines Lab"
+    },
+    {
+      "id": "H-102",
+      "label": "H-102",
+      "type": "lab",
+      "box": [
+        745,
+        120,
+        300,
+        180
+      ],
+      "door": [
+        970.0,
+        300
+      ],
+      "corridor": "H-ground:passage",
+      "confirmed": true,
+      "hallName": "Fluid Mechanics and Machines Lab"
+    },
+    {
+      "id": "H-103",
+      "label": "H-103",
+      "type": "room",
+      "box": [
+        30,
+        250,
+        255,
+        50
+      ],
+      "door": [
+        221.25,
+        300
+      ],
+      "corridor": "H-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "H-104",
+      "label": "H-104",
+      "type": "room",
+      "box": [
+        225,
+        390,
+        60,
+        60
+      ],
+      "door": [
+        285,
+        435.0
+      ],
+      "corridor": "H-ground:entry-lobby",
+      "confirmed": true
+    },
+    {
+      "id": "H-105",
+      "label": "H-105",
+      "type": "room",
+      "box": [
+        225,
+        450,
+        60,
+        60
+      ],
+      "door": [
+        285,
+        495.0
+      ],
+      "corridor": "H-ground:entry-lobby",
+      "confirmed": true
+    },
+    {
+      "id": "H-C-003",
+      "label": "C-003",
+      "type": "room",
+      "box": [
+        1090,
+        235,
+        60,
+        65
+      ],
+      "door": [
+        1135.0,
+        300
+      ],
+      "corridor": "H-ground:passage",
+      "confirmed": true
+    },
+    {
+      "id": "H-C-004",
+      "label": "C-004",
+      "type": "room",
+      "box": [
+        1150,
+        120,
+        130,
+        180
+      ],
+      "door": [
+        1247.5,
+        300
+      ],
+      "corridor": "H-ground:passage",
+      "confirmed": true
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "H-ground:passage",
+      "box": [
+        30,
+        300,
+        1250,
+        50
+      ],
+      "spine": [
+        [
+          30,
+          325.0
+        ],
+        [
+          1280,
+          325.0
+        ]
+      ],
+      "label": "Passage"
+    },
+    {
+      "id": "H-ground:entry-lobby",
+      "box": [
+        285,
+        350,
+        55,
+        160
+      ],
+      "spine": [
+        [
+          312.5,
+          350
+        ],
+        [
+          312.5,
+          510
+        ]
+      ],
+      "label": "Entrance lobby"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "H-ground:stair:west",
+      "shaft": "west",
+      "box": [
+        285,
+        235,
+        55,
+        65
+      ],
+      "point": [
+        312.5,
+        300
+      ],
+      "corridor": "H-ground:passage"
+    },
+    {
+      "id": "H-ground:stair:east",
+      "shaft": "east",
+      "box": [
+        1045,
+        235,
+        45,
+        65
+      ],
+      "point": [
+        1067.5,
+        300
+      ],
+      "corridor": "H-ground:passage"
+    }
+  ],
+  "lifts": [],
+  "entries": [
+    {
+      "id": "H-ground:entry:main",
+      "point": [
+        312.5,
+        510
+      ],
+      "corridor": "H-ground:entry-lobby",
+      "label": "Entrance lobby entry",
+      "confirmed": true
+    },
+    {
+      "id": "H-ground:entry:g-passage",
+      "point": [
+        30,
+        325
+      ],
+      "corridor": "H-ground:passage",
+      "label": "Passage to G Block",
+      "confirmed": true
+    }
+  ],
+  "joins": [
+    {
+      "a": "H-ground:passage",
+      "b": "H-ground:entry-lobby",
+      "point": [
+        312.5,
+        350
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [],
+  "areas": [
+    {
+      "label": "",
+      "box": [
+        30,
+        60,
+        255,
+        190
+      ],
+      "kind": "open"
+    }
+  ],
+  "labels": []
+}

@@ -1,0 +1,381 @@
+{
+  "id": "F-second",
+  "block": "F",
+  "label": "Second Floor",
+  "level": 2,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    850
+  ],
+  "rooms": [
+    {
+      "id": "F-211",
+      "label": "F-211",
+      "type": "room",
+      "box": [
+        535,
+        115,
+        95,
+        95
+      ],
+      "door": [
+        606.25,
+        210
+      ],
+      "corridor": "F-second:north",
+      "confirmed": true
+    },
+    {
+      "id": "F-210",
+      "label": "F-210",
+      "type": "room",
+      "box": [
+        730,
+        115,
+        100,
+        95
+      ],
+      "door": [
+        805.0,
+        210
+      ],
+      "corridor": "F-second:north",
+      "confirmed": true
+    },
+    {
+      "id": "F-209",
+      "label": "F-209",
+      "type": "room",
+      "box": [
+        830,
+        115,
+        100,
+        95
+      ],
+      "door": [
+        905.0,
+        210
+      ],
+      "corridor": "F-second:north",
+      "confirmed": true
+    },
+    {
+      "id": "F-208",
+      "label": "F-208",
+      "type": "room",
+      "box": [
+        930,
+        115,
+        205,
+        95
+      ],
+      "door": [
+        1083.75,
+        210
+      ],
+      "corridor": "F-second:north",
+      "confirmed": true
+    },
+    {
+      "id": "F-207",
+      "label": "F-207",
+      "type": "room",
+      "box": [
+        980,
+        255,
+        155,
+        95
+      ],
+      "door": [
+        980,
+        326.25
+      ],
+      "corridor": "F-second:east",
+      "confirmed": true
+    },
+    {
+      "id": "F-206",
+      "label": "F-206",
+      "type": "room",
+      "box": [
+        980,
+        350,
+        155,
+        100
+      ],
+      "door": [
+        980,
+        425.0
+      ],
+      "corridor": "F-second:east",
+      "confirmed": true
+    },
+    {
+      "id": "F-205",
+      "label": "F-205",
+      "type": "room",
+      "box": [
+        980,
+        520,
+        155,
+        150
+      ],
+      "door": [
+        980,
+        632.5
+      ],
+      "corridor": "F-second:east",
+      "confirmed": true
+    },
+    {
+      "id": "F-204",
+      "label": "F-204",
+      "type": "room",
+      "box": [
+        980,
+        670,
+        155,
+        65
+      ],
+      "door": [
+        980,
+        718.75
+      ],
+      "corridor": "F-second:east",
+      "confirmed": true
+    },
+    {
+      "id": "F-201",
+      "label": "F-201",
+      "type": "room",
+      "box": [
+        535,
+        665,
+        140,
+        70
+      ],
+      "door": [
+        640.0,
+        735
+      ],
+      "corridor": "F-second:south",
+      "confirmed": true
+    },
+    {
+      "id": "F-202",
+      "label": "F-202",
+      "type": "room",
+      "box": [
+        675,
+        665,
+        150,
+        70
+      ],
+      "door": [
+        787.5,
+        735
+      ],
+      "corridor": "F-second:south",
+      "confirmed": true
+    },
+    {
+      "id": "F-203",
+      "label": "F-203",
+      "type": "room",
+      "box": [
+        825,
+        665,
+        105,
+        70
+      ],
+      "door": [
+        903.75,
+        735
+      ],
+      "corridor": "F-second:south",
+      "confirmed": true
+    }
+  ],
+  "toilets": [],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "F-second:north",
+      "box": [
+        470,
+        210,
+        665,
+        45
+      ],
+      "spine": [
+        [
+          470,
+          232.5
+        ],
+        [
+          1135,
+          232.5
+        ]
+      ],
+      "label": "Passage"
+    },
+    {
+      "id": "F-second:west",
+      "box": [
+        470,
+        255,
+        65,
+        480
+      ],
+      "spine": [
+        [
+          502.5,
+          255
+        ],
+        [
+          502.5,
+          735
+        ]
+      ],
+      "label": "Balcony"
+    },
+    {
+      "id": "F-second:east",
+      "box": [
+        930,
+        255,
+        50,
+        480
+      ],
+      "spine": [
+        [
+          955.0,
+          255
+        ],
+        [
+          955.0,
+          735
+        ]
+      ],
+      "label": "Passage"
+    },
+    {
+      "id": "F-second:south",
+      "box": [
+        20,
+        735,
+        960,
+        45
+      ],
+      "spine": [
+        [
+          20,
+          757.5
+        ],
+        [
+          980,
+          757.5
+        ]
+      ],
+      "label": "Entry passage"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "F-second:stair:north",
+      "shaft": "north",
+      "box": [
+        630,
+        115,
+        100,
+        95
+      ],
+      "point": [
+        680,
+        210
+      ],
+      "corridor": "F-second:north"
+    },
+    {
+      "id": "F-second:stair:east",
+      "shaft": "east",
+      "box": [
+        980,
+        450,
+        155,
+        70
+      ],
+      "point": [
+        980,
+        485
+      ],
+      "corridor": "F-second:east"
+    }
+  ],
+  "lifts": [],
+  "entries": [],
+  "joins": [
+    {
+      "a": "F-second:north",
+      "b": "F-second:west",
+      "point": [
+        502,
+        255
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-second:north",
+      "b": "F-second:east",
+      "point": [
+        955,
+        255
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-second:west",
+      "b": "F-second:south",
+      "point": [
+        502,
+        735
+      ],
+      "confirmed": true
+    },
+    {
+      "a": "F-second:east",
+      "b": "F-second:south",
+      "point": [
+        955,
+        735
+      ],
+      "confirmed": true
+    }
+  ],
+  "connections": [],
+  "areas": [
+    {
+      "label": "Indoor play area below",
+      "box": [
+        20,
+        115,
+        450,
+        620
+      ],
+      "kind": "open"
+    },
+    {
+      "label": "Courtyard below",
+      "box": [
+        555,
+        275,
+        350,
+        365
+      ],
+      "kind": "open"
+    }
+  ],
+  "labels": []
+}
