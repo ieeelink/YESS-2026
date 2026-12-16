@@ -65,18 +65,37 @@ export function routeMarkMarkup(input:Point[], unitsPerPixel:number, floorChange
   const first=points[0],last=points[points.length-1];
   if (points.length>1) {
     const p=points.map(v=>v.join(",")).join(" ");
-    const attrs='fill="none" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"';
-    out.push(`<polyline points="${p}" ${attrs} stroke="${nav.outline}" stroke-width="10"/><polyline points="${p}" ${attrs} stroke="${nav.route}" stroke-width="5.5"/>`);
-    let next=40*u;
+    const attrs='fill="none" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" stroke-dasharray="4 8"';
+    out.push(`<polyline points="${p}" ${attrs} stroke="${nav.outline}" stroke-width="5"/><polyline points="${p}" ${attrs} stroke="${nav.route}" stroke-width="2.5"/>`);
+    const segments:{a:Point;dx:number;dy:number;length:number;offset:number}[]=[];
+    let total=0;
     for (let i=1;i<points.length;i++) {
-      const a=points[i-1],b=points[i],dx=b[0]-a[0],dy=b[1]-a[1],len=Math.hypot(dx,dy);
-      if (!len) continue;
-      while (next<len) {
-        const x=a[0]+dx*next/len,y=a[1]+dy*next/len,angle=Math.atan2(dy,dx)*180/Math.PI;
-        out.push(`<path d="M${-3*u} ${-4*u} L${2*u} 0 ${-3*u} ${4*u}" transform="translate(${x} ${y}) rotate(${angle})" fill="none" stroke="${nav.arrow}" stroke-width="${1.8*u}" stroke-linecap="round" stroke-linejoin="round"/>`);
-        next+=40*u;
-      }
-      next-=len;
+      const a=points[i-1],b=points[i],dx=b[0]-a[0],dy=b[1]-a[1],length=Math.hypot(dx,dy);
+      if (!length) continue;
+      segments.push({a,dx,dy,length,offset:total});total+=length;
+    }
+    // Filled chevrons show travel direction along the dashed guide, including on short routes.
+    let drawn=0;
+    const chevron=(segment:typeof segments[number],along:number)=>{
+      const size=Math.min(u,total/18,segment.length/14);
+      const x=segment.a[0]+segment.dx*along/segment.length,y=segment.a[1]+segment.dy*along/segment.length;
+      const angle=Math.atan2(segment.dy,segment.dx)*180/Math.PI;
+      out.push(`<path data-route-chevron="" d="M${-6*size} ${-5*size} H${size} L${7*size} 0 ${size} ${5*size} H${-6*size} L0 0Z" transform="translate(${x} ${y}) rotate(${angle})" fill="${nav.route}" stroke="${nav.outline}" stroke-width="${1.5*size}" stroke-linejoin="round"/>`);
+      drawn++;
+    };
+    const count=Math.max(1,Math.floor(total/(28*u)));
+    for (let i=0;i<count && total>=8*u;i++) {
+      const distance=(i+.5)*total/count;
+      const segment=segments.find(s=>distance<=s.offset+s.length);
+      if (!segment) continue;
+      const along=distance-segment.offset;
+      const size=Math.min(u,total/18,segment.length/14);
+      if (count>1 && Math.min(along,segment.length-along)<7*size) continue;
+      chevron(segment,along);
+    }
+    if (!drawn && total>=8*u && segments.length) {
+      const longest=segments.reduce((a,b)=>a.length>=b.length?a:b);
+      chevron(longest,longest.length/2);
     }
   }
   if (floorChange) {

@@ -323,7 +323,14 @@ export function mountVenuesPage() {
     else $("[data-status]").textContent=type.endsWith("-washroom") ? missing : "No confirmed route to this facility is available.";
   });
   const menu=$<HTMLButtonElement>(".events-nav__menu"), panel=$(".events-menu");
-  menu.addEventListener("click",()=>{panel.hidden=!panel.hidden;menu.setAttribute("aria-expanded",String(!panel.hidden));});
+  const closeMenu=()=>{panel.hidden=true;menu.setAttribute("aria-expanded","false");menu.setAttribute("aria-label","Open navigation");};
+  menu.addEventListener("click",()=>{
+    panel.hidden=!panel.hidden;
+    menu.setAttribute("aria-expanded",String(!panel.hidden));
+    menu.setAttribute("aria-label",panel.hidden ? "Open navigation" : "Close navigation");
+  });
+  panel.addEventListener("click",e=>{if (e.target instanceof Element && e.target.closest("a")) closeMenu();});
+  page.addEventListener("keydown",e=>{if (e.key==="Escape" && !panel.hidden) {closeMenu();menu.focus();}});
   drawViewer();draw();
 }
 mountVenuesPage();

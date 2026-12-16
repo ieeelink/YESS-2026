@@ -1,7 +1,9 @@
 import { defineConfig, type Plugin } from "vite";
+import { posterAssets } from "./scripts/poster-assets";
 import { CONFIG } from "./src/content/config";
 import { watchEvents } from "./scripts/watch-events";
 import { cta, directions, esc, faq, highlights, highlightsCount, marquee, notifyDialog, programme, socials, sponsors } from "./src/render/sections";
+
 
 /**
  * Fills {{TOKENS}} in index.html from the content files at build time, so the facts live in one
@@ -79,7 +81,9 @@ function contentTokens(): Plugin {
 
 export default defineConfig({
   base: "./", // works from any sub-path or subdomain; the domain is never hard-coded
-  plugins: [contentTokens(), watchEvents()],
+  envPrefix: ["VITE_", "NEXT_PUBLIC_"],
+  optimizeDeps: { include: ["react", "react-dom/client", "react/jsx-runtime", "react/jsx-dev-runtime", "framer-motion", "lenis"] },
+  plugins: [contentTokens(), posterAssets(), watchEvents()],
   server: {
     fs: { deny: [".env", ".env.*", "*.{crt,pem}", "**/.git/**", "**/*.xlsx", "**/src/data/sync-report.*"] }
   },
@@ -91,9 +95,7 @@ export default defineConfig({
       input: {
         main: "index.html",
         events: "events/index.html",
-        eventDetails: "events/detail.html",
         venues: "venues/index.html",
-        beyondThePrompt: "events/beyond-the-prompt/index.html",
       },
     },
   }, // the logo and marks always ship as files, never inlined

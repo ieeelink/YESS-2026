@@ -41,6 +41,8 @@ try {
     assert.match(await campusMarks.textContent(),/Exit A Block/);
     assert.match(await campusMarks.textContent(),/Enter B Block/);
     assert.equal(await page.locator('[data-route-panel] [data-route-overlay] polyline').nth(1).getAttribute("stroke"),"#c4a7ff");
+    assert.equal(await page.locator('[data-route-panel] [data-route-overlay] polyline').nth(1).getAttribute("stroke-dasharray"),"4 8");
+    assert.ok(await page.locator('[data-route-panel] [data-route-overlay] [data-route-chevron]').count()>0);
     await page.getByRole("button",{name:"Inside A"}).click();
     assert.match(await page.locator("[data-map-title]").innerText(),/A Block · Second Floor/);
     await page.getByRole("button",{name:"Campus",exact:true}).click();
@@ -82,12 +84,19 @@ try {
       await page.getByRole("button",{name:"Previous floor"}).click();
       assert.equal(await page.locator("[data-map-title]").innerText(),firstFloor);
     }
-    await page.goto(base+"/events/");
-    const directions=page.locator(".event-tile__directions").first();
-    await directions.waitFor();
-    const href=await directions.getAttribute("href");
-    assert.match(href,/venues\/\?to=/);
-    await directions.click();
+    await page.goto(base+"/venues/");
+    await page.getByRole("button",{name:"Open navigation"}).click();
+    const nav=page.getByRole("navigation",{name:"Main navigation"});
+    for (const name of ["Home","The date","About","Highlights","Programme","The host","Collaborators","Events","Venue map"]) {
+      assert.equal(await nav.getByRole("link",{name,exact:true}).count(),1);
+    }
+    await page.getByRole("button",{name:"Close navigation"}).press("Escape");
+    assert.equal(await nav.isVisible(),false);
+    await page.getByRole("button",{name:"Open navigation"}).click();
+    await nav.getByRole("link",{name:"About",exact:true}).click();
+    await page.waitForURL("**/#about");
+    await page.locator("#about").waitFor();
+    await page.goto(base+"/venues/?to=B-104");
     await page.locator("[data-view-card] h3").waitFor();
     assert.ok(await page.locator("#venueDestination").inputValue());
     assert.deepEqual(errors,[]);

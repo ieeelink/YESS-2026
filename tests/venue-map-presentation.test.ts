@@ -10,11 +10,15 @@ import { navigationStyle } from "../src/venues/navigation-style.ts";
 import { validateMapPresentation } from "../scripts/validate-map-presentation.ts";
 
 const graph=buildGraph(floors,campus);
-test("navigation uses lavender paths and static campus diamonds",()=>{
+test("navigation uses directional chevrons and a dashed guide in the existing palette",()=>{
   const points:[number,number][]=[[40,50],[100,50]];
   const route=routeMarkMarkup(points,1);
   assert.ok(route.includes(`stroke="${navigationStyle.route}"`));
   assert.ok(route.includes('points="40,50 100,50"'));
+  assert.match(route,/stroke-dasharray="4 8"/);
+  assert.match(route,/data-route-chevron=""[^>]*rotate\(0\)/);
+  assert.match(routeMarkMarkup([[100,50],[40,50]],1),/data-route-chevron=""[^>]*rotate\(180\)/);
+  assert.match(routeMarkMarkup([[0,0],[0,80]],1),/data-route-chevron=""[^>]*rotate\(90\)/);
   assert.doesNotMatch(routeMarkMarkup(points,1,undefined,false,undefined,false),/You are here/);
   const marks=campusRouteMarkMarkup([{point:points[0],label:"Exit A Block",start:true},
     {point:points[1],label:"Enter B Block",start:false}],1,[0,0,200,120],points);

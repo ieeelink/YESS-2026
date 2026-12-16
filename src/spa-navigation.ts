@@ -4,10 +4,11 @@ const pageCache = new Map<string, CachedPage>();
 let navigationReady = false;
 
 const pageKey = (url: URL) => `${url.pathname}${url.search}`;
+let renderedKey = pageKey(new URL(location.href));
 
 async function renderRoute(url: URL, push: boolean) {
   const currentUrl = new URL(location.href);
-  const currentKey = pageKey(currentUrl);
+  const currentKey = push ? pageKey(currentUrl) : renderedKey;
   if (document.body) {
     pageCache.set(currentKey, {
       body: document.body,
@@ -34,7 +35,12 @@ async function renderRoute(url: URL, push: boolean) {
   }
 
   if (push) history.pushState({ yessSpa: true }, "", `${url.pathname}${url.search}${url.hash}`);
+  if (document.querySelector("[data-events-page]")) {
+    const events=await import("./events");
+    events.unmountEventsPage();
+  }
   document.body.replaceWith(cached.body);
+  renderedKey=pageKey(url);
   document.title = cached.title;
   document.documentElement.className = `${cached.htmlClass} js`.trim();
 

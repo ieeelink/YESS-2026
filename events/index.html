@@ -4,13 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#050605">
-  <meta name="description" content="Explore the IEEE YESS 2026 event lineup. Find workshops, challenges, and sessions happening on 19 December at MBCET, Trivandrum.">
+  <meta name="description" content="Explore the IEEE YESS 2026 event posters.">
   <title>Events · IEEE YESS 2026</title>
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/big-shoulders-display-latin-wght-normal.woff2">
   <script>document.documentElement.classList.add("js");</script>
   <script type="module" src="../src/events.ts"></script>
 </head>
 <body class="events-body">
-  <main class="events-page" data-events-page>
+  <main class="events-page timeline-page" data-events-page>
     <header class="events-nav">
       <a class="events-nav__brand" href="../" aria-label="IEEE YESS 2026 home"><img src="../assets/YESS_Logo.svg" width="1202" height="463" alt="IEEE YESS 2026"></a>
       <button class="events-nav__menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="eventsMenu"><span aria-hidden="true"><i></i><i></i></span></button>
@@ -22,14 +23,11 @@
         <a href="../#partners">Collaborators</a><a href="../#notify">Get notified</a><a href="./" aria-current="page">Events</a><a href="../venues/">Venue map</a>
       </nav>
     </div>
-    <div class="events-listing-wrap">
-      <section class="events-listing-heading" aria-labelledby="eventsTitle" data-reveal>
-        <p class="events-kicker">IEEE YESS’26 · 19 December · MBCET</p>
-        <h1 id="eventsTitle">Find your <span>next challenge</span></h1>
-        <p>Explore the sessions, workshops, and challenges that make this year’s summit.</p>
-      </section>
-      <section class="events-grid" data-event-grid aria-label="All events"></section>
+    <div class="timeline-hero">
+      <h1>Events</h1>
+      <span class="timeline-scroll-cue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
     </div>
+    <div data-timeline-root></div>
     <footer class="events-footer"><span>© 2026 IEEE YESS</span><a href="../">Return to the summit</a></footer>
   </main>
 </body>
