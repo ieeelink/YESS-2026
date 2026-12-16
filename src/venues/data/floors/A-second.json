@@ -1,0 +1,301 @@
+{
+  "id": "A-second",
+  "block": "A",
+  "label": "Second Floor",
+  "level": 2,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    250
+  ],
+  "rooms": [
+    {
+      "id": "A-308",
+      "label": "A-308",
+      "type": "room",
+      "rect": [
+        95,
+        30,
+        87,
+        90
+      ],
+      "door": [
+        138,
+        120
+      ],
+      "corridorId": "A-second-verandah"
+    },
+    {
+      "id": "A-306",
+      "label": "A-306",
+      "type": "room",
+      "rect": [
+        182,
+        30,
+        87,
+        90
+      ],
+      "door": [
+        225,
+        120
+      ],
+      "corridorId": "A-second-verandah"
+    },
+    {
+      "id": "A-304(b)",
+      "label": "A-304(b)",
+      "type": "room",
+      "rect": [
+        269,
+        30,
+        85,
+        90
+      ],
+      "door": [
+        311,
+        120
+      ],
+      "corridorId": "A-second-verandah"
+    },
+    {
+      "id": "A-304(a)",
+      "label": "A-304(a)",
+      "type": "room",
+      "rect": [
+        354,
+        30,
+        86,
+        90
+      ],
+      "door": [
+        397,
+        120
+      ],
+      "corridorId": "A-second-verandah"
+    },
+    {
+      "id": "A-302",
+      "label": "A-302",
+      "type": "room",
+      "rect": [
+        440,
+        30,
+        59,
+        90
+      ],
+      "door": [
+        469,
+        120
+      ],
+      "corridorId": "A-second-verandah"
+    },
+    {
+      "id": "A-301",
+      "label": "A-301",
+      "type": "room",
+      "rect": [
+        584,
+        30,
+        57,
+        90
+      ],
+      "door": [
+        612,
+        120
+      ],
+      "corridorId": "A-second-verandah"
+    },
+    {
+      "id": "A-303",
+      "label": "A-303",
+      "type": "lab",
+      "rect": [
+        641,
+        30,
+        172,
+        90
+      ],
+      "door": [
+        727,
+        120
+      ],
+      "corridorId": "A-second-verandah",
+      "hallName": "Physics Lab & Chemistry Lab"
+    },
+    {
+      "id": "A-305",
+      "label": "A-305",
+      "type": "room",
+      "rect": [
+        813,
+        30,
+        86,
+        90
+      ],
+      "door": [
+        856,
+        120
+      ],
+      "corridorId": "A-second-verandah"
+    },
+    {
+      "id": "A-307",
+      "label": "A0307",
+      "type": "room",
+      "rect": [
+        899,
+        30,
+        88,
+        90
+      ],
+      "door": [
+        943,
+        120
+      ],
+      "corridorId": "A-second-verandah",
+      "aliases": [
+        "A-307"
+      ]
+    },
+    {
+      "id": "A-vice-principal",
+      "label": "Vice Principal",
+      "type": "room",
+      "rect": [
+        499,
+        156,
+        85,
+        59
+      ],
+      "door": [
+        541,
+        156
+      ],
+      "corridorId": "A-second-verandah"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "A-310",
+      "label": "A-310",
+      "type": "facility",
+      "rect": [
+        48,
+        90,
+        47,
+        30
+      ],
+      "door": [
+        71,
+        120
+      ],
+      "corridorId": "A-second-verandah",
+      "aliases": [
+        "Toilet"
+      ],
+      "facility": "toilet"
+    },
+    {
+      "id": "A-309",
+      "label": "A-309",
+      "type": "facility",
+      "rect": [
+        987,
+        90,
+        33,
+        30
+      ],
+      "door": [
+        1003,
+        120
+      ],
+      "corridorId": "A-second-verandah",
+      "aliases": [
+        "Toilet"
+      ],
+      "facility": "toilet"
+    },
+    {
+      "id": "A-second-cooler",
+      "label": "Cooler",
+      "type": "facility",
+      "rect": [
+        15,
+        120,
+        33,
+        36
+      ],
+      "door": [
+        48,
+        138
+      ],
+      "corridorId": "A-second-verandah",
+      "aliases": [
+        "Drinking water"
+      ],
+      "facility": "water"
+    }
+  ],
+  "corridors": [
+    {
+      "id": "A-second-verandah",
+      "label": "Verandah",
+      "rect": [
+        48,
+        120,
+        972,
+        36
+      ]
+    }
+  ],
+  "stairs": [
+    {
+      "id": "A-second-west-stair",
+      "shaft": "west",
+      "rect": [
+        48,
+        156,
+        47,
+        58
+      ],
+      "landing": [
+        71,
+        156
+      ],
+      "corridorId": "A-second-verandah"
+    },
+    {
+      "id": "A-second-east-stair",
+      "shaft": "east",
+      "rect": [
+        987,
+        156,
+        33,
+        58
+      ],
+      "landing": [
+        1003,
+        156
+      ],
+      "corridorId": "A-second-verandah"
+    },
+    {
+      "id": "A-second-centre-stair",
+      "shaft": "centre",
+      "rect": [
+        499,
+        30,
+        85,
+        90
+      ],
+      "landing": [
+        541,
+        120
+      ],
+      "corridorId": "A-second-verandah"
+    }
+  ],
+  "lifts": [],
+  "entrances": []
+}

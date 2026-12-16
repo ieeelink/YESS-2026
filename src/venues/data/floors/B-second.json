@@ -1,0 +1,546 @@
+{
+  "id": "B-second",
+  "block": "B",
+  "label": "Second Floor",
+  "level": 2,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    590
+  ],
+  "rooms": [
+    {
+      "id": "B-313",
+      "label": "B-313",
+      "type": "room",
+      "rect": [
+        140,
+        100,
+        90,
+        105
+      ],
+      "door": [
+        230,
+        152
+      ],
+      "corridorId": "B-second-west-verandah"
+    },
+    {
+      "id": "B-311(a)",
+      "label": "B-311(a)",
+      "type": "room",
+      "rect": [
+        140,
+        205,
+        90,
+        48
+      ],
+      "door": [
+        230,
+        229
+      ],
+      "corridorId": "B-second-west-verandah"
+    },
+    {
+      "id": "B-309",
+      "label": "B-309",
+      "type": "room",
+      "rect": [
+        140,
+        300,
+        90,
+        105
+      ],
+      "door": [
+        230,
+        352
+      ],
+      "corridorId": "B-second-west-verandah"
+    },
+    {
+      "id": "B-315",
+      "label": "B-315",
+      "type": "room",
+      "rect": [
+        272,
+        205,
+        76,
+        42
+      ],
+      "door": [
+        272,
+        226
+      ],
+      "corridorId": "B-second-west-verandah"
+    },
+    {
+      "id": "B-315-2",
+      "label": "B-315",
+      "type": "room",
+      "rect": [
+        272,
+        247,
+        76,
+        53
+      ],
+      "door": [
+        272,
+        273
+      ],
+      "corridorId": "B-second-west-verandah",
+      "note": "B-315 is printed twice in the west wing."
+    },
+    {
+      "id": "B-317",
+      "label": "B-317",
+      "type": "room",
+      "rect": [
+        272,
+        300,
+        76,
+        105
+      ],
+      "door": [
+        272,
+        352
+      ],
+      "corridorId": "B-second-west-verandah"
+    },
+    {
+      "id": "B-312",
+      "label": "B-312",
+      "type": "room",
+      "rect": [
+        970,
+        100,
+        90,
+        105
+      ],
+      "door": [
+        970,
+        152
+      ],
+      "corridorId": "B-second-east-verandah"
+    },
+    {
+      "id": "B-310(a)",
+      "label": "B-310(a)",
+      "type": "room",
+      "rect": [
+        970,
+        205,
+        90,
+        50
+      ],
+      "door": [
+        970,
+        230
+      ],
+      "corridorId": "B-second-east-verandah"
+    },
+    {
+      "id": "B-308",
+      "label": "B-308",
+      "type": "room",
+      "rect": [
+        970,
+        300,
+        90,
+        105
+      ],
+      "door": [
+        970,
+        352
+      ],
+      "corridorId": "B-second-east-verandah"
+    },
+    {
+      "id": "B-314",
+      "label": "B-314",
+      "type": "room",
+      "rect": [
+        852,
+        205,
+        76,
+        95
+      ],
+      "door": [
+        928,
+        252
+      ],
+      "corridorId": "B-second-east-verandah"
+    },
+    {
+      "id": "B-316",
+      "label": "B-316",
+      "type": "room",
+      "rect": [
+        852,
+        300,
+        76,
+        105
+      ],
+      "door": [
+        928,
+        352
+      ],
+      "corridorId": "B-second-east-verandah"
+    },
+    {
+      "id": "B-305(a)",
+      "label": "B-305(a)",
+      "type": "room",
+      "rect": [
+        230,
+        445,
+        83,
+        105
+      ],
+      "door": [
+        271,
+        445
+      ],
+      "corridorId": "B-second-south-verandah"
+    },
+    {
+      "id": "B-305",
+      "label": "B-305",
+      "type": "room",
+      "rect": [
+        313,
+        445,
+        87,
+        105
+      ],
+      "door": [
+        356,
+        445
+      ],
+      "corridorId": "B-second-south-verandah"
+    },
+    {
+      "id": "B-303",
+      "label": "B-303",
+      "type": "hall",
+      "rect": [
+        400,
+        445,
+        85,
+        105
+      ],
+      "door": [
+        442,
+        445
+      ],
+      "corridorId": "B-second-south-verandah",
+      "hallName": "Aryabhata Hall",
+      "aliases": [
+        "Aryabhatta Hall"
+      ]
+    },
+    {
+      "id": "B-301",
+      "label": "B-301",
+      "type": "room",
+      "rect": [
+        485,
+        445,
+        60,
+        105
+      ],
+      "door": [
+        515,
+        445
+      ],
+      "corridorId": "B-second-south-verandah"
+    },
+    {
+      "id": "B-300",
+      "label": "B-300",
+      "type": "room",
+      "rect": [
+        590,
+        445,
+        50,
+        105
+      ],
+      "door": [
+        615,
+        445
+      ],
+      "corridorId": "B-second-south-verandah"
+    },
+    {
+      "id": "B-300(a)",
+      "label": "B-300(a)",
+      "type": "room",
+      "rect": [
+        640,
+        445,
+        45,
+        105
+      ],
+      "door": [
+        662,
+        445
+      ],
+      "corridorId": "B-second-south-verandah"
+    },
+    {
+      "id": "B-302",
+      "label": "B-302",
+      "type": "room",
+      "rect": [
+        685,
+        445,
+        85,
+        105
+      ],
+      "door": [
+        727,
+        445
+      ],
+      "corridorId": "B-second-south-verandah"
+    },
+    {
+      "id": "B-304(a)",
+      "label": "B-304(a)",
+      "type": "hall",
+      "rect": [
+        770,
+        445,
+        200,
+        105
+      ],
+      "door": [
+        870,
+        445
+      ],
+      "corridorId": "B-second-south-verandah",
+      "hallName": "Pascal Hall",
+      "aliases": [
+        "Pascal Hall"
+      ],
+      "note": "B-304(b) is printed at the adjoining doorway; its separate room boundary is unclear."
+    },
+    {
+      "id": "B-310",
+      "label": "B-310",
+      "type": "room",
+      "rect": [
+        970,
+        255,
+        90,
+        45
+      ],
+      "door": [
+        970,
+        277
+      ],
+      "corridorId": "B-second-east-verandah"
+    },
+    {
+      "id": "B-311(b)",
+      "label": "B-311(b)",
+      "type": "room",
+      "rect": [
+        140,
+        253,
+        90,
+        22
+      ],
+      "door": [
+        230,
+        264
+      ],
+      "corridorId": "B-second-west-verandah"
+    },
+    {
+      "id": "B-311",
+      "label": "B-311",
+      "type": "room",
+      "rect": [
+        140,
+        275,
+        90,
+        25
+      ],
+      "door": [
+        230,
+        287
+      ],
+      "corridorId": "B-second-west-verandah"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "B-307",
+      "label": "B-307",
+      "type": "facility",
+      "rect": [
+        140,
+        445,
+        45,
+        65
+      ],
+      "door": [
+        162,
+        445
+      ],
+      "corridorId": "B-second-south-verandah",
+      "aliases": [
+        "Toilet"
+      ],
+      "facility": "toilet"
+    },
+    {
+      "id": "B-306",
+      "label": "B-306",
+      "type": "facility",
+      "rect": [
+        1015,
+        445,
+        45,
+        65
+      ],
+      "door": [
+        1037,
+        445
+      ],
+      "corridorId": "B-second-south-verandah",
+      "aliases": [
+        "Toilet"
+      ],
+      "facility": "toilet"
+    }
+  ],
+  "corridors": [
+    {
+      "id": "B-second-west-verandah",
+      "label": "West verandah",
+      "rect": [
+        230,
+        100,
+        42,
+        345
+      ]
+    },
+    {
+      "id": "B-second-east-verandah",
+      "label": "East verandah",
+      "rect": [
+        928,
+        100,
+        42,
+        345
+      ]
+    },
+    {
+      "id": "B-second-south-verandah",
+      "label": "South verandah",
+      "rect": [
+        140,
+        405,
+        920,
+        40
+      ]
+    }
+  ],
+  "stairs": [
+    {
+      "id": "B-second-north-west-stair",
+      "shaft": "north-west",
+      "rect": [
+        180,
+        55,
+        92,
+        45
+      ],
+      "landing": [
+        251,
+        100
+      ],
+      "corridorId": "B-second-west-verandah"
+    },
+    {
+      "id": "B-second-north-east-stair",
+      "shaft": "north-east",
+      "rect": [
+        928,
+        55,
+        92,
+        45
+      ],
+      "landing": [
+        949,
+        100
+      ],
+      "corridorId": "B-second-east-verandah"
+    },
+    {
+      "id": "B-second-south-west-stair",
+      "shaft": "south-west",
+      "rect": [
+        185,
+        445,
+        45,
+        75
+      ],
+      "landing": [
+        207,
+        445
+      ],
+      "corridorId": "B-second-south-verandah"
+    },
+    {
+      "id": "B-second-centre-stair",
+      "shaft": "centre",
+      "rect": [
+        545,
+        445,
+        45,
+        75
+      ],
+      "landing": [
+        567,
+        445
+      ],
+      "corridorId": "B-second-south-verandah"
+    },
+    {
+      "id": "B-second-south-east-stair",
+      "shaft": "south-east",
+      "rect": [
+        970,
+        445,
+        45,
+        75
+      ],
+      "landing": [
+        992,
+        445
+      ],
+      "corridorId": "B-second-south-verandah"
+    }
+  ],
+  "lifts": [
+    {
+      "id": "B-second-north-east-lift",
+      "shaft": "north-east-lift",
+      "rect": [
+        885,
+        55,
+        43,
+        45
+      ],
+      "landing": [
+        928,
+        100
+      ],
+      "corridorId": "B-second-east-verandah",
+      "label": "Lift"
+    }
+  ],
+  "entrances": []
+}

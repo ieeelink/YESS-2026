@@ -1,0 +1,508 @@
+{
+  "id": "B-ground",
+  "block": "B",
+  "label": "Ground Floor",
+  "level": 0,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    590
+  ],
+  "rooms": [
+    {
+      "id": "B-113",
+      "label": "B-113",
+      "type": "room",
+      "rect": [
+        140,
+        100,
+        90,
+        105
+      ],
+      "door": [
+        230,
+        152
+      ],
+      "corridorId": "B-ground-west-verandah"
+    },
+    {
+      "id": "B-111",
+      "label": "B-111",
+      "type": "room",
+      "rect": [
+        140,
+        205,
+        90,
+        95
+      ],
+      "door": [
+        230,
+        252
+      ],
+      "corridorId": "B-ground-west-verandah"
+    },
+    {
+      "id": "B-109",
+      "label": "B-109",
+      "type": "room",
+      "rect": [
+        140,
+        300,
+        90,
+        105
+      ],
+      "door": [
+        230,
+        352
+      ],
+      "corridorId": "B-ground-west-verandah"
+    },
+    {
+      "id": "B-115",
+      "label": "B-115",
+      "type": "room",
+      "rect": [
+        272,
+        205,
+        76,
+        95
+      ],
+      "door": [
+        272,
+        252
+      ],
+      "corridorId": "B-ground-west-verandah"
+    },
+    {
+      "id": "B-117",
+      "label": "B-117",
+      "type": "room",
+      "rect": [
+        272,
+        300,
+        76,
+        105
+      ],
+      "door": [
+        272,
+        352
+      ],
+      "corridorId": "B-ground-west-verandah"
+    },
+    {
+      "id": "B-112",
+      "label": "B-112",
+      "type": "room",
+      "rect": [
+        970,
+        100,
+        90,
+        105
+      ],
+      "door": [
+        970,
+        152
+      ],
+      "corridorId": "B-ground-east-verandah"
+    },
+    {
+      "id": "B-110",
+      "label": "B-110",
+      "type": "room",
+      "rect": [
+        970,
+        250,
+        90,
+        50
+      ],
+      "door": [
+        970,
+        275
+      ],
+      "corridorId": "B-ground-east-verandah"
+    },
+    {
+      "id": "B-108",
+      "label": "B-108",
+      "type": "room",
+      "rect": [
+        970,
+        300,
+        90,
+        105
+      ],
+      "door": [
+        970,
+        352
+      ],
+      "corridorId": "B-ground-east-verandah"
+    },
+    {
+      "id": "B-114(a)",
+      "label": "B-114(a)",
+      "type": "room",
+      "rect": [
+        852,
+        205,
+        76,
+        42
+      ],
+      "door": [
+        928,
+        226
+      ],
+      "corridorId": "B-ground-east-verandah"
+    },
+    {
+      "id": "B-114",
+      "label": "B-114",
+      "type": "room",
+      "rect": [
+        852,
+        247,
+        76,
+        53
+      ],
+      "door": [
+        928,
+        273
+      ],
+      "corridorId": "B-ground-east-verandah"
+    },
+    {
+      "id": "B-116",
+      "label": "B-116",
+      "type": "room",
+      "rect": [
+        852,
+        300,
+        76,
+        105
+      ],
+      "door": [
+        928,
+        352
+      ],
+      "corridorId": "B-ground-east-verandah"
+    },
+    {
+      "id": "B-105(a)",
+      "label": "B-105(a)",
+      "type": "room",
+      "rect": [
+        230,
+        445,
+        83,
+        105
+      ],
+      "door": [
+        271,
+        445
+      ],
+      "corridorId": "B-ground-south-verandah"
+    },
+    {
+      "id": "B-105(b)",
+      "label": "B-105(b)",
+      "type": "room",
+      "rect": [
+        313,
+        445,
+        87,
+        105
+      ],
+      "door": [
+        356,
+        445
+      ],
+      "corridorId": "B-ground-south-verandah"
+    },
+    {
+      "id": "B-102",
+      "label": "B-102",
+      "type": "room",
+      "rect": [
+        400,
+        445,
+        85,
+        105
+      ],
+      "door": [
+        442,
+        445
+      ],
+      "corridorId": "B-ground-south-verandah"
+    },
+    {
+      "id": "B-101",
+      "label": "B-101",
+      "type": "room",
+      "rect": [
+        485,
+        445,
+        60,
+        105
+      ],
+      "door": [
+        515,
+        445
+      ],
+      "corridorId": "B-ground-south-verandah"
+    },
+    {
+      "id": "B-100",
+      "label": "B-100",
+      "type": "room",
+      "rect": [
+        590,
+        445,
+        95,
+        105
+      ],
+      "door": [
+        637,
+        445
+      ],
+      "corridorId": "B-ground-south-verandah"
+    },
+    {
+      "id": "B-103",
+      "label": "B-103",
+      "type": "room",
+      "rect": [
+        685,
+        445,
+        85,
+        105
+      ],
+      "door": [
+        727,
+        445
+      ],
+      "corridorId": "B-ground-south-verandah"
+    },
+    {
+      "id": "B-104",
+      "label": "B-104",
+      "type": "hall",
+      "rect": [
+        770,
+        445,
+        200,
+        105
+      ],
+      "door": [
+        870,
+        445
+      ],
+      "corridorId": "B-ground-south-verandah",
+      "hallName": "Shannon Hall",
+      "aliases": [
+        "Shanon Hall",
+        "Shannon"
+      ],
+      "note": "B-104(a) is printed at the adjoining doorway; its separate room boundary is unclear."
+    },
+    {
+      "id": "B-110-A",
+      "label": "B-110-A",
+      "type": "room",
+      "rect": [
+        970,
+        205,
+        45,
+        45
+      ],
+      "door": [
+        970,
+        227
+      ],
+      "corridorId": "B-ground-east-verandah",
+      "aliases": [
+        "B-110(a)"
+      ],
+      "note": "Printed B-110-A on the ground plan."
+    }
+  ],
+  "facilities": [
+    {
+      "id": "B-107",
+      "label": "B-107",
+      "type": "facility",
+      "rect": [
+        140,
+        445,
+        45,
+        65
+      ],
+      "door": [
+        162,
+        445
+      ],
+      "corridorId": "B-ground-south-verandah",
+      "aliases": [
+        "Toilet"
+      ],
+      "facility": "toilet"
+    },
+    {
+      "id": "B-106",
+      "label": "B-106",
+      "type": "facility",
+      "rect": [
+        1015,
+        445,
+        45,
+        65
+      ],
+      "door": [
+        1037,
+        445
+      ],
+      "corridorId": "B-ground-south-verandah",
+      "aliases": [
+        "Toilet"
+      ],
+      "facility": "toilet"
+    }
+  ],
+  "corridors": [
+    {
+      "id": "B-ground-west-verandah",
+      "label": "West verandah",
+      "rect": [
+        230,
+        100,
+        42,
+        345
+      ]
+    },
+    {
+      "id": "B-ground-east-verandah",
+      "label": "East verandah",
+      "rect": [
+        928,
+        100,
+        42,
+        345
+      ]
+    },
+    {
+      "id": "B-ground-south-verandah",
+      "label": "South verandah",
+      "rect": [
+        140,
+        405,
+        920,
+        40
+      ]
+    }
+  ],
+  "stairs": [
+    {
+      "id": "B-ground-north-west-stair",
+      "shaft": "north-west",
+      "rect": [
+        180,
+        55,
+        92,
+        45
+      ],
+      "landing": [
+        251,
+        100
+      ],
+      "corridorId": "B-ground-west-verandah"
+    },
+    {
+      "id": "B-ground-north-east-stair",
+      "shaft": "north-east",
+      "rect": [
+        928,
+        55,
+        92,
+        45
+      ],
+      "landing": [
+        949,
+        100
+      ],
+      "corridorId": "B-ground-east-verandah"
+    },
+    {
+      "id": "B-ground-south-west-stair",
+      "shaft": "south-west",
+      "rect": [
+        185,
+        445,
+        45,
+        75
+      ],
+      "landing": [
+        207,
+        445
+      ],
+      "corridorId": "B-ground-south-verandah"
+    },
+    {
+      "id": "B-ground-centre-stair",
+      "shaft": "centre",
+      "rect": [
+        545,
+        445,
+        45,
+        75
+      ],
+      "landing": [
+        567,
+        445
+      ],
+      "corridorId": "B-ground-south-verandah"
+    },
+    {
+      "id": "B-ground-south-east-stair",
+      "shaft": "south-east",
+      "rect": [
+        970,
+        445,
+        45,
+        75
+      ],
+      "landing": [
+        992,
+        445
+      ],
+      "corridorId": "B-ground-south-verandah"
+    }
+  ],
+  "lifts": [
+    {
+      "id": "B-ground-north-east-lift",
+      "shaft": "north-east-lift",
+      "rect": [
+        885,
+        55,
+        43,
+        45
+      ],
+      "landing": [
+        928,
+        100
+      ],
+      "corridorId": "B-ground-east-verandah",
+      "label": "Lift"
+    }
+  ],
+  "entrances": [
+    {
+      "id": "B-ground-entry",
+      "label": "Ground floor entry",
+      "point": [
+        207,
+        425
+      ],
+      "corridorId": "B-ground-south-verandah"
+    }
+  ]
+}

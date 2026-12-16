@@ -1,0 +1,195 @@
+{
+  "id": "B-basement",
+  "block": "B",
+  "label": "Basement",
+  "level": -1,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    300
+  ],
+  "rooms": [
+    {
+      "id": "A-004",
+      "label": "A-004",
+      "type": "room",
+      "rect": [
+        460,
+        140,
+        55,
+        85
+      ],
+      "door": [
+        487,
+        140
+      ],
+      "corridorId": "B-basement-lobby"
+    },
+    {
+      "id": "A-005",
+      "label": "A-005",
+      "type": "room",
+      "rect": [
+        515,
+        140,
+        65,
+        85
+      ],
+      "door": [
+        547,
+        140
+      ],
+      "corridorId": "B-basement-lobby"
+    },
+    {
+      "id": "A-002",
+      "label": "A-002",
+      "type": "room",
+      "rect": [
+        580,
+        140,
+        120,
+        85
+      ],
+      "door": [
+        640,
+        140
+      ],
+      "corridorId": "B-basement-lobby"
+    },
+    {
+      "id": "A-003",
+      "label": "A-003",
+      "type": "room",
+      "rect": [
+        580,
+        55,
+        120,
+        45
+      ],
+      "door": [
+        640,
+        100
+      ],
+      "corridorId": "B-basement-lobby"
+    },
+    {
+      "id": "B-basement-parking",
+      "label": "Parking",
+      "type": "facility",
+      "rect": [
+        220,
+        140,
+        240,
+        135
+      ],
+      "door": [
+        340,
+        140
+      ],
+      "corridorId": "B-basement-parking-walk"
+    },
+    {
+      "id": "B-basement-iedc",
+      "label": "Innovation and Entrepreneurship Development Centre",
+      "type": "facility",
+      "rect": [
+        800,
+        140,
+        150,
+        135
+      ],
+      "door": [
+        875,
+        140
+      ],
+      "corridorId": "B-basement-iedc-walk",
+      "aliases": [
+        "IEDC"
+      ]
+    }
+  ],
+  "facilities": [],
+  "corridors": [
+    {
+      "id": "B-basement-lobby",
+      "label": "Basement lobby",
+      "rect": [
+        460,
+        100,
+        240,
+        40
+      ]
+    },
+    {
+      "id": "B-basement-parking-walk",
+      "label": "Parking access",
+      "rect": [
+        130,
+        100,
+        330,
+        40
+      ]
+    },
+    {
+      "id": "B-basement-iedc-walk",
+      "label": "IEDC access",
+      "rect": [
+        700,
+        100,
+        320,
+        40
+      ]
+    }
+  ],
+  "stairs": [
+    {
+      "id": "B-basement-south-west-stair",
+      "shaft": "south-west",
+      "rect": [
+        175,
+        140,
+        45,
+        85
+      ],
+      "landing": [
+        197,
+        140
+      ],
+      "corridorId": "B-basement-parking-walk"
+    },
+    {
+      "id": "B-basement-centre-stair",
+      "shaft": "centre",
+      "rect": [
+        515,
+        55,
+        45,
+        45
+      ],
+      "landing": [
+        537,
+        100
+      ],
+      "corridorId": "B-basement-lobby"
+    },
+    {
+      "id": "B-basement-south-east-stair",
+      "shaft": "south-east",
+      "rect": [
+        975,
+        140,
+        45,
+        85
+      ],
+      "landing": [
+        997,
+        140
+      ],
+      "corridorId": "B-basement-iedc-walk"
+    }
+  ],
+  "lifts": [],
+  "entrances": []
+}

@@ -1,0 +1,861 @@
+{
+  "viewBox": [
+    0,
+    0,
+    1295,
+    1400
+  ],
+  "blocks": [
+    {
+      "id": "A",
+      "name": "Chaithanya",
+      "polygon": [
+        [
+          295,
+          410
+        ],
+        [
+          590,
+          224
+        ],
+        [
+          635,
+          280
+        ],
+        [
+          354,
+          488
+        ]
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Thejus",
+      "polygon": [
+        [
+          530,
+          642
+        ],
+        [
+          741,
+          505
+        ],
+        [
+          650,
+          373
+        ],
+        [
+          621,
+          392
+        ],
+        [
+          686,
+          482
+        ],
+        [
+          559,
+          565
+        ],
+        [
+          497,
+          475
+        ],
+        [
+          468,
+          494
+        ]
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Nalanda",
+      "polygon": [
+        [
+          218,
+          552
+        ],
+        [
+          255,
+          514
+        ],
+        [
+          363,
+          592
+        ],
+        [
+          319,
+          636
+        ]
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Engineering Workshop",
+      "polygon": [
+        [
+          351,
+          898
+        ],
+        [
+          470,
+          725
+        ],
+        [
+          503,
+          762
+        ],
+        [
+          383,
+          940
+        ]
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Electrical Lab",
+      "polygon": [
+        [
+          260,
+          830
+        ],
+        [
+          398,
+          651
+        ],
+        [
+          435,
+          689
+        ],
+        [
+          298,
+          868
+        ]
+      ]
+    },
+    {
+      "id": "F",
+      "name": "Olympia",
+      "polygon": [
+        [
+          774,
+          421
+        ],
+        [
+          914,
+          338
+        ],
+        [
+          984,
+          511
+        ],
+        [
+          819,
+          575
+        ]
+      ]
+    },
+    {
+      "id": "G",
+      "name": "Nirmithi",
+      "polygon": [
+        [
+          148,
+          1025
+        ],
+        [
+          205,
+          979
+        ],
+        [
+          278,
+          958
+        ],
+        [
+          365,
+          915
+        ],
+        [
+          394,
+          966
+        ],
+        [
+          270,
+          1090
+        ],
+        [
+          150,
+          1085
+        ]
+      ]
+    },
+    {
+      "id": "H",
+      "name": "Yantra",
+      "polygon": [
+        [
+          145,
+          865
+        ],
+        [
+          239,
+          736
+        ],
+        [
+          282,
+          780
+        ],
+        [
+          190,
+          906
+        ]
+      ]
+    },
+    {
+      "id": "K",
+      "name": "Takshashila",
+      "polygon": [
+        [
+          54,
+          724
+        ],
+        [
+          158,
+          618
+        ],
+        [
+          198,
+          657
+        ],
+        [
+          92,
+          760
+        ]
+      ]
+    }
+  ],
+  "roadNodes": [
+    {
+      "id": "gate-road",
+      "point": [
+        523,
+        1200
+      ]
+    },
+    {
+      "id": "main-1",
+      "point": [
+        510,
+        1080
+      ]
+    },
+    {
+      "id": "main-2",
+      "point": [
+        492,
+        950
+      ]
+    },
+    {
+      "id": "main-3",
+      "point": [
+        521,
+        829
+      ]
+    },
+    {
+      "id": "main-4",
+      "point": [
+        551,
+        698
+      ]
+    },
+    {
+      "id": "main-5",
+      "point": [
+        593,
+        620
+      ]
+    },
+    {
+      "id": "main-6",
+      "point": [
+        653,
+        566
+      ]
+    },
+    {
+      "id": "main-7",
+      "point": [
+        707,
+        532
+      ]
+    },
+    {
+      "id": "main-8",
+      "point": [
+        755,
+        540
+      ]
+    },
+    {
+      "id": "main-9",
+      "point": [
+        790,
+        585
+      ]
+    },
+    {
+      "id": "east-1",
+      "point": [
+        868,
+        600
+      ]
+    },
+    {
+      "id": "east-2",
+      "point": [
+        1032,
+        601
+      ]
+    },
+    {
+      "id": "east-3",
+      "point": [
+        1097,
+        667
+      ]
+    },
+    {
+      "id": "east-4",
+      "point": [
+        1135,
+        820
+      ]
+    },
+    {
+      "id": "east-5",
+      "point": [
+        1148,
+        1000
+      ]
+    },
+    {
+      "id": "east-6",
+      "point": [
+        1176,
+        1170
+      ]
+    },
+    {
+      "id": "east-7",
+      "point": [
+        1205,
+        1260
+      ]
+    },
+    {
+      "id": "north-1",
+      "point": [
+        772,
+        484
+      ]
+    },
+    {
+      "id": "north-2",
+      "point": [
+        746,
+        390
+      ]
+    },
+    {
+      "id": "north-3",
+      "point": [
+        702,
+        290
+      ]
+    },
+    {
+      "id": "north-4",
+      "point": [
+        646,
+        213
+      ]
+    },
+    {
+      "id": "north-5",
+      "point": [
+        597,
+        182
+      ]
+    },
+    {
+      "id": "north-6",
+      "point": [
+        527,
+        200
+      ]
+    },
+    {
+      "id": "north-7",
+      "point": [
+        436,
+        247
+      ]
+    },
+    {
+      "id": "north-8",
+      "point": [
+        342,
+        307
+      ]
+    },
+    {
+      "id": "north-9",
+      "point": [
+        275,
+        390
+      ]
+    },
+    {
+      "id": "north-10",
+      "point": [
+        260,
+        474
+      ]
+    },
+    {
+      "id": "west-1",
+      "point": [
+        190,
+        533
+      ]
+    },
+    {
+      "id": "west-2",
+      "point": [
+        106,
+        653
+      ]
+    },
+    {
+      "id": "west-bend",
+      "point": [
+        44,
+        735
+      ]
+    },
+    {
+      "id": "west-3",
+      "point": [
+        62,
+        759
+      ]
+    },
+    {
+      "id": "west-4",
+      "point": [
+        78,
+        840
+      ]
+    },
+    {
+      "id": "west-5",
+      "point": [
+        95,
+        987
+      ]
+    },
+    {
+      "id": "west-6",
+      "point": [
+        104,
+        1080
+      ]
+    },
+    {
+      "id": "west-7",
+      "point": [
+        152,
+        1128
+      ]
+    },
+    {
+      "id": "west-8",
+      "point": [
+        275,
+        1108
+      ]
+    },
+    {
+      "id": "west-9",
+      "point": [
+        384,
+        1023
+      ]
+    },
+    {
+      "id": "west-10",
+      "point": [
+        458,
+        944
+      ]
+    },
+    {
+      "id": "west-11",
+      "point": [
+        503,
+        880
+      ]
+    },
+    {
+      "id": "cross-1",
+      "point": [
+        330,
+        526
+      ]
+    },
+    {
+      "id": "cross-2",
+      "point": [
+        391,
+        590
+      ]
+    },
+    {
+      "id": "cross-3",
+      "point": [
+        470,
+        660
+      ]
+    },
+    {
+      "id": "court-1",
+      "point": [
+        508,
+        446
+      ]
+    },
+    {
+      "id": "court-2",
+      "point": [
+        438,
+        481
+      ]
+    },
+    {
+      "id": "court-3",
+      "point": [
+        392,
+        513
+      ]
+    },
+    {
+      "id": "court-4",
+      "point": [
+        355,
+        515
+      ]
+    },
+    {
+      "id": "court-end",
+      "point": [
+        548,
+        473
+      ]
+    },
+    {
+      "id": "garden-end",
+      "point": [
+        783,
+        263
+      ]
+    },
+    {
+      "id": "chapel-end",
+      "point": [
+        720,
+        240
+      ]
+    },
+    {
+      "id": "office-end",
+      "point": [
+        647,
+        242
+      ]
+    }
+  ],
+  "roads": [
+    {
+      "id": "path-1",
+      "nodes": [
+        "gate-road",
+        "main-1",
+        "main-2",
+        "main-3",
+        "main-4",
+        "main-5",
+        "main-6",
+        "main-7",
+        "main-8",
+        "main-9",
+        "east-1",
+        "east-2",
+        "east-3",
+        "east-4",
+        "east-5",
+        "east-6",
+        "east-7"
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "path-2",
+      "nodes": [
+        "main-8",
+        "north-1",
+        "north-2",
+        "north-3",
+        "north-4",
+        "north-5",
+        "north-6",
+        "north-7",
+        "north-8",
+        "north-9",
+        "north-10"
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "path-3",
+      "nodes": [
+        "north-10",
+        "west-1",
+        "west-2",
+        "west-bend",
+        "west-3",
+        "west-4",
+        "west-5",
+        "west-6",
+        "west-7",
+        "west-8",
+        "west-9",
+        "west-10",
+        "west-11",
+        "main-3"
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "path-4",
+      "nodes": [
+        "north-10",
+        "cross-1",
+        "cross-2",
+        "cross-3",
+        "main-4"
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "path-5",
+      "nodes": [
+        "court-end",
+        "court-1",
+        "court-2",
+        "court-3",
+        "court-4",
+        "cross-1"
+      ],
+      "confirmed": false
+    },
+    {
+      "id": "path-6",
+      "nodes": [
+        "north-3",
+        "garden-end"
+      ],
+      "confirmed": false
+    },
+    {
+      "id": "path-7",
+      "nodes": [
+        "north-3",
+        "chapel-end"
+      ],
+      "confirmed": false
+    },
+    {
+      "id": "path-8",
+      "nodes": [
+        "north-4",
+        "office-end"
+      ],
+      "confirmed": false
+    }
+  ],
+  "entrances": [
+    {
+      "id": "campus-A-entrance",
+      "block": "A",
+      "point": [
+        354,
+        488
+      ],
+      "roadNodeId": "cross-1",
+      "confirmed": true,
+      "floorNodeId": "A-ground-west-entry"
+    },
+    {
+      "id": "campus-B-entrance",
+      "block": "B",
+      "point": [
+        530,
+        642
+      ],
+      "roadNodeId": "main-5",
+      "confirmed": true,
+      "floorNodeId": "B-ground-entry"
+    },
+    {
+      "id": "campus-C-entrance",
+      "block": "C",
+      "point": [
+        218,
+        552
+      ],
+      "roadNodeId": "west-1",
+      "confirmed": true
+    },
+    {
+      "id": "campus-D-entrance",
+      "block": "D",
+      "point": [
+        383,
+        940
+      ],
+      "roadNodeId": "west-10",
+      "confirmed": true
+    },
+    {
+      "id": "campus-E-entrance",
+      "block": "E",
+      "point": [
+        398,
+        651
+      ],
+      "roadNodeId": "cross-2",
+      "confirmed": true
+    },
+    {
+      "id": "campus-F-entrance",
+      "block": "F",
+      "point": [
+        984,
+        511
+      ],
+      "roadNodeId": "east-2",
+      "confirmed": true
+    },
+    {
+      "id": "campus-G-entrance",
+      "block": "G",
+      "point": [
+        148,
+        1025
+      ],
+      "roadNodeId": "west-6",
+      "confirmed": true
+    },
+    {
+      "id": "campus-H-entrance",
+      "block": "H",
+      "point": [
+        190,
+        906
+      ],
+      "roadNodeId": "west-5",
+      "confirmed": true
+    },
+    {
+      "id": "campus-K-entrance",
+      "block": "K",
+      "point": [
+        92,
+        760
+      ],
+      "roadNodeId": "west-4",
+      "confirmed": true
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "campus-main-gate",
+      "label": "MBCET Main Gate",
+      "point": [
+        523,
+        1200
+      ],
+      "roadNodeId": "gate-road",
+      "confirmed": true
+    },
+    {
+      "id": "campus-oat",
+      "label": "OAT",
+      "point": [
+        548,
+        473
+      ],
+      "roadNodeId": "court-end",
+      "confirmed": true
+    },
+    {
+      "id": "campus-ground",
+      "label": "Mar Ivanios Ground",
+      "point": [
+        808,
+        591
+      ],
+      "roadNodeId": "main-9",
+      "confirmed": true
+    },
+    {
+      "id": "campus-garden",
+      "label": "Botanical Garden",
+      "point": [
+        783,
+        263
+      ],
+      "roadNodeId": "garden-end",
+      "confirmed": true
+    },
+    {
+      "id": "campus-chapel",
+      "label": "J Chapel",
+      "point": [
+        720,
+        240
+      ],
+      "roadNodeId": "chapel-end",
+      "confirmed": true
+    },
+    {
+      "id": "campus-office",
+      "label": "Management Office",
+      "point": [
+        647,
+        242
+      ],
+      "roadNodeId": "office-end",
+      "confirmed": true
+    }
+  ],
+  "links": [
+    {
+      "to": "B-second-north-west-stair",
+      "confirmed": true,
+      "label": "B to A second floor passage",
+      "from": "A-second-west-stair"
+    }
+  ]
+}

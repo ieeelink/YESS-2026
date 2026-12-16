@@ -1,0 +1,61 @@
+{
+  "id": "A-first",
+  "block": "A",
+  "label": "First Floor",
+  "level": 1,
+  "viewBox": [
+    0,
+    0,
+    1200,
+    250
+  ],
+  "rooms": [],
+  "facilities": [],
+  "corridors": [],
+  "stairs": [
+    {
+      "id": "A-first-west-stair",
+      "shaft": "west",
+      "rect": [
+        48,
+        156,
+        47,
+        58
+      ],
+      "landing": [
+        71,
+        156
+      ]
+    },
+    {
+      "id": "A-first-centre-stair",
+      "shaft": "centre",
+      "rect": [
+        499,
+        30,
+        85,
+        90
+      ],
+      "landing": [
+        541,
+        120
+      ]
+    },
+    {
+      "id": "A-first-east-stair",
+      "shaft": "east",
+      "rect": [
+        987,
+        156,
+        33,
+        58
+      ],
+      "landing": [
+        1003,
+        156
+      ]
+    }
+  ],
+  "lifts": [],
+  "entrances": []
+}
