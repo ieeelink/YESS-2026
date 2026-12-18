@@ -1,7 +1,6 @@
-import { defineConfig, type Plugin } from "vite";
-import { posterAssets } from "./scripts/poster-assets";
+import { defineConfig, type Connect, type Plugin } from "vite";
 import { CONFIG } from "./src/content/config";
-import { isValidRegistrationUrl } from "./src/config/site";
+import { REGISTRATION_URL } from "./src/config/site";
 import { watchEvents } from "./scripts/watch-events";
 import { cta, directions, esc, faq, highlights, highlightsCount, marquee, notifyDialog, programme, socials, sponsors } from "./src/render/sections";
 
@@ -53,6 +52,7 @@ function contentTokens(): Plugin {
           LINK_KERALA: esc(CONFIG.LINKS.ieeeKerala),
           LINK_LINK: esc(CONFIG.LINKS.ieeeLink),
           LINK_YESS25: esc(CONFIG.LINKS.yess25),
+          EVENTS_URL: esc(REGISTRATION_URL),
           WORDMARK: [..."IEEE YESS"].map((c, i) => `<span class="foot__mark-mask"><span class="ch" style="--i:${i}">${c === " " ? "&nbsp;" : c}</span></span>`).join(""),
           DIRECTIONS_URL: directions(),
           CTA: cta(),
@@ -80,14 +80,23 @@ function contentTokens(): Plugin {
   };
 }
 
-function registrationUrlWarning(): Plugin {
+function redirectEvents(): Plugin {
+  const redirect: Connect.NextHandleFunction = (request, response, next) => {
+    const pathname = request.url?.split("?", 1)[0] ?? "";
+    if (!/^\/events(?:\/|$)/i.test(pathname)) {
+      next();
+      return;
+    }
+    response.writeHead(307, { Location: REGISTRATION_URL }).end();
+  };
+
   return {
-    name: "registration-url-warning",
-    configResolved(config) {
-      const value = config.env.NEXT_PUBLIC_REGISTRATION_URL;
-      if (config.command === "build" && value && !isValidRegistrationUrl(value.trim())) {
-        config.logger.warn("NEXT_PUBLIC_REGISTRATION_URL must be a valid HTTPS URL. Using the default registration portal.");
-      }
+    name: "redirect-events",
+    configureServer(server) {
+      server.middlewares.use(redirect);
+    },
+    configurePreviewServer(server) {
+      server.middlewares.use(redirect);
     },
   };
 }
@@ -96,7 +105,7 @@ export default defineConfig({
   base: "./", // works from any sub-path or subdomain; the domain is never hard-coded
   envPrefix: ["VITE_", "NEXT_PUBLIC_"],
   optimizeDeps: { include: ["react", "react-dom/client", "react/jsx-runtime", "react/jsx-dev-runtime", "framer-motion", "lenis"] },
-  plugins: [contentTokens(), registrationUrlWarning(), posterAssets(), watchEvents()],
+  plugins: [contentTokens(), redirectEvents(), watchEvents()],
   server: {
     fs: { deny: [".env", ".env.*", "*.{crt,pem}", "**/.git/**", "**/*.xlsx", "**/src/data/sync-report.*"] }
   },
@@ -107,7 +116,6 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: "index.html",
-        events: "events/index.html",
         venues: "venues/index.html",
       },
     },

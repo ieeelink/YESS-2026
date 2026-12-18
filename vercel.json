@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/events/:path*",
+      "destination": "https://events.yess.ieee-link.org",
+      "permanent": false
+    },
+    {
       "source": "/sbini",
       "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfcQGlIIK4r1_qvXmy4LEFAO_lfBl45aF4P3MXP8Jx-AH-cXQ/viewform",
       "permanent": false

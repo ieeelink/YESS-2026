@@ -35,19 +35,12 @@ async function renderRoute(url: URL, push: boolean) {
   }
 
   if (push) history.pushState({ yessSpa: true }, "", `${url.pathname}${url.search}${url.hash}`);
-  if (document.querySelector("[data-events-page]")) {
-    const events=await import("./events");
-    events.unmountEventsPage();
-  }
   document.body.replaceWith(cached.body);
   renderedKey=pageKey(url);
   document.title = cached.title;
   document.documentElement.className = `${cached.htmlClass} js`.trim();
 
-  if (url.pathname.includes("/events")) {
-    const events = await import("./events");
-    events.mountEventsPage();
-  } else if (url.pathname.includes("/venues")) {
+  if (url.pathname.includes("/venues")) {
     const venues = await import("./venues/app");
     venues.mountVenuesPage();
   } else {
