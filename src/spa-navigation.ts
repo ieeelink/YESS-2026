@@ -35,6 +35,7 @@ async function renderRoute(url: URL, push: boolean) {
   }
 
   if (push) history.pushState({ yessSpa: true }, "", `${url.pathname}${url.search}${url.hash}`);
+<<<<<<< HEAD
   if (document.querySelector("[data-events-page]")) {
     const events=await import("./events");
     events.unmountEventsPage();
@@ -43,11 +44,14 @@ async function renderRoute(url: URL, push: boolean) {
     const schedule=await import("./schedule");
     schedule.unmountSchedulePage();
   }
+=======
+>>>>>>> db0352fbd0e0e4c11e890b589ac73fb15dbd1e26
   document.body.replaceWith(cached.body);
   renderedKey=pageKey(url);
   document.title = cached.title;
   document.documentElement.className = `${cached.htmlClass} js`.trim();
 
+<<<<<<< HEAD
   if (url.pathname.includes("/schedule")) {
     const schedule=await import("./schedule");
     schedule.mountSchedulePage();
@@ -55,6 +59,9 @@ async function renderRoute(url: URL, push: boolean) {
     const events = await import("./events");
     events.mountEventsPage();
   } else if (url.pathname.includes("/venues")) {
+=======
+  if (url.pathname.includes("/venues")) {
+>>>>>>> db0352fbd0e0e4c11e890b589ac73fb15dbd1e26
     const venues = await import("./venues/app");
     venues.mountVenuesPage();
   } else {
