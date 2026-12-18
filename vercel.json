@@ -31,6 +31,11 @@
       "permanent": false
     },
     {
+  "source": "/whatsapp",
+  "destination": "https://chat.whatsapp.com/CrDuMOlvPtZ9nwEG0A22Lz?s=cl&p=a&iam=2",
+  "permanent": false
+},
+    {
       "source": "/Join-for-updates-WhatsApp",
       "destination": "https://chat.whatsapp.com/FTEqcF0iCuc9sO7MKH3flI?s=cl&p=i&iam=2",
       "permanent": false
