@@ -1,0 +1,830 @@
+{
+  "generalItems": [
+    {
+      "id": "schedule-b2",
+      "text": "Code of Ethics",
+      "kind": "main",
+      "venue": {
+        "hall": "Amenity Hall",
+        "display": "Amenity Hall",
+        "venueId": null
+      },
+      "start": "09:00",
+      "end": null
+    },
+    {
+      "id": "schedule-b3",
+      "text": "Welcome Speech",
+      "kind": "main",
+      "venue": {
+        "hall": "Amenity Hall",
+        "display": "Amenity Hall",
+        "venueId": null
+      },
+      "start": "09:05",
+      "end": null
+    },
+    {
+      "id": "schedule-b4",
+      "text": "Presidential Address",
+      "kind": "main",
+      "venue": {
+        "hall": "Amenity Hall",
+        "display": "Amenity Hall",
+        "venueId": null
+      },
+      "start": "09:15",
+      "end": null
+    },
+    {
+      "id": "schedule-b5",
+      "text": "Inaugration",
+      "kind": "main",
+      "venue": {
+        "hall": "Amenity Hall",
+        "display": "Amenity Hall",
+        "venueId": null
+      },
+      "start": "09:20",
+      "end": null
+    },
+    {
+      "id": "schedule-b6",
+      "text": "Felicitation",
+      "kind": "main",
+      "venue": {
+        "hall": "Amenity Hall",
+        "display": "Amenity Hall",
+        "venueId": null
+      },
+      "start": "09:40",
+      "end": null
+    },
+    {
+      "id": "schedule-b7",
+      "text": "Felicitation",
+      "kind": "main",
+      "venue": {
+        "hall": "Amenity Hall",
+        "display": "Amenity Hall",
+        "venueId": null
+      },
+      "start": "09:45",
+      "end": null
+    },
+    {
+      "id": "schedule-b8",
+      "text": "Felicitation",
+      "kind": "main",
+      "venue": {
+        "hall": "Amenity Hall",
+        "display": "Amenity Hall",
+        "venueId": null
+      },
+      "start": "09:50",
+      "end": null
+    },
+    {
+      "id": "schedule-b9",
+      "text": "Vote of Thanks",
+      "kind": "main",
+      "venue": {
+        "hall": "Amenity Hall",
+        "display": "Amenity Hall",
+        "venueId": null
+      },
+      "start": "10:00",
+      "end": null
+    },
+    {
+      "id": "schedule-b16",
+      "text": "Networking & Lunch Break",
+      "kind": "break",
+      "venue": {
+        "hall": "Amenity Hall",
+        "display": "Amenity Hall",
+        "venueId": null
+      },
+      "start": "13:00",
+      "end": "14:00"
+    },
+    {
+      "id": "schedule-c22",
+      "text": "Valedictory Function",
+      "kind": "main",
+      "venue": {
+        "hall": "Visvesvaraya Hall",
+        "display": "G-304 · G Block",
+        "venueId": "G-304"
+      },
+      "start": "16:00",
+      "end": "17:00"
+    },
+    {
+      "id": "schedule-b23",
+      "text": "Music band performance",
+      "kind": "main",
+      "venue": {
+        "hall": "Amenity Hall",
+        "display": "Amenity Hall",
+        "venueId": null
+      },
+      "start": "18:00",
+      "end": "19:30"
+    },
+    {
+      "id": "schedule-registration",
+      "text": "Registration",
+      "kind": "main",
+      "venue": {
+        "hall": "",
+        "display": "",
+        "venueId": null
+      },
+      "start": "07:30",
+      "end": null
+    }
+  ],
+  "events": [
+    {
+      "id": "slt-aerobuild-glider-challenge",
+      "sheet": "SLT",
+      "name": "Aerobuild: Glider Challenge",
+      "track": "Celebrate",
+      "timeSlot": "1pm to 4pm",
+      "start": "13:00",
+      "end": "16:00",
+      "organiser": "AESS",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B212",
+          "display": "B-212 · B Block",
+          "venueId": "B-212"
+        }
+      ]
+    },
+    {
+      "id": "slt-cloud-in-space-workshop",
+      "sheet": "SLT",
+      "name": "Cloud in Space: Workshop",
+      "track": "Innovate",
+      "timeSlot": "2pm to 4pm",
+      "start": "14:00",
+      "end": "16:00",
+      "organiser": "AESS",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "Senetoos Hall",
+          "display": "Senetoos Hall",
+          "venueId": null,
+          "hallName": "Senetoos Hall"
+        }
+      ]
+    },
+    {
+      "id": "slt-life-beyond-earth-debate",
+      "sheet": "SLT",
+      "name": "Life Beyond Earth: Debate",
+      "track": "Celebrate",
+      "timeSlot": "10am to 11:30am",
+      "start": "10:00",
+      "end": "11:30",
+      "organiser": "AESS",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "A308",
+          "display": "A-308 · A Block",
+          "venueId": "A-308"
+        }
+      ]
+    },
+    {
+      "id": "slt-rfid-workshop",
+      "sheet": "SLT",
+      "name": "RFID : Workshop",
+      "track": "Innovate",
+      "timeSlot": "10am to 1pm",
+      "start": "10:00",
+      "end": "13:00",
+      "organiser": "RFID",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B216",
+          "display": "B-216 · B Block",
+          "venueId": "B-216"
+        }
+      ]
+    },
+    {
+      "id": "slt-adas-workshop",
+      "sheet": "SLT",
+      "name": "Adas Workshop",
+      "track": "Innovate",
+      "timeSlot": "1pm to 4pm",
+      "start": "13:00",
+      "end": "16:00",
+      "organiser": "Education society",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B306",
+          "display": "B-306 · B Block",
+          "venueId": "B-306"
+        }
+      ]
+    },
+    {
+      "id": "slt-what-ifs",
+      "sheet": "SLT",
+      "name": "What IFS",
+      "track": "Innovate",
+      "timeSlot": "2pm to 4:30pm",
+      "start": "14:00",
+      "end": "16:30",
+      "organiser": "WiE",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "A106",
+          "display": "A-106 · A Block",
+          "venueId": "A-106"
+        }
+      ]
+    },
+    {
+      "id": "slt-tech-for-her",
+      "sheet": "SLT",
+      "name": "Tech for Her",
+      "track": "Innovate",
+      "timeSlot": "11:30am to 1pm",
+      "start": "11:30",
+      "end": "13:00",
+      "organiser": "WiE",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "A108",
+          "display": "A-108 · A Block",
+          "venueId": "A-108"
+        }
+      ]
+    },
+    {
+      "id": "slt-world-beyond-wifi",
+      "sheet": "SLT",
+      "name": "World Beyond Wifi",
+      "track": "Innovate",
+      "timeSlot": "11am to 12pm",
+      "start": "11:00",
+      "end": "12:00",
+      "organiser": "Comsoc",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B109",
+          "display": "B-109 · B Block",
+          "venueId": "B-109"
+        }
+      ]
+    },
+    {
+      "id": "slt-myosa-and-aiot",
+      "sheet": "SLT",
+      "name": "Myosa and aiot",
+      "track": "Demonstrate",
+      "timeSlot": "10am to 1pm",
+      "start": "10:00",
+      "end": "13:00",
+      "organiser": "Sensors Council",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "A308",
+          "display": "A-308 · A Block",
+          "venueId": "A-308"
+        }
+      ]
+    },
+    {
+      "id": "slt-roboverse-robotics-exhibition",
+      "sheet": "SLT",
+      "name": "Roboverse: Robotics exhibition",
+      "track": "Demonstrate",
+      "timeSlot": "10am to 1pm",
+      "start": "10:00",
+      "end": "13:00",
+      "organiser": "RAS",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "A306",
+          "display": "A-306 · A Block",
+          "venueId": "A-306"
+        }
+      ]
+    },
+    {
+      "id": "slt-soliton",
+      "sheet": "SLT",
+      "name": "Soliton",
+      "track": "Demonstrate",
+      "timeSlot": "10am to 4pm",
+      "start": "10:00",
+      "end": "16:00",
+      "organiser": "Photonics",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "A304",
+          "display": "A304",
+          "venueId": null
+        }
+      ]
+    },
+    {
+      "id": "slt-build-tall",
+      "sheet": "SLT",
+      "name": "Build Tall",
+      "track": "Demonstrate",
+      "timeSlot": "10am to 2pm",
+      "start": "10:00",
+      "end": "14:00",
+      "organiser": "Sight",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B02",
+          "display": "B02",
+          "venueId": null
+        }
+      ]
+    },
+    {
+      "id": "slt-circuit-sprint",
+      "sheet": "SLT",
+      "name": "Circuit Sprint",
+      "track": "Celebrate",
+      "timeSlot": "10am to 1pm",
+      "start": "10:00",
+      "end": "13:00",
+      "organiser": "SSCS",
+      "posterReleased": false,
+      "venues": [
+        {
+          "raw": "B203",
+          "display": "B-203 · B Block",
+          "venueId": "B-203"
+        }
+      ]
+    },
+    {
+      "id": "slt-circuit-clash",
+      "sheet": "SLT",
+      "name": "Circuit Clash",
+      "track": "Celebrate",
+      "timeSlot": "10am to 1pm",
+      "start": "10:00",
+      "end": "13:00",
+      "organiser": "SSCS",
+      "posterReleased": false,
+      "venues": [
+        {
+          "raw": "B205",
+          "display": "B-205 · B Block",
+          "venueId": "B-205"
+        }
+      ]
+    },
+    {
+      "id": "slt-agentic-ai-hackathon",
+      "sheet": "SLT",
+      "name": "Agentic AI Hackathon",
+      "track": "Celebrate",
+      "timeSlot": "11am to 5pm",
+      "start": "11:00",
+      "end": "17:00",
+      "organiser": "CS Society",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B116(LAB)",
+          "display": "B-116 · B Block",
+          "venueId": "B-116",
+          "note": "LAB"
+        },
+        {
+          "raw": "B108 (Project lab)",
+          "display": "B-108 · B Block",
+          "venueId": "B-108",
+          "note": "Project lab"
+        }
+      ]
+    },
+    {
+      "id": "slt-mentors-meet",
+      "sheet": "SLT",
+      "name": "Mentors Meet",
+      "track": "Celebrate",
+      "timeSlot": "10am to 4pm",
+      "start": "10:00",
+      "end": "16:00",
+      "organiser": "YP",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B-block Shanon Hall",
+          "display": "B-104 · B Block",
+          "venueId": "B-104",
+          "hallName": "Shanon Hall"
+        },
+        {
+          "raw": "B106(Guest Refreshments)",
+          "display": "B106",
+          "venueId": null,
+          "note": "Guest Refreshments"
+        }
+      ]
+    },
+    {
+      "id": "sb-workshop-on-pcb-design-using-kicad",
+      "sheet": "SB",
+      "name": "Workshop on PCB Design using kicad",
+      "track": "Innovate",
+      "timeSlot": "10am -12pm",
+      "start": "10:00",
+      "end": "12:00",
+      "organiser": "IEEE SB VASTTC",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B317 (lab)",
+          "display": "B-317 · B Block",
+          "venueId": "B-317",
+          "note": "lab"
+        }
+      ]
+    },
+    {
+      "id": "sb-bitstream-vlsi-workshop",
+      "sheet": "SB",
+      "name": "Bitstream: VLSI Workshop",
+      "track": "Innovate",
+      "timeSlot": "10am to 12:30pm",
+      "start": "10:00",
+      "end": "12:30",
+      "organiser": "IEEE SB DUK",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B308 (lab)",
+          "display": "B-308 · B Block",
+          "venueId": "B-308",
+          "note": "lab"
+        }
+      ]
+    },
+    {
+      "id": "sb-tracepoint-osint-workshop-and-digital-footprint-investigation",
+      "sheet": "SB",
+      "name": "Tracepoint: OSINT workshop and digital footprint investigation",
+      "track": "Innovate",
+      "timeSlot": "1:30pm to 4pm",
+      "start": "13:30",
+      "end": "16:00",
+      "organiser": "IEEE SB STCET",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B113",
+          "display": "B-113 · B Block",
+          "venueId": "B-113"
+        }
+      ]
+    },
+    {
+      "id": "sb-unseen",
+      "sheet": "SB",
+      "name": "Unseen",
+      "track": "Innovate",
+      "timeSlot": "10am - 1:30pm",
+      "start": "10:00",
+      "end": "13:30",
+      "organiser": "VJCET-Viswajyothi College of Engineering and Technology,Vazakulam",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B103",
+          "display": "B-103 · B Block",
+          "venueId": "B-103"
+        }
+      ]
+    },
+    {
+      "id": "sb-arduino-ioi",
+      "sheet": "SB",
+      "name": "Arduino IOI",
+      "track": "Innovate",
+      "timeSlot": "10am - 12pm",
+      "start": "10:00",
+      "end": "12:00",
+      "organiser": "IEEE SB College Of Engineering Munnar",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B04 (Hall)",
+          "display": "B04",
+          "venueId": null,
+          "note": "Hall"
+        }
+      ]
+    },
+    {
+      "id": "sb-circuit-autopsy",
+      "sheet": "SB",
+      "name": "Circuit Autopsy",
+      "track": "Demonstrate",
+      "timeSlot": "11am - 4pm",
+      "start": "11:00",
+      "end": "16:00",
+      "organiser": "LMC",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B117(LAB)",
+          "display": "B-117 · B Block",
+          "venueId": "B-117",
+          "note": "LAB"
+        }
+      ]
+    },
+    {
+      "id": "sb-websprint",
+      "sheet": "SB",
+      "name": "Websprint",
+      "track": "Celebrate",
+      "timeSlot": "1:30pm - 4:30pm",
+      "start": "13:30",
+      "end": "16:30",
+      "organiser": "IEEE SB LBSITW",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B202",
+          "display": "B-202 · B Block",
+          "venueId": "B-202"
+        }
+      ]
+    },
+    {
+      "id": "sb-project-exhibition",
+      "sheet": "SB",
+      "name": "Soaring Heights: Project exhibition",
+      "track": "Demonstrate",
+      "timeSlot": "10am - 4pm",
+      "start": "10:00",
+      "end": "16:00",
+      "organiser": "IEEE MACE SB",
+      "posterReleased": false,
+      "venues": [
+        {
+          "raw": "A305",
+          "display": "A-305 · A Block",
+          "venueId": "A-305"
+        }
+      ]
+    },
+    {
+      "id": "sb-rayora",
+      "sheet": "SB",
+      "name": "Rayora",
+      "track": "Innovate",
+      "timeSlot": "10:00am to 1:30pm = > event: 11:15 to 1:30pm",
+      "start": "10:00",
+      "end": "13:30",
+      "timeNote": "10:00am to 1:30pm = > event: 11:15 to 1:30pm",
+      "organiser": "IEEE SB Adoor",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "A107",
+          "display": "A-107 · A Block",
+          "venueId": "A-107"
+        }
+      ]
+    },
+    {
+      "id": "sb-beyond-the-ordinary",
+      "sheet": "SB",
+      "name": "Beyond the ordinary",
+      "track": "Demonstrate",
+      "timeSlot": "10am - 1:40pm",
+      "start": "10:00",
+      "end": "13:40",
+      "organiser": "IEEE TKMIT",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "A307",
+          "display": "A-307 · A Block",
+          "venueId": "A-307"
+        }
+      ]
+    },
+    {
+      "id": "sb-circuit-safari",
+      "sheet": "SB",
+      "name": "Circuit Safari",
+      "track": "Celebrate",
+      "timeSlot": "10:30am - 1pm",
+      "start": "10:30",
+      "end": "13:00",
+      "organiser": "IEEE RSET",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B11",
+          "display": "B11",
+          "venueId": null
+        }
+      ]
+    },
+    {
+      "id": "sb-dataverse-data-and-ai",
+      "sheet": "SB",
+      "name": "Dataverse : Data and AI",
+      "track": "Innovate",
+      "timeSlot": "1:30pm - 4:30pm",
+      "start": "13:30",
+      "end": "16:30",
+      "organiser": "IEEE SB JCMIT",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B208",
+          "display": "B-208 · B Block",
+          "venueId": "B-208"
+        }
+      ]
+    },
+    {
+      "id": "startup-prompt-beyond-skillfi",
+      "sheet": "Startup",
+      "name": "Prompt Beyond : SkillFi",
+      "track": "Innovate",
+      "timeSlot": "11am to 1pm",
+      "start": "11:00",
+      "end": "13:00",
+      "organiser": "",
+      "posterReleased": true,
+      "venues": []
+    },
+    {
+      "id": "startup-idea-to-product-creact",
+      "sheet": "Startup",
+      "name": "Idea to Product : CreAct",
+      "track": "Innovate",
+      "timeSlot": "11am to 1pm",
+      "start": "11:00",
+      "end": "13:00",
+      "organiser": "",
+      "posterReleased": true,
+      "venues": [
+        {
+          "raw": "B109",
+          "display": "B-109 · B Block",
+          "venueId": "B-109"
+        }
+      ]
+    },
+    {
+      "id": "startup-spatial-data-analytics-forecasting",
+      "sheet": "Startup",
+      "name": "Spatial Data Analytics & Forecasting",
+      "track": "",
+      "timeSlot": "10am to 1pm",
+      "start": "10:00",
+      "end": "13:00",
+      "organiser": "TransEduverse",
+      "posterReleased": false,
+      "venues": [
+        {
+          "raw": "B306",
+          "display": "B-306 · B Block",
+          "venueId": "B-306"
+        }
+      ]
+    },
+    {
+      "id": "startup-push-to-prod-commit-containerize-conquer",
+      "sheet": "Startup",
+      "name": "Push to Prod: Commit – Containerize – Conquer",
+      "track": "",
+      "timeSlot": "2am to 4pm",
+      "start": null,
+      "end": null,
+      "organiser": "TransEduverse",
+      "posterReleased": false,
+      "venues": [
+        {
+          "raw": "B302",
+          "display": "B-302 · B Block",
+          "venueId": "B-302"
+        }
+      ],
+      "timeNote": "2am to 4pm"
+    },
+    {
+      "id": "startup-cyber-security-navigator",
+      "sheet": "Startup",
+      "name": "Cyber Security Navigator",
+      "track": "Innovate",
+      "timeSlot": "10pm to 5pm",
+      "start": null,
+      "end": null,
+      "organiser": "TapGlobe",
+      "posterReleased": false,
+      "venues": [
+        {
+          "raw": "B304",
+          "display": "B304",
+          "venueId": null
+        }
+      ],
+      "timeNote": "10pm to 5pm"
+    },
+    {
+      "id": "startup-career-developement-msigma",
+      "sheet": "Startup",
+      "name": "Career Developement: Msigma",
+      "track": "Innovate",
+      "timeSlot": "11am to 12pm",
+      "start": "11:00",
+      "end": "12:00",
+      "organiser": "",
+      "posterReleased": false,
+      "venues": [
+        {
+          "raw": "A105",
+          "display": "A-105 · A Block",
+          "venueId": "A-105"
+        }
+      ]
+    },
+    {
+      "id": "schedule-times-techsortium",
+      "sheet": "Schedule_Times",
+      "name": "Techsortium",
+      "track": "",
+      "organiser": "",
+      "posterReleased": false,
+      "venues": [],
+      "timeSlot": "10:00pm - 1:00pm",
+      "start": null,
+      "end": null,
+      "timeNote": "10:00pm - 1:00pm"
+    },
+    {
+      "id": "schedule-times-imagination-station",
+      "sheet": "Schedule_Times",
+      "name": "Imagination station",
+      "track": "",
+      "organiser": "",
+      "posterReleased": false,
+      "venues": [],
+      "timeSlot": "12:30 - 5:00",
+      "start": null,
+      "end": null,
+      "timeNote": "12:30 - 5:00"
+    },
+    {
+      "id": "schedule-times-the-vs-arena",
+      "sheet": "Schedule_Times",
+      "name": "The vs arena",
+      "track": "",
+      "organiser": "",
+      "posterReleased": false,
+      "venues": [],
+      "timeSlot": "9:00 -5:00",
+      "start": null,
+      "end": null,
+      "timeNote": "9:00 -5:00"
+    },
+    {
+      "id": "schedule-times-escape-room",
+      "sheet": "Schedule_Times",
+      "name": "Escape room",
+      "track": "",
+      "organiser": "",
+      "posterReleased": false,
+      "venues": [],
+      "timeSlot": "12:30-5:00",
+      "start": null,
+      "end": null,
+      "timeNote": "12:30-5:00"
+    }
+  ]
+}

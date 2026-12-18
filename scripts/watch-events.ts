@@ -1,5 +1,5 @@
 import { watch } from "chokidar";
-import { basename, dirname, resolve } from "node:path";
+import { dirname, resolve } from "node:path";
 import { syncEvents } from "./sync-events.ts";
 import type { Plugin } from "vite";
 
@@ -8,7 +8,11 @@ export function watchEvents(): Plugin {
     name:"yess-workbook-sync",
     configureServer(server) {
       const file=resolve(process.env.EVENTS_WORKBOOK_PATH || "data/Program_Events.xlsx");
-      const watcher=watch(dirname(file),{ignoreInitial:true,atomic:true,awaitWriteFinish:{stabilityThreshold:350,pollInterval:100}});
+      const overrides=resolve("src/data/schedule-overrides.json");
+      const adjustments=resolve("src/data/schedule-adjustments.json");
+      const times=resolve(dirname(file),"Schedule_Times.xlsx");
+      const watched=new Set([file,overrides,adjustments,times]);
+      const watcher=watch([dirname(file),overrides,adjustments],{ignoreInitial:true,atomic:true,awaitWriteFinish:{stabilityThreshold:350,pollInterval:100}});
       let timer: ReturnType<typeof setTimeout> | undefined, running=false, pending=false;
       const run=async () => {
         if(running) { pending=true; return; }
@@ -24,7 +28,7 @@ export function watchEvents(): Plugin {
         running=false;
       };
       watcher.on("all",(event,path)=>{
-        if ((event!=="add" && event!=="change") || basename(path)!==basename(file)) return;
+        if (!["add","change","unlink"].includes(event) || !watched.has(resolve(path))) return;
         if(timer) clearTimeout(timer);
         timer=setTimeout(()=>{void run();},250);
       });

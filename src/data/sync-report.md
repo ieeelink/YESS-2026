@@ -26,3 +26,37 @@ Events: 34
 
 - A-308 — Life Beyond Earth: Debate / Myosa and aiot
 - B-109 — World Beyond Wifi / Idea to Product : CreAct
+
+## Time cells with extra text
+
+- Rayora — 10:00am to 1:30pm = > event: 11:30 to 1:30pm
+
+## Schedule cells skipped as duplicates
+
+None.
+
+## General items without a venue match
+
+- Code of Ethics — Amenity Hall
+- Welcome Speech — Amenity Hall
+- Presidential Address — Amenity Hall
+- Inaugration — Amenity Hall
+- Felicitation — Amenity Hall
+- Felicitation — Amenity Hall
+- Felicitation — Amenity Hall
+- Vote of Thanks — Amenity Hall
+- Networking & Lunch Break — Amenity Hall
+- Music Band — Amenity Hall
+
+## General items moved to Time to be announced
+
+None.
+
+## Schedule times to confirm
+
+- Techsortium — 10:00pm - 1:00pm (time to be announced)
+- Push to Prod: Commit – Containerize – Conquer — 2am to 4pm (time to be announced)
+- Cyber Security Navigator — 10pm to 5pm (time to be announced)
+- imagination station — 12:30 - 5:00 (time to be announced)
+- the vs arena — 9:00 -5:00 (time to be announced)
+- escape room — 12:30-5:00 (time to be announced)

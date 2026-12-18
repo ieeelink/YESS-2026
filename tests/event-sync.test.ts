@@ -14,6 +14,7 @@ function fixture(rows: unknown[][], header = headings, omit?: string): Buffer {
     if (name === omit) continue;
     XLSX.utils.book_append_sheet(book, XLSX.utils.aoa_to_sheet([header, ...(name === "SLT" ? rows : [])]), name);
   }
+  XLSX.utils.book_append_sheet(book, XLSX.utils.aoa_to_sheet([["Time", "Hall"]]), "Schedule");
   return XLSX.write(book, { type: "buffer", bookType: "xlsx" }) as Buffer;
 }
 const row = (event: string, venue: string) => ["private@example.org", venue, "10am to 1pm", event, "Yes", "IEEE", "Track", "9876543210"];
@@ -74,7 +75,7 @@ test("atomic sync updates venues, removes rows and retains good data on failure"
     await writeFile(workbook, fixture([row("Restored", "B212")]));
     assert.equal((await syncEvents(workbook, output)).events[0].name, "Restored");
   } finally {
-    for (const name of ["events.generated.json", "sync-report.json", "sync-report.md"]) await unlink(join(output, name)).catch(() => {});
+    for (const name of ["events.generated.json", "schedule.generated.json", "sync-report.json", "sync-report.md"]) await unlink(join(output, name)).catch(() => {});
     await rmdir(output); await unlink(workbook).catch(() => {}); await rmdir(dir);
   }
 });
@@ -86,7 +87,7 @@ test("current workbook reports A-308 and B-109 overlaps", async () => {
     assert.ok(summary.overlaps.some(x => x.startsWith("A-308")));
     assert.ok(summary.overlaps.some(x => x.startsWith("B-109")));
   } finally {
-    for (const name of ["events.generated.json", "sync-report.json", "sync-report.md"]) await unlink(join(dir, name)).catch(() => {});
+    for (const name of ["events.generated.json", "schedule.generated.json", "sync-report.json", "sync-report.md"]) await unlink(join(dir, name)).catch(() => {});
     await rmdir(dir);
   }
 });

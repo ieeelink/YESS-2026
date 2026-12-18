@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050605">
+  <meta name="description" content="IEEE YESS 2026 schedule and venue directions.">
+  <title>Schedule · IEEE YESS 2026</title>
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/big-shoulders-display-latin-wght-normal.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/hanken-grotesk-latin-wght-normal.woff2">
+  <link rel="stylesheet" href="../src/styles/base.css">
+  <link rel="stylesheet" href="../src/styles/events.css">
+  <link rel="stylesheet" href="../src/styles/schedule.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="module" src="../src/schedule.tsx"></script>
+</head>
+<body>
+  <div class="schedule-page" data-schedule-page>
+    <header class="events-nav">
+      <a class="events-nav__brand" href="../" aria-label="IEEE YESS 2026 home"><img src="../assets/YESS_Logo.svg" width="1202" height="463" alt="IEEE YESS 2026"></a>
+      <button class="events-nav__menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="scheduleMenu"><span aria-hidden="true"><i></i><i></i></span></button>
+    </header>
+    <div class="schedule-menu" id="scheduleMenu" hidden>
+      <nav aria-label="Main navigation">
+        <a href="../#top">Home</a><a href="../#date">The date</a><a href="../#about">About</a>
+        <a href="../#highlights">Highlights</a><a href="../#programme">Programme</a><a href="../#venue">The host</a>
+        <a href="../#partners">Collaborators</a><a href="../#notify">Get notified</a><a href="../events/">Events</a>
+        <a href="../schedule/" aria-current="page">Schedule</a><a href="../venues/">Venue map</a>
+      </nav>
+    </div>
+    <div data-schedule-root></div>
+  </div>
+</body>
+</html>

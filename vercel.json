@@ -43,6 +43,14 @@
   ],
   "rewrites": [
     {
+      "source": "/schedule",
+      "destination": "/schedule/index.html"
+    },
+    {
+      "source": "/venues",
+      "destination": "/venues/index.html"
+    },
+    {
       "source": "/:path*",
       "destination": "https://ieee-link.org/:path*"
     }

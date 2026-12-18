@@ -92,11 +92,25 @@ function registrationUrlWarning(): Plugin {
   };
 }
 
+function pageRoutes(): Plugin {
+  const rewrite = (req: { url?: string }, _res: unknown, next: () => void) => {
+    if (/^\/(schedule|venues)(?:\?|$)/.test(req.url ?? "")) {
+      req.url = req.url!.replace(/^\/(schedule|venues)/, "/$1/index.html");
+    }
+    next();
+  };
+  return {
+    name: "page-routes",
+    configureServer(server) { server.middlewares.use(rewrite); },
+    configurePreviewServer(server) { server.middlewares.use(rewrite); },
+  };
+}
+
 export default defineConfig({
   base: "./", // works from any sub-path or subdomain; the domain is never hard-coded
   envPrefix: ["VITE_", "NEXT_PUBLIC_"],
   optimizeDeps: { include: ["react", "react-dom/client", "react/jsx-runtime", "react/jsx-dev-runtime", "framer-motion", "lenis"] },
-  plugins: [contentTokens(), registrationUrlWarning(), posterAssets(), watchEvents()],
+  plugins: [contentTokens(), registrationUrlWarning(), pageRoutes(), posterAssets(), watchEvents()],
   server: {
     fs: { deny: [".env", ".env.*", "*.{crt,pem}", "**/.git/**", "**/*.xlsx", "**/src/data/sync-report.*"] }
   },
@@ -108,6 +122,7 @@ export default defineConfig({
       input: {
         main: "index.html",
         events: "events/index.html",
+        schedule: "schedule/index.html",
         venues: "venues/index.html",
       },
     },

@@ -1,0 +1,17 @@
+{
+  "aliases": {
+    "soaring heights project exhibition": "project exhibition",
+    "valedictory function": "validectory function",
+    "music band performance": "music band"
+  },
+  "generalItems": [
+    {
+      "id": "schedule-registration",
+      "text": "Registration",
+      "kind": "main",
+      "venue": { "hall": "", "display": "", "venueId": null },
+      "start": "07:30",
+      "end": null
+    }
+  ]
+}

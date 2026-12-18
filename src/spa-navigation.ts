@@ -39,12 +39,19 @@ async function renderRoute(url: URL, push: boolean) {
     const events=await import("./events");
     events.unmountEventsPage();
   }
+  if (document.querySelector("[data-schedule-page]")) {
+    const schedule=await import("./schedule");
+    schedule.unmountSchedulePage();
+  }
   document.body.replaceWith(cached.body);
   renderedKey=pageKey(url);
   document.title = cached.title;
   document.documentElement.className = `${cached.htmlClass} js`.trim();
 
-  if (url.pathname.includes("/events")) {
+  if (url.pathname.includes("/schedule")) {
+    const schedule=await import("./schedule");
+    schedule.mountSchedulePage();
+  } else if (url.pathname.includes("/events")) {
     const events = await import("./events");
     events.mountEventsPage();
   } else if (url.pathname.includes("/venues")) {

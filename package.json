@@ -10,6 +10,7 @@
     "build": "npm run validate:venues && tsc --noEmit && vite build",
     "test:venues": "node --experimental-strip-types --test tests/venue-v2-routing.test.ts tests/venue-plan-geometry.test.ts tests/venue-map-presentation.test.ts tests/campus-map-source.test.ts",
     "test:events": "node --experimental-strip-types --test tests/event-sync.test.ts",
+    "test:schedule": "node --experimental-strip-types --test tests/schedule.test.ts",
     "validate:venues": "node --experimental-strip-types scripts/validate-venues.ts",
     "validate:geometry": "node --experimental-strip-types scripts/validate-geometry.ts",
     "report:venues": "node --experimental-strip-types scripts/report-venue-plans.ts",

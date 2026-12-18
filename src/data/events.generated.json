@@ -5,6 +5,8 @@
     "name": "Aerobuild: Glider Challenge",
     "track": "Celebrate",
     "timeSlot": "1pm to 4pm",
+    "start": "13:00",
+    "end": "16:00",
     "organiser": "AESS",
     "posterReleased": true,
     "venues": [
@@ -21,13 +23,16 @@
     "name": "Cloud in Space: Workshop",
     "track": "Innovate",
     "timeSlot": "2pm to 4pm",
+    "start": "14:00",
+    "end": "16:00",
     "organiser": "AESS",
     "posterReleased": true,
     "venues": [
       {
         "raw": "Senetoos Hall",
         "display": "Senetoos Hall",
-        "venueId": null
+        "venueId": null,
+        "hallName": "Senetoos Hall"
       }
     ]
   },
@@ -37,6 +42,8 @@
     "name": "Life Beyond Earth: Debate",
     "track": "Celebrate",
     "timeSlot": "10am to 11:30am",
+    "start": "10:00",
+    "end": "11:30",
     "organiser": "AESS",
     "posterReleased": true,
     "venues": [
@@ -53,6 +60,8 @@
     "name": "RFID : Workshop",
     "track": "Innovate",
     "timeSlot": "10am to 1pm",
+    "start": "10:00",
+    "end": "13:00",
     "organiser": "RFID",
     "posterReleased": true,
     "venues": [
@@ -69,6 +78,8 @@
     "name": "Adas Workshop",
     "track": "Innovate",
     "timeSlot": "1pm to 4pm",
+    "start": "13:00",
+    "end": "16:00",
     "organiser": "Education society",
     "posterReleased": true,
     "venues": [
@@ -85,6 +96,8 @@
     "name": "What IFS",
     "track": "Innovate",
     "timeSlot": "2pm to 4:30pm",
+    "start": "14:00",
+    "end": "16:30",
     "organiser": "WiE",
     "posterReleased": true,
     "venues": [
@@ -101,6 +114,8 @@
     "name": "Tech for Her",
     "track": "Innovate",
     "timeSlot": "11:30am to 1pm",
+    "start": "11:30",
+    "end": "13:00",
     "organiser": "WiE",
     "posterReleased": true,
     "venues": [
@@ -117,6 +132,8 @@
     "name": "World Beyond Wifi",
     "track": "Innovate",
     "timeSlot": "11am to 12pm",
+    "start": "11:00",
+    "end": "12:00",
     "organiser": "Comsoc",
     "posterReleased": true,
     "venues": [
@@ -133,6 +150,8 @@
     "name": "Myosa and aiot",
     "track": "Demonstrate",
     "timeSlot": "10am to 1pm",
+    "start": "10:00",
+    "end": "13:00",
     "organiser": "Sensors Council",
     "posterReleased": true,
     "venues": [
@@ -149,6 +168,8 @@
     "name": "Roboverse: Robotics exhibition",
     "track": "Demonstrate",
     "timeSlot": "10am to 1pm",
+    "start": "10:00",
+    "end": "13:00",
     "organiser": "RAS",
     "posterReleased": true,
     "venues": [
@@ -165,6 +186,8 @@
     "name": "Soliton",
     "track": "Demonstrate",
     "timeSlot": "10am to 4pm",
+    "start": "10:00",
+    "end": "16:00",
     "organiser": "Photonics",
     "posterReleased": true,
     "venues": [
@@ -181,6 +204,8 @@
     "name": "Build Tall",
     "track": "Demonstrate",
     "timeSlot": "10am to 2pm",
+    "start": "10:00",
+    "end": "14:00",
     "organiser": "Sight",
     "posterReleased": true,
     "venues": [
@@ -197,6 +222,8 @@
     "name": "Circuit Sprint",
     "track": "Celebrate",
     "timeSlot": "10am to 1pm",
+    "start": "10:00",
+    "end": "13:00",
     "organiser": "SSCS",
     "posterReleased": false,
     "venues": [
@@ -213,6 +240,8 @@
     "name": "Circuit Clash",
     "track": "Celebrate",
     "timeSlot": "10am to 1pm",
+    "start": "10:00",
+    "end": "13:00",
     "organiser": "SSCS",
     "posterReleased": false,
     "venues": [
@@ -229,6 +258,8 @@
     "name": "Agentic AI Hackathon",
     "track": "Celebrate",
     "timeSlot": "11am to 5pm",
+    "start": "11:00",
+    "end": "17:00",
     "organiser": "CS Society",
     "posterReleased": true,
     "venues": [
@@ -252,13 +283,16 @@
     "name": "Mentors Meet",
     "track": "Celebrate",
     "timeSlot": "10am to 4pm",
+    "start": "10:00",
+    "end": "16:00",
     "organiser": "YP",
     "posterReleased": true,
     "venues": [
       {
         "raw": "B-block Shanon Hall",
         "display": "B-104 · B Block",
-        "venueId": "B-104"
+        "venueId": "B-104",
+        "hallName": "Shanon Hall"
       },
       {
         "raw": "B106(Guest Refreshments)",
@@ -274,6 +308,8 @@
     "name": "Workshop on PCB Design using kicad",
     "track": "Innovate",
     "timeSlot": "10am -12pm",
+    "start": "10:00",
+    "end": "12:00",
     "organiser": "IEEE SB VASTTC",
     "posterReleased": true,
     "venues": [
@@ -291,6 +327,8 @@
     "name": "Bitstream: VLSI Workshop",
     "track": "Innovate",
     "timeSlot": "10am to 12:30pm",
+    "start": "10:00",
+    "end": "12:30",
     "organiser": "IEEE SB DUK",
     "posterReleased": true,
     "venues": [
@@ -308,6 +346,8 @@
     "name": "Tracepoint: OSINT workshop and digital footprint investigation",
     "track": "Innovate",
     "timeSlot": "1:30pm to 4pm",
+    "start": "13:30",
+    "end": "16:00",
     "organiser": "IEEE SB STCET",
     "posterReleased": true,
     "venues": [
@@ -324,6 +364,8 @@
     "name": "Unseen",
     "track": "Innovate",
     "timeSlot": "10am - 1:30pm",
+    "start": "10:00",
+    "end": "13:30",
     "organiser": "VJCET-Viswajyothi College of Engineering and Technology,Vazakulam",
     "posterReleased": true,
     "venues": [
@@ -340,6 +382,8 @@
     "name": "Arduino IOI",
     "track": "Innovate",
     "timeSlot": "10am - 12pm",
+    "start": "10:00",
+    "end": "12:00",
     "organiser": "IEEE SB College Of Engineering Munnar",
     "posterReleased": true,
     "venues": [
@@ -357,6 +401,8 @@
     "name": "Circuit Autopsy",
     "track": "Demonstrate",
     "timeSlot": "11am - 4pm",
+    "start": "11:00",
+    "end": "16:00",
     "organiser": "LMC",
     "posterReleased": true,
     "venues": [
@@ -374,6 +420,8 @@
     "name": "Websprint",
     "track": "Celebrate",
     "timeSlot": "1:30pm - 4:30pm",
+    "start": "13:30",
+    "end": "16:30",
     "organiser": "IEEE SB LBSITW",
     "posterReleased": true,
     "venues": [
@@ -390,6 +438,8 @@
     "name": "Project exhibition",
     "track": "Demonstrate",
     "timeSlot": "10am - 4pm",
+    "start": "10:00",
+    "end": "16:00",
     "organiser": "IEEE MACE SB",
     "posterReleased": false,
     "venues": [
@@ -406,6 +456,9 @@
     "name": "Rayora",
     "track": "Innovate",
     "timeSlot": "10:00am to 1:30pm = > event: 11:30 to 1:30pm",
+    "start": "10:00",
+    "end": "13:30",
+    "timeNote": "10:00am to 1:30pm = > event: 11:30 to 1:30pm",
     "organiser": "IEEE SB Adoor",
     "posterReleased": true,
     "venues": [
@@ -422,6 +475,8 @@
     "name": "Beyond the ordinary",
     "track": "Demonstrate",
     "timeSlot": "10am - 3:30pm",
+    "start": "10:00",
+    "end": "15:30",
     "organiser": "IEEE TKMIT",
     "posterReleased": true,
     "venues": [
@@ -438,6 +493,8 @@
     "name": "Circuit Safari",
     "track": "Celebrate",
     "timeSlot": "10:30am - 1pm",
+    "start": "10:30",
+    "end": "13:00",
     "organiser": "IEEE RSET",
     "posterReleased": true,
     "venues": [
@@ -454,6 +511,8 @@
     "name": "Dataverse : Data and AI",
     "track": "Innovate",
     "timeSlot": "1:30pm - 4:30pm",
+    "start": "13:30",
+    "end": "16:30",
     "organiser": "IEEE SB JCMIT",
     "posterReleased": true,
     "venues": [
@@ -470,6 +529,8 @@
     "name": "Prompt Beyond : SkillFi",
     "track": "Innovate",
     "timeSlot": "11am to 1pm",
+    "start": "11:00",
+    "end": "13:00",
     "organiser": "",
     "posterReleased": true,
     "venues": []
@@ -480,6 +541,8 @@
     "name": "Idea to Product : CreAct",
     "track": "Innovate",
     "timeSlot": "10am to 1pm",
+    "start": "10:00",
+    "end": "13:00",
     "organiser": "",
     "posterReleased": true,
     "venues": [
@@ -496,6 +559,8 @@
     "name": "Spatial Data Analytics & Forecasting",
     "track": "",
     "timeSlot": "10am to 1pm",
+    "start": "10:00",
+    "end": "13:00",
     "organiser": "TransEduverse",
     "posterReleased": false,
     "venues": [
@@ -512,6 +577,8 @@
     "name": "Push to Prod: Commit – Containerize – Conquer",
     "track": "",
     "timeSlot": "2pm to 4pm",
+    "start": "14:00",
+    "end": "16:00",
     "organiser": "TransEduverse",
     "posterReleased": false,
     "venues": [
@@ -528,6 +595,8 @@
     "name": "Cyber Security Navigator",
     "track": "Innovate",
     "timeSlot": "10am to 5pm",
+    "start": "10:00",
+    "end": "17:00",
     "organiser": "TapGlobe",
     "posterReleased": false,
     "venues": [
@@ -544,6 +613,8 @@
     "name": "Career Developement: Msigma",
     "track": "Innovate",
     "timeSlot": "",
+    "start": null,
+    "end": null,
     "organiser": "",
     "posterReleased": false,
     "venues": [
