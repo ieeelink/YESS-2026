@@ -2,6 +2,7 @@ import { defineConfig, type Connect, type Plugin } from "vite";
 import { CONFIG } from "./src/content/config";
 import { REGISTRATION_URL } from "./src/config/site";
 import { watchEvents } from "./scripts/watch-events";
+import { posterAssets } from "./scripts/poster-assets";
 import { cta, directions, esc, faq, highlights, highlightsCount, marquee, notifyDialog, programme, socials, sponsors } from "./src/render/sections";
 
 
@@ -119,11 +120,7 @@ export default defineConfig({
   base: "./", // works from any sub-path or subdomain; the domain is never hard-coded
   envPrefix: ["VITE_", "NEXT_PUBLIC_"],
   optimizeDeps: { include: ["react", "react-dom/client", "react/jsx-runtime", "react/jsx-dev-runtime", "framer-motion", "lenis"] },
-<<<<<<< HEAD
-  plugins: [contentTokens(), registrationUrlWarning(), pageRoutes(), posterAssets(), watchEvents()],
-=======
-  plugins: [contentTokens(), redirectEvents(), watchEvents()],
->>>>>>> db0352fbd0e0e4c11e890b589ac73fb15dbd1e26
+  plugins: [contentTokens(), redirectEvents(), pageRoutes(), posterAssets(), watchEvents()],
   server: {
     fs: { deny: [".env", ".env.*", "*.{crt,pem}", "**/.git/**", "**/*.xlsx", "**/src/data/sync-report.*"] }
   },
@@ -134,11 +131,8 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: "index.html",
-<<<<<<< HEAD
         events: "events/index.html",
         schedule: "schedule/index.html",
-=======
->>>>>>> db0352fbd0e0e4c11e890b589ac73fb15dbd1e26
         venues: "venues/index.html",
       },
     },
