@@ -1,6 +1,7 @@
 import { defineConfig, type Plugin } from "vite";
 import { posterAssets } from "./scripts/poster-assets";
 import { CONFIG } from "./src/content/config";
+import { isValidRegistrationUrl } from "./src/config/site";
 import { watchEvents } from "./scripts/watch-events";
 import { cta, directions, esc, faq, highlights, highlightsCount, marquee, notifyDialog, programme, socials, sponsors } from "./src/render/sections";
 
@@ -79,11 +80,23 @@ function contentTokens(): Plugin {
   };
 }
 
+function registrationUrlWarning(): Plugin {
+  return {
+    name: "registration-url-warning",
+    configResolved(config) {
+      const value = config.env.NEXT_PUBLIC_REGISTRATION_URL;
+      if (config.command === "build" && value && !isValidRegistrationUrl(value.trim())) {
+        config.logger.warn("NEXT_PUBLIC_REGISTRATION_URL must be a valid HTTPS URL. Using the default registration portal.");
+      }
+    },
+  };
+}
+
 export default defineConfig({
   base: "./", // works from any sub-path or subdomain; the domain is never hard-coded
   envPrefix: ["VITE_", "NEXT_PUBLIC_"],
   optimizeDeps: { include: ["react", "react-dom/client", "react/jsx-runtime", "react/jsx-dev-runtime", "framer-motion", "lenis"] },
-  plugins: [contentTokens(), posterAssets(), watchEvents()],
+  plugins: [contentTokens(), registrationUrlWarning(), posterAssets(), watchEvents()],
   server: {
     fs: { deny: [".env", ".env.*", "*.{crt,pem}", "**/.git/**", "**/*.xlsx", "**/src/data/sync-report.*"] }
   },

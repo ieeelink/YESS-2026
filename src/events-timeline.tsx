@@ -107,9 +107,8 @@ export function EventsTimeline() {
       <span className="timeline-end-node" aria-hidden="true"/>
     </div>}
     <div className="timeline-action">
-      {registrationUrl ? <a className="timeline-explore" href={registrationUrl} target="_blank" rel="noopener noreferrer">Explore more <Icon name="arrow"/></a> :
-        <><button className="timeline-explore" type="button" disabled aria-disabled="true">Explore more <Icon name="arrow"/></button>
-          <small>Portal link coming soon.</small></>}
+      <a className="timeline-explore" href={registrationUrl} target="_blank" rel="noopener noreferrer"
+        aria-label="Explore more, opens the registration portal in a new tab">Explore more <Icon name="arrow"/></a>
     </div>
     <dialog ref={dialog} className="timeline-lightbox" aria-label="Poster preview" onClose={close}
       onKeyDown={e=>{if (e.key==="ArrowLeft" || e.key==="ArrowRight") {e.preventDefault();move(e.key==="ArrowLeft" ? -1 : 1);}}}

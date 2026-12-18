@@ -1,4 +1,16 @@
-// Set NEXT_PUBLIC_REGISTRATION_URL when the portal is ready.
-const REGISTRATION_URL_FALLBACK = "";
-const configured = (import.meta.env.NEXT_PUBLIC_REGISTRATION_URL ?? REGISTRATION_URL_FALLBACK).trim();
-export const registrationUrl = /^https?:\/\//i.test(configured) ? configured : "";
+export const REGISTRATION_URL = "https://events.yess.ieee-link.org";
+
+export function isValidRegistrationUrl(value: string): boolean {
+  if (!/^https:\/\/[^/\\\s?#]+/i.test(value) || /[\s\\]/.test(value)) return false;
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && Boolean(url.hostname);
+  } catch {
+    return false;
+  }
+}
+
+const configured = typeof import.meta.env === "undefined"
+  ? ""
+  : (import.meta.env.NEXT_PUBLIC_REGISTRATION_URL ?? "").trim();
+export const registrationUrl = isValidRegistrationUrl(configured) ? configured : REGISTRATION_URL;

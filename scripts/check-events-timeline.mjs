@@ -33,8 +33,28 @@ try {
     const first=await slots.nth(0).boundingBox(),second=await slots.nth(1).boundingBox();
     if (width<768) assert.ok(first.x>track.x && second.x>track.x);
     else assert.ok(first.x+first.width<track.x && second.x>track.x,JSON.stringify({first,second,track}));
-    assert.equal(await page.getByRole("button",{name:"Explore more"}).isDisabled(),true);
-    assert.equal(await page.getByText("Portal link coming soon.").isVisible(),true);
+    const explore=page.getByRole("link",{name:"Explore more, opens the registration portal in a new tab"});
+    assert.equal(await explore.getAttribute("href"),"https://events.yess.ieee-link.org");
+    assert.equal(await explore.getAttribute("target"),"_blank");
+    assert.equal(await explore.getAttribute("rel"),"noopener noreferrer");
+    assert.equal(await page.getByText("Portal link coming soon.").count(),0);
+    if (width===1280) {
+      await page.context().route("https://events.yess.ieee-link.org/**",route=>route.fulfill({status:200,body:"Registration portal"}));
+      await explore.focus();
+      await page.keyboard.press("Shift+Tab");
+      await page.keyboard.press("Tab");
+      assert.equal(await explore.evaluate(el=>el===document.activeElement),true);
+      assert.equal(await explore.evaluate(el=>getComputedStyle(el).outlineColor),"rgb(6, 255, 103)");
+      const [keyboardTab]=await Promise.all([page.waitForEvent("popup"),page.keyboard.press("Enter")]);
+      await keyboardTab.waitForLoadState();
+      assert.equal(keyboardTab.url(),"https://events.yess.ieee-link.org/");
+      await keyboardTab.close();
+      const [clickTab]=await Promise.all([page.waitForEvent("popup"),explore.click()]);
+      await clickTab.waitForLoadState();
+      assert.equal(clickTab.url(),"https://events.yess.ieee-link.org/");
+      assert.equal(page.url(),base+"/events/");
+      await clickTab.close();
+    }
     if (width===1280 && process.env.TIMELINE_PREVIEW) {
       await buttons.first().scrollIntoViewIfNeeded();
       await page.waitForTimeout(900);
@@ -120,18 +140,22 @@ try {
     console.log(`390px, 4× CPU scrolling: ${fps} fps (headless Edge).`);
     await page.close();
   }
-  const configured=await createServer({server:{host:"127.0.0.1",port:4194,strictPort:true},
-    define:{"import.meta.env.NEXT_PUBLIC_REGISTRATION_URL":'"https://example.com/register"'}});
-  try {
-    await configured.listen();
-    const page=await browser.newPage();
-    await page.goto("http://127.0.0.1:4194/events/");
-    const link=page.getByRole("link",{name:"Explore more"});
-    await link.waitFor();
-    assert.equal(await link.getAttribute("href"),"https://example.com/register");
-    assert.equal(await link.getAttribute("target"),"_blank");
-    assert.equal(await link.getAttribute("rel"),"noopener noreferrer");
-    await page.close();
-  } finally { await configured.close(); }
+  for (const [value,expected] of [
+    ["https://example.com/register","https://example.com/register"],
+    ["javascript:alert(1)","https://events.yess.ieee-link.org"],
+    ["http://","https://events.yess.ieee-link.org"],
+  ]) {
+    const configured=await createServer({server:{host:"127.0.0.1",port:4194,strictPort:true},
+      define:{"import.meta.env.NEXT_PUBLIC_REGISTRATION_URL":JSON.stringify(value)}});
+    try {
+      await configured.listen();
+      const page=await browser.newPage();
+      await page.goto("http://127.0.0.1:4194/events/");
+      const link=page.getByRole("link",{name:/Explore more/});
+      await link.waitFor();
+      assert.equal(await link.getAttribute("href"),expected);
+      await page.close();
+    } finally { await configured.close(); }
+  }
   console.log("Timeline desktop, mobile, lightbox, navigation and reduced-motion checks passed.");
 } finally { await browser.close(); await server.close(); }
