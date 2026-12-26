@@ -4,7 +4,6 @@ import "./styles/sections.css";
 import "./styles/forms.css";
 import "./styles/rework.css";
 import "./styles/registration.css";
-import { runIntro } from "./intro";
 import { startCountdown } from "./lib/countdown";
 import { splitLines } from "./lib/split";
 import { initGallery } from "./sections/gallery";
@@ -49,7 +48,7 @@ initGallery();
 initNotify();
 initFooter();
 initHeroLight();
-runIntro(() => document.documentElement.classList.add("ready"));
+document.documentElement.classList.add("ready");
 
 // A small, eased pointer response gives the otherwise still wordmark a sense of depth.
 const hero = document.getElementById("top");

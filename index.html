@@ -20,24 +20,12 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/fonts/big-shoulders-display-latin-wght-normal.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/fonts/hanken-grotesk-latin-wght-normal.woff2">
 <script>
-  // Before first paint: decide whether the loading screen should play.
-  (function () {
-    var d = document.documentElement, q = new URLSearchParams(location.search);
-    d.classList.add("js");
-    if (q.get("intro") !== "0") d.classList.add("has-intro", "is-loading");
-  })();
+  document.documentElement.classList.add("js");
 </script>
 <script type="module" src="/src/main.ts"></script>
 </head>
 <body>
 <a class="skip-link" href="#about">Skip to content</a>
-
-<div class="intro">
-  <div class="loading-screen" role="progressbar" aria-label="Loading IEEE YESS 2026" aria-valuemin="1" aria-valuemax="100" aria-valuenow="1">
-    <div class="loading-screen__spinner" aria-hidden="true"><div class="loading-screen__core"></div></div>
-    <div class="loading-screen__percent"><span class="loading-screen__number" id="loadPercent">1</span><span class="loading-screen__sign">%</span></div>
-  </div>
-</div>
 
 <!-- The world: near-black, a deep fog that drifts with scroll, film grain. Behind everything, never over content. -->
 <div class="world" aria-hidden="true"><i class="world__fog world__fog--a"></i><i class="world__fog world__fog--b"></i><i class="world__grain"></i></div>

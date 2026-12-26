@@ -78,9 +78,7 @@
   .mq__item:last-child { padding-right: 0; }
 }
 
-/* ---- entrance ----
-   First visit (has-intro): the crowd and the beam first, everything else dark; once the beam rests, the type
-   opens outward from its line. Repeat visits: the beam still sweeps, and the type settles in quietly. */
+/* ---- entrance ---- */
 .js .hero [class*="in-"], .js .hero__logo { opacity: 0; }
 .js .hero .ln > span { transform: translateY(108%); }
 .ready .hero__logo, .ready .hero [class*="in-"] { opacity: 1; transition: opacity var(--t-reveal) var(--ease); }
@@ -88,11 +86,6 @@
 .ready .hero .in-3 { transition-delay: 140ms; }
 .ready .hero .in-4 { transition-delay: 220ms; }
 .ready .hero .ln > span { transform: none; transition: transform var(--t-reveal) var(--ease) calc(var(--i) * 90ms); }
-.has-intro .hero__logo, .has-intro .hero [class*="in-"] { opacity: 1; transition: none; }
-.has-intro .hero__fg { clip-path: inset(0 calc(100% - var(--rest) * 1vw) 0 calc(var(--rest) * 1vw)); }
-.has-intro .nav, .has-intro .hero .hero__org { opacity: 0; }
-.has-intro.opened .hero__fg { clip-path: inset(0 0 0 0); transition: clip-path 0.85s var(--ease-io); }
-.has-intro.opened .nav, .has-intro.opened .hero .hero__org { opacity: 1; transition: opacity 0.7s var(--ease) 0.25s; }
 .fast .hero__fg { transition-duration: 0.3s !important; }
 
 /* ---- short desktop screens ---- */
